@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2023 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == Modify if you know what you do only!
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### NewsSystem ###
+//	Enable: Activates or deactivates entire system, 0/1
+//	DisplayInterval: Interval time the news will be displayed, minutes
+//
+// ### NewsSystem::News ###
+//	ID: ID of the news, unique, starts from 0
+//
+// ### NewsSystem::Line ###
+//	Number: Number of news line
+//		~ 0: First line
+//		~ 1: Second line
+//		~ 2: Third line
+//	Text: Message of the news
+//
+// STRICTLY NO COMMENTS INSIDE TAGS EMINENCE V3.6
+-->
+
+<NewsSystem Enable="0" DisplayInterval="10"> <!-- Minutes -->
+
+	<News ID="0">
+		<Line Number="0" Text="Bienvenidos a Mu Gunbi" />
+		<Line Number="1" Text="Unite a nuestro Discord" />
+		<Line Number="2" Text="y grupo de WhatsApp" />
+	</News>
+	
+	<News ID="1">
+		<Line Number="0" Text="Podes acceder a info completa del server" />
+		<Line Number="1" Text="en nuestra web, Discord o WhatsApp" />
+		<Line Number="2" Text="https://mugunbi.net" />
+	</News>
+	
+	<News ID="2">
+		<Line Number="0" Text="Horario de eventos en CTRL + T" />
+		<Line Number="1" Text="Tambien podes ver el level minimo para ingresar a" />
+		<Line Number="2" Text="cada level de cada evento" />
+	</News>
+	
+	<News ID="3">
+		<Line Number="0" Text="Maximo 6 cuentas por IP (TOTAL)" />
+		<Line Number="1" Text="Maximo 2 cuentas por IP en Event Square" />
+		<Line Number="2" Text="Maximo 3 cuentas por IP en Arca War y Crywolf" />
+	</News>
+	
+	<News ID="4">
+		<Line Number="0" Text="Comando /reset para resetear" />
+		<Line Number="1" Text="No borra stats ni items del inventario" />
+		<Line Number="2" Text=" " />
+	</News>
+	
+	<News ID="5">
+		<Line Number="0" Text="Comandos de stats" />
+		<Line Number="1" Text="/addstr /addagi /addvit /addene /addcmd" />
+		<Line Number="2" Text=" " />
+	</News>
+	
+	<News ID="6">
+		<Line Number="0" Text="Comando /clearbag borra inventario + expandido" />
+		<Line Number="1" Text="NO borra items equipados" />
+		<Line Number="2" Text="pero SI borra montura. Guardala en baul previamente" />
+	</News>
+	
+	<News ID="7">
+		<Line Number="0" Text="Comando /cleareventinv borra inventario de eventos" />
+		<Line Number="1" Text="Comando /pkclear limpia estado de PK" />
+		<Line Number="2" Text=" " />
+	</News>
+	
+	<News ID="8">
+		<Line Number="0" Text="Para abrir un item del inventario de eventos, necesitas tener" />
+		<Line Number="1" Text="espacio libre 4x4 en inventario comun y, a su vez," />
+		<Line Number="2" Text="espacio libre 1x1 en inventario de eventos" />
+	</News>
+	
+	<News ID="9">
+		<Line Number="0" Text="Podes utilizar el plugin /ANTILAG" />
+		<Line Number="1" Text="con la siguiente combinacion de teclas" />
+		<Line Number="2" Text="SHIFT + 0, 1, 2, 3, 4, 5, 6, 7, 8, 9" />
+	</News>
+	
+	<News ID="10">
+		<Line Number="0" Text="Podes utilizar el MULTIWARE para tener 11 baules en total" />
+		<Line Number="1" Text="con el comando /ware 1, 2, 3, 4, 5, 6, 7, 8, 9, 10" />
+		<Line Number="2" Text="El /ware 0 es el ware por defecto" />
+	</News>
+	
+	<News ID="11">
+		<Line Number="0" Text="Las Candy Box dan items NO Exc +7~+11" />
+		<Line Number="1" Text="Son muy utiles para comenzar (o para crear Chaos Weapons)" />
+		<Line Number="2" Text="Dropean en mobs de hasta level 119" />
+	</News>
+	
+    <News ID="12">
+		<Line Number="0" Text="El numero maximo de slots socket entre ambas armas" />
+		<Line Number="1" Text="es de 7 (siete). Podes combinarlos como prefieras." />
+		<Line Number="2" Text="5 + 2 / 2 + 5 / 4 + 3 / 3 + 4" />
+	</News>
+	
+	<News ID="13">
+		<Line Number="0" Text="La funcion /OFFLEVEL dura 18 hs en server Free y 24 hs en VIP" />
+		<Line Number="1" Text="En Free no levanta nada." />
+		<Line Number="2" Text="En VIP levanta lo que marquen en el Helper." />
+	</News>
+    
+    <News ID="14">
+		<Line Number="0" Text="Pueden ver las guias de: Drop de Eventos y Bosses;" />
+		<Line Number="1" Text="y de Horarios de Eventos y Bosses" />
+		<Line Number="2" Text="en la web, Discord y WhatsApp (descripcion del grupo)" />
+	</News>
+    
+    <News ID="15">
+		<Line Number="0" Text="Cualquier duda, reporte y/o sugerencia" />
+		<Line Number="1" Text="pueden realizarla a traves de Discord y/o WhatsApp" />
+		<Line Number="2" Text=" " />
+	</News>
+    
+    <News ID="16">
+		<Line Number="0" Text="El evento Adivina Palabra o Scramble Words" />
+		<Line Number="1" Text="da items ACC de premio." />
+		<Line Number="2" Text="Se retiran en el Gremory Case (letra K)" />
+	</News>
+    
+    <News ID="17">
+		<Line Number="0" Text="Las Ability Cards tienen un limite de drop" />
+		<Line Number="1" Text="de 20 unidades por personaje por dia en channel Free" />
+		<Line Number="2" Text="y 30 en VIP. El limite se reinicia 00:00 hs." />
+	</News>
+    
+    <News ID="18">
+		<Line Number="0" Text="Las Ability Cards dropean desde Blaze Kethotum (inclusive) en adelante" />
+		<Line Number="1" Text="Sirven para el 5to arbol." />
+		<Line Number="2" Text="El 5to arbol se abre con CTRL + J" />
+	</News>
+    
+    <News ID="19">
+		<Line Number="0" Text="Cualquier deteccion de uso de cheat/hack" />
+		<Line Number="1" Text="sera banneado de manera permanente sin previo aviso." />
+		<Line Number="2" Text=" " />
+	</News>
+    
+    <News ID="20">
+		<Line Number="0" Text="Cualquier reporte o sugerencia, hacerla en Discord" />
+		<Line Number="1" Text="a traves de un Ticket y/o del canal Sugerencias" />
+		<Line Number="2" Text=" " />
+	</News>
+    
+    <News ID="21">
+		<Line Number="0" Text="Cualquier reporte o sugerencia, hacerla en Discord" />
+		<Line Number="1" Text="a traves de un Ticket y/o del canal Sugerencias" />
+		<Line Number="2" Text=" " />
+	</News>
+    
+    <News ID="22">
+		<Line Number="0" Text="Cualquier reporte o sugerencia, hacerla en Discord" />
+		<Line Number="1" Text="a traves de un Ticket y/o del canal Sugerencias" />
+		<Line Number="2" Text=" " />
+	</News>
+	
+</NewsSystem>

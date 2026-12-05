@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2025 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == Modify if you know what you do only!
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Use of the Alchemist Trade BOT requires Alchemist BOT Plugin available from store
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// ### ItemList::CraftItem ###
+//	ID: Unique Craft Item ID
+//	Cat: Category of result item, see ItemList.xml
+//	Index: Index of result item, see ItemList.xml
+//	Level: Level of result item, 0-15
+//	Durability: Defines reward item durability, 0-255
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ If Durability is not defined then it will be set automatically to default
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+//	Luck:
+//		~ 0: No Luck
+//		~ 1: With Luck
+//
+//	Skill:
+//		~ 0: No Skill
+//		~ 1: With Skill
+//
+//	Option:
+//		~ 0-7: Options from +0 to +28
+//
+//	Exc:
+//		Excellent Options:
+//			-1: No exc option
+//			-2: Random count of random options (based on rates from ExcellentOptions.xml)
+//			-3;X: Specified count of random options, the 'X' defines count of excellent options, max 9 (options selection based on rates from ExcellentOptions.xml)
+//			-10: A draw of bonus and excellent options set from MasteryExcOptions.xml. If used, the skill and luck attributes from this file are ignored, see referred file for further details.
+//			X;X;X;X;X;X;X;X;X: Defined excellent options, the 'X' is excellent option ID based on ExcellentOptions.xml, maximum 9 options can be defined
+//		Earring Options:
+//			-2: Random count of random options
+//			-3;X: Specified count of random options, the 'X' defines count of options, max 5
+//		Guardian Items:
+//			-1: No option
+//			-2;X: Random count of random options (based on rates from GuardianItemOption.xml), the 'X' takes value 0 or 1, determining whether to generate random elite option or not
+//			-3;X;Y: Specified count of random options, the 'X' defines count of options, max 4, the 'Y' takes value 0 or 1, determining whether to generate random elite option or not
+//			X;X;X;X;Y: Defines specific options, the 'X' is guardian regular option index from GuardianItemOption.xml::OptionList section, maximum 4 options can be defined, -1 if not applies, the Y is elite option index from GuardianItemOption.xml::EliteOptionList, must be defined as 5th argument, -1 if not applies
+//
+//	Socket:
+//		-1: Ignore sockets check
+//		-2: Checks if socket item with any socket number presents
+//		-3;X: Checks if socket item with specific sockets number presents where X is number of expected sockets
+//	
+//	SetItem: Specific set item ID from ItemSetOption.xml
+//	Elemental:
+//		~ -1: Random element
+//		~ 0: No element
+//		~ 1: Fire
+//		~ 2: Water
+//		~ 3: Earth
+//		~ 4: Wind
+//		~ 5: Darkness
+//
+//	Count: Number of reward items
+//	SuccessRate: Chance rate of successful crafting, 0-100
+//
+// ### ItemList::CraftItem::ReqItem ###
+//	ID: Unique requirement ID
+//	Cat: Category of required item, see ItemList.xml
+//	Index: Index of required item, see ItemList.xml
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Pentagrams and Errtels are currently not supported
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+//	MinLevel: Minimum required level of item, 0-15
+//	Durability: Defines reward item durability, 0-255
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ If Durability is not defined then it will be set automatically to default
+//~~ In case of overlapped items the system requires to insert
+//~~ a stack of exact durability and in number defined by Count attribute
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+//	Luck:
+//		~ 0: No Luck
+//		~ 1: With Luck
+//
+//	Skill:
+//		~ 0: No Skill
+//		~ 1: With Skill
+//
+//	Option:
+//		~ 0-7: Options from +0 to +28
+//
+// Exc:
+//		-1: Accept any item, whether it is excellent or not
+//		-2: Require excellent item of not defined number of options
+//		-3;X: Require excellent item of specified number of options, the 'X' defines count of excellent options, max 9
+//		X;X;X;X;X;X;X;X;X: Require excellent item of specified set of excellent options, the 'X' is excellent option ID based on ExcellentOptions.xml, maximum 9 options can be defined
+//
+//	Socket:
+//		-1: Random number of sockets
+//		-2: Same as -1
+//		-3;X: Specific number of sockets where X is number of sockets 1-5
+//
+//	SetItem:
+//		-1: Any set item
+//		0: Non set item
+//		X: Where X is value greater or equal 1, specific set item ID from ItemSetOption.xml
+//
+//	Elemental:
+//		~ -1: Random element
+//		~ 0: No element
+//		~ 1: Fire
+//		~ 2: Water
+//		~ 3: Earth
+//		~ 4: Wind
+//		~ 5: Darkness
+//
+//	Count: Number of required items
+//	SuccessRate: Chance rate of successful crafting, 0-100
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+<ItemList>
+    <!-- Jewel of Bless -->
+	<CraftItem ID="1" Cat="14" Index="13" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Bless x1 -->
+		<ReqItem ID="1" Cat="14" Index="14" Durability="3" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Soul x3 -->
+	</CraftItem>
+	<CraftItem ID="2" Cat="14" Index="13" Durability="10" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Bless x10 -->
+		<ReqItem ID="2" Cat="14" Index="14" Durability="30" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Soul x30 -->
+	</CraftItem>
+	<CraftItem ID="3" Cat="14" Index="13" Durability="50" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Bless x50 -->
+		<ReqItem ID="3" Cat="14" Index="14" Durability="150" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Soul x150 -->
+	</CraftItem>
+	<CraftItem ID="4" Cat="14" Index="13" Durability="85" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Bless x85 -->
+		<ReqItem ID="4" Cat="14" Index="14" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Soul x255 -->
+	</CraftItem>
+	<CraftItem ID="5" Cat="14" Index="13" Durability="255" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Bless x255 -->
+		<ReqItem ID="5" Cat="14" Index="14" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="3"/> <!-- Jewel of Soul x765 -->
+	</CraftItem>
+    
+    
+    <!-- Jewel of Soul -->    
+	<CraftItem ID="6" Cat="14" Index="14" Durability="3" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Soul x3 -->
+		<ReqItem ID="6" Cat="14" Index="13" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Bless x1 -->
+	</CraftItem>
+	<CraftItem ID="7" Cat="14" Index="14" Durability="30" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Soul x30 -->
+		<ReqItem ID="7" Cat="14" Index="13" Durability="10" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Bless x10 -->
+	</CraftItem>
+	<CraftItem ID="8" Cat="14" Index="14" Durability="150" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Soul x150 -->
+		<ReqItem ID="8" Cat="14" Index="13" Durability="50" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Bless x50 -->
+	</CraftItem>
+	<CraftItem ID="9" Cat="14" Index="14" Durability="255" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Soul x225 -->
+		<ReqItem ID="9" Cat="14" Index="13" Durability="85" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Bless x85 -->
+	</CraftItem>
+	<CraftItem ID="10" Cat="14" Index="14" Durability="255" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="3" SuccessRate="70"> <!-- Jewel of Soul x765 -->
+		<ReqItem ID="10" Cat="14" Index="13" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Bless x255 -->
+	</CraftItem>
+    
+    
+    <!-- Jewel of Creation -->    
+	<CraftItem ID="11" Cat="14" Index="22" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Creation x1 -->
+		<ReqItem ID="11" Cat="14" Index="31" Durability="5" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Guardian x5 -->
+	</CraftItem>
+	<CraftItem ID="12" Cat="14" Index="22" Durability="10" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Creation x10 -->
+		<ReqItem ID="12" Cat="14" Index="31" Durability="50" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Guardian x50 -->
+	</CraftItem>
+	<CraftItem ID="13" Cat="14" Index="22" Durability="50" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Creation x50 -->
+		<ReqItem ID="13" Cat="14" Index="31" Durability="250" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Guardian x250 -->
+	</CraftItem>
+	<CraftItem ID="14" Cat="14" Index="22" Durability="153" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Creation x85 -->
+		<ReqItem ID="14" Cat="14" Index="31" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="3"/> <!-- Jewel of Guardian x765 -->
+	</CraftItem>
+	<CraftItem ID="15" Cat="14" Index="22" Durability="255" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Creation x255 -->
+		<ReqItem ID="15" Cat="14" Index="31" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="5"/> <!-- Jewel of Guardian x1275 -->
+	</CraftItem>
+    
+    
+    <!-- Jewel of Life -->
+	<CraftItem ID="16" Cat="14" Index="16" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Life x1 -->
+		<ReqItem ID="16" Cat="12" Index="15" Durability="3" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Chaos x3 -->
+	</CraftItem>    
+	<CraftItem ID="17" Cat="14" Index="16" Durability="10" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Life x10 -->
+		<ReqItem ID="17" Cat="12" Index="15" Durability="30" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Chaos x30 -->
+	</CraftItem>    
+	<CraftItem ID="18" Cat="14" Index="16" Durability="50" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Life x50 -->
+		<ReqItem ID="18" Cat="12" Index="15" Durability="150" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Chaos x150 -->
+	</CraftItem>    
+	<CraftItem ID="19" Cat="14" Index="16" Durability="85" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Life x85 -->
+		<ReqItem ID="19" Cat="12" Index="15" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Chaos x255 -->
+	</CraftItem>    
+	<CraftItem ID="20" Cat="14" Index="16" Durability="255" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Life x255 -->
+		<ReqItem ID="20" Cat="12" Index="15" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="3"/> <!-- Jewel of Chaos x765 -->
+	</CraftItem>
+    
+    
+    <!-- Mysterious Stone -->    
+	<CraftItem ID="21" Cat="14" Index="345" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Mysterious Stone x1 -->
+		<ReqItem ID="21" Cat="14" Index="42" Durability="4" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Harmony x4 -->
+	</CraftItem>
+	<CraftItem ID="22" Cat="14" Index="345" Durability="10" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Mysterious Stone x10 -->
+		<ReqItem ID="22" Cat="14" Index="42" Durability="40" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Harmony x40 -->
+	</CraftItem>
+	<CraftItem ID="23" Cat="14" Index="345" Durability="50" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Mysterious Stone x50 -->
+		<ReqItem ID="23" Cat="14" Index="42" Durability="200" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Harmony x200 -->
+	</CraftItem>
+	<CraftItem ID="24" Cat="14" Index="345" Durability="60" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Mysterious Stone x60 -->
+		<ReqItem ID="24" Cat="14" Index="42" Durability="240" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Harmony x240 -->
+	</CraftItem>
+	<CraftItem ID="25" Cat="14" Index="345" Durability="255" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Mysterious Stone x255 -->
+		<ReqItem ID="25" Cat="14" Index="42" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="4"/> <!-- Jewel of Harmony x1020 -->
+	</CraftItem>
+	
+	
+    <!-- Sphere Upgrade Rune -->    
+	<CraftItem ID="26" Cat="12" Index="401" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="60"> <!-- Sphere Upgrade Rune -->
+		<ReqItem ID="26" Cat="12" Index="288" Durability="2" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Elemental Rune -->
+	</CraftItem>
+	<CraftItem ID="27" Cat="12" Index="401" Durability="5" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="60"> <!-- Sphere Upgrade Rune -->
+		<ReqItem ID="27" Cat="12" Index="288" Durability="10" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Elemental Rune -->
+	</CraftItem>
+	<CraftItem ID="28" Cat="12" Index="401" Durability="15" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="60"> <!-- Sphere Upgrade Rune -->
+		<ReqItem ID="28" Cat="12" Index="288" Durability="30" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Elemental Rune -->
+	</CraftItem>
+	<CraftItem ID="29" Cat="12" Index="401" Durability="30" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="2" SuccessRate="60"> <!-- Sphere Upgrade Rune -->
+		<ReqItem ID="29" Cat="12" Index="288" Durability="30" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="4"/> <!-- Elemental Rune -->
+	</CraftItem>
+    
+    
+    <!-- Elemental Rune -->    
+	<CraftItem ID="30" Cat="12" Index="288" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Elemental Rune -->
+		<ReqItem ID="30" Cat="12" Index="401" Durability="2" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Sphere Upgrade Rune -->
+	</CraftItem>   
+	<CraftItem ID="31" Cat="12" Index="288" Durability="5" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Elemental Rune -->
+		<ReqItem ID="31" Cat="12" Index="401" Durability="10" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Sphere Upgrade Rune -->
+	</CraftItem>   
+	<CraftItem ID="32" Cat="12" Index="288" Durability="15" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Elemental Rune -->
+		<ReqItem ID="32" Cat="12" Index="401" Durability="30" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Sphere Upgrade Rune -->
+	</CraftItem>   
+	<CraftItem ID="33" Cat="12" Index="288" Durability="30" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="2" SuccessRate="80"> <!-- Elemental Rune -->
+		<ReqItem ID="33" Cat="12" Index="401" Durability="30" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="4"/> <!-- Sphere Upgrade Rune -->
+	</CraftItem>
+    
+    
+    <!-- Talisman of Chaos Assembly -->    
+	<CraftItem ID="34" Cat="14" Index="96" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Talisman of Chaos Assembly -->
+		<ReqItem ID="34" Cat="14" Index="190" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Elemental Talisman of Chaos Assembly -->
+	</CraftItem>      
+	<CraftItem ID="35" Cat="14" Index="96" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="5" SuccessRate="80"> <!-- Talisman of Chaos Assembly -->
+		<ReqItem ID="35" Cat="14" Index="190" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="5"/> <!-- Elemental Talisman of Chaos Assembly -->
+	</CraftItem>     
+	<CraftItem ID="36" Cat="14" Index="96" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="10" SuccessRate="80"> <!-- Talisman of Chaos Assembly -->
+		<ReqItem ID="36" Cat="14" Index="190" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="10"/> <!-- Elemental Talisman of Chaos Assembly -->
+	</CraftItem> 
+    
+    
+    <!-- Elemental Talisman of Chaos Assembly -->    
+	<CraftItem ID="37" Cat="14" Index="190" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Elemental Talisman of Chaos Assembly -->
+		<ReqItem ID="37" Cat="14" Index="96" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Talisman of Chaos Assembly -->
+	</CraftItem>      
+	<CraftItem ID="38" Cat="14" Index="190" Durability="5" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Elemental Talisman of Chaos Assembly -->
+		<ReqItem ID="38" Cat="14" Index="96" Durability="5" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Talisman of Chaos Assembly -->
+	</CraftItem>     
+	<CraftItem ID="39" Cat="14" Index="190" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="10" SuccessRate="70"> <!-- Elemental Talisman of Chaos Assembly -->
+		<ReqItem ID="39" Cat="14" Index="96" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="10"/> <!-- Talisman of Chaos Assembly -->
+	</CraftItem> 
+    
+    
+    <!-- Talisman of Luck -->    
+	<CraftItem ID="40" Cat="14" Index="53" Durability="2" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Talisman of Luck -->
+		<ReqItem ID="40" Cat="14" Index="189" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Elemental Talisman of Luck -->
+	</CraftItem>      
+	<CraftItem ID="41" Cat="14" Index="53" Durability="10" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="2" SuccessRate="80"> <!-- Talisman of Luck -->
+		<ReqItem ID="41" Cat="14" Index="189" Durability="10" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Elemental Talisman of Luck -->
+	</CraftItem>     
+	<CraftItem ID="42" Cat="14" Index="53" Durability="10" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="10" SuccessRate="80"> <!-- Talisman of Luck -->
+		<ReqItem ID="42" Cat="14" Index="189" Durability="50" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Elemental Talisman of Luck -->
+	</CraftItem> 
+    
+    
+    <!-- Elemental Talisman of Luck -->    
+	<CraftItem ID="43" Cat="14" Index="189" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Elemental Talisman of Luck -->
+		<ReqItem ID="43" Cat="14" Index="53" Durability="5" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Talisman of Luck -->
+	</CraftItem>      
+	<CraftItem ID="44" Cat="14" Index="189" Durability="2" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Elemental Talisman of Luck -->
+		<ReqItem ID="44" Cat="14" Index="53" Durability="10" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Talisman of Luck -->
+	</CraftItem>     
+	<CraftItem ID="45" Cat="14" Index="189" Durability="25" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Elemental Talisman of Luck -->
+		<ReqItem ID="45" Cat="14" Index="53" Durability="10" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="5"/> <!-- Talisman of Luck -->
+	</CraftItem> 
+    
+    
+    <!-- Guardian Enhanced Stone -->    
+	<CraftItem ID="46" Cat="14" Index="467" Durability="2" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Guardian Enhanced Stone -->
+		<ReqItem ID="46" Cat="14" Index="468" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Elite Guardian Enhanced Stone -->
+	</CraftItem>      
+	<CraftItem ID="47" Cat="14" Index="467" Durability="20" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Guardian Enhanced Stone -->
+		<ReqItem ID="47" Cat="14" Index="468" Durability="10" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Elite Guardian Enhanced Stone -->
+	</CraftItem>      
+	<CraftItem ID="48" Cat="14" Index="467" Durability="100" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Guardian Enhanced Stone -->
+		<ReqItem ID="48" Cat="14" Index="468" Durability="50" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Elite Guardian Enhanced Stone -->
+	</CraftItem>  
+	<CraftItem ID="49" Cat="14" Index="467" Durability="200" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Guardian Enhanced Stone -->
+		<ReqItem ID="49" Cat="14" Index="468" Durability="100" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Elite Guardian Enhanced Stone -->
+	</CraftItem>
+	<CraftItem ID="50" Cat="14" Index="467" Durability="255" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="2" SuccessRate="70"> <!-- Guardian Enhanced Stone -->
+		<ReqItem ID="50" Cat="14" Index="468" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Elite Guardian Enhanced Stone -->
+	</CraftItem>
+    
+    
+    <!-- Elite Guardian Enhanced Stone -->    
+	<CraftItem ID="51" Cat="14" Index="468" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Elite Guardian Enhanced Stone -->
+		<ReqItem ID="51" Cat="14" Index="467" Durability="2" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Guardian Enhanced Stone -->
+	</CraftItem>      
+	<CraftItem ID="52" Cat="14" Index="468" Durability="10" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Elite Guardian Enhanced Stone -->
+		<ReqItem ID="52" Cat="14" Index="467" Durability="20" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Guardian Enhanced Stone -->
+	</CraftItem>      
+	<CraftItem ID="53" Cat="14" Index="468" Durability="50" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Elite Guardian Enhanced Stone -->
+		<ReqItem ID="53" Cat="14" Index="467" Durability="100" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Guardian Enhanced Stone -->
+	</CraftItem>  
+	<CraftItem ID="54" Cat="14" Index="468" Durability="100" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Elite Guardian Enhanced Stone -->
+		<ReqItem ID="54" Cat="14" Index="467" Durability="200" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Guardian Enhanced Stone -->
+	</CraftItem>
+	<CraftItem ID="55" Cat="14" Index="468" Durability="255" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Elite Guardian Enhanced Stone -->
+		<ReqItem ID="55" Cat="14" Index="467" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="2"/> <!-- Guardian Enhanced Stone -->
+	</CraftItem>
+    
+    
+    <!-- Varka Entrance Ticket -->    
+	<CraftItem ID="56" Cat="20" Index="108" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Varka Entrance Ticket -->
+		<ReqItem ID="56" Cat="20" Index="109" Durability="4" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Boss Battle Ticket -->
+	</CraftItem>     
+	<CraftItem ID="57" Cat="20" Index="108" Durability="10" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Varka Entrance Ticket -->
+		<ReqItem ID="57" Cat="20" Index="109" Durability="40" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Boss Battle Ticket -->
+	</CraftItem>     
+	<CraftItem ID="58" Cat="20" Index="108" Durability="50" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Varka Entrance Ticket -->
+		<ReqItem ID="58" Cat="20" Index="109" Durability="200" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Boss Battle Ticket -->
+	</CraftItem>     
+	<CraftItem ID="59" Cat="20" Index="108" Durability="125" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Varka Entrance Ticket -->
+		<ReqItem ID="59" Cat="20" Index="109" Durability="250" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="2"/> <!-- Boss Battle Ticket -->
+	</CraftItem>  
+    
+    
+    <!-- Boss Battle Ticket -->    
+	<CraftItem ID="60" Cat="20" Index="109" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Boss Battle Ticket -->
+		<ReqItem ID="60" Cat="20" Index="108" Durability="4" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Varka Entrance Ticket -->
+	</CraftItem>     
+	<CraftItem ID="61" Cat="20" Index="109" Durability="10" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Boss Battle Ticket -->
+		<ReqItem ID="61" Cat="20" Index="108" Durability="40" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Varka Entrance Ticket -->
+	</CraftItem>     
+	<CraftItem ID="62" Cat="20" Index="109" Durability="50" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Boss Battle Ticket -->
+		<ReqItem ID="62" Cat="20" Index="108" Durability="200" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Varka Entrance Ticket -->
+	</CraftItem>     
+	<CraftItem ID="63" Cat="20" Index="109" Durability="125" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Boss Battle Ticket -->
+		<ReqItem ID="63" Cat="20" Index="108" Durability="250" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="2"/> <!-- Varka Entrance Ticket -->
+	</CraftItem>
+    
+    
+	<!-- Jewel of Harmony -->    
+	<CraftItem ID="64" Cat="14" Index="42" Durability="4" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Harmony x4 -->
+		<ReqItem ID="64" Cat="14" Index="345" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Mysterious Stone x1 -->
+	</CraftItem>    
+	<CraftItem ID="65" Cat="14" Index="42" Durability="40" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Harmony x40 -->
+		<ReqItem ID="65" Cat="14" Index="345" Durability="10" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Mysterious Stone x10 -->
+	</CraftItem>    
+	<CraftItem ID="66" Cat="14" Index="42" Durability="200" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Harmony x200 -->
+		<ReqItem ID="66" Cat="14" Index="345" Durability="50" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Mysterious Stone x50 -->
+	</CraftItem>    
+	<CraftItem ID="67" Cat="14" Index="42" Durability="240" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Harmony x240 -->
+		<ReqItem ID="67" Cat="14" Index="345" Durability="60" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Mysterious Stone x60 -->
+	</CraftItem>    
+	<CraftItem ID="68" Cat="14" Index="42" Durability="255" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="4" SuccessRate="70"> <!-- Jewel of Harmony x1020 -->
+		<ReqItem ID="68" Cat="14" Index="345" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Mysterious Stone x255 -->
+	</CraftItem>
+	
+    
+    <!-- Condor Feather -->    
+	<CraftItem ID="69" Cat="13" Index="53" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Condor Feather -->
+		<ReqItem ID="69" Cat="13" Index="52" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="5"/> <!-- Condor Flame -->
+	</CraftItem>     
+	<CraftItem ID="70" Cat="13" Index="53" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="2" SuccessRate="80"> <!-- Condor Feather -->
+		<ReqItem ID="70" Cat="13" Index="52" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="10"/> <!-- Condor Flame -->
+	</CraftItem>    
+    
+    
+    <!-- Golden Sentence -->    
+	<CraftItem ID="73" Cat="13" Index="468" Durability="5" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Golden Sentence -->
+		<ReqItem ID="73" Cat="13" Index="466" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Garuda's Flame -->
+	</CraftItem>     
+	<CraftItem ID="74" Cat="13" Index="468" Durability="25" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Golden Sentence -->
+		<ReqItem ID="74" Cat="13" Index="466" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="5"/> <!-- Garuda's Flame -->
+	</CraftItem>     
+    
+    
+    <!-- Garuda's Flame -->    
+	<CraftItem ID="75" Cat="13" Index="466" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Garuda's Flame -->
+		<ReqItem ID="75" Cat="13" Index="468" Durability="5" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Golden Sentence -->
+	</CraftItem>     
+	<CraftItem ID="76" Cat="13" Index="466" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="5" SuccessRate="70"> <!-- Garuda's Flame -->
+		<ReqItem ID="76" Cat="13" Index="468" Durability="25" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Golden Sentence -->
+	</CraftItem>     
+	<CraftItem ID="77" Cat="13" Index="466" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="10" SuccessRate="70"> <!-- Garuda's Flame -->
+		<ReqItem ID="77" Cat="13" Index="468" Durability="50" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Golden Sentence -->
+	</CraftItem> 
+    
+	
+      <!-- Garuda's Feather -->    
+	<CraftItem ID="78" Cat="13" Index="467" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Garuda's Feather -->
+		<ReqItem ID="78" Cat="13" Index="466" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="16"/> <!-- Garuda's Flame -->
+	</CraftItem> 
+	
+	
+    <!-- (Hero) Bloodangel Spirit -->    
+	<CraftItem ID="79" Cat="14" Index="399" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- (Hero) Bloodangel Spirit -->
+		<ReqItem ID="79" Cat="13" Index="407" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="2"/> <!-- Ancient's Hero Soul -->
+	</CraftItem> 
+    
+    
+    <!-- Shining Imperial Upgrade Stone -->
+	<CraftItem ID="80" Cat="20" Index="309" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Shining Imperial Upgrade Stone x1 -->
+		<ReqItem ID="80" Cat="20" Index="278" Durability="3" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Shining Temple Guard Reinforcement Stone x3 -->
+	</CraftItem>    
+	<CraftItem ID="81" Cat="20" Index="309" Durability="10" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Shining Imperial Upgrade Stone x10 -->
+		<ReqItem ID="81" Cat="20" Index="278" Durability="30" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Shining Temple Guard Reinforcement Stone x30 -->
+	</CraftItem>    
+	<CraftItem ID="82" Cat="20" Index="309" Durability="50" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Shining Imperial Upgrade Stone x50 -->
+		<ReqItem ID="82" Cat="20" Index="278" Durability="150" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Shining Temple Guard Reinforcement Stone x150 -->
+	</CraftItem>    
+	<CraftItem ID="83" Cat="20" Index="309" Durability="85" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Shining Imperial Upgrade Stone x85 -->
+		<ReqItem ID="83" Cat="20" Index="278" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Shining Temple Guard Reinforcement Stone x255 -->
+	</CraftItem>    
+	<CraftItem ID="84" Cat="20" Index="309" Durability="255" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Shining Imperial Upgrade Stone x255 -->
+		<ReqItem ID="84" Cat="20" Index="278" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="3"/> <!-- Shining Temple Guard Reinforcement Stone x765 -->
+	</CraftItem>
+    
+	
+    <!-- Shining Temple Guard Reinforcement Stone -->
+	<CraftItem ID="85" Cat="20" Index="278" Durability="2" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Shining Temple Guard Reinforcement Stone x2 -->
+		<ReqItem ID="85" Cat="20" Index="309" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Shining Imperial Upgrade Stone x1 -->
+	</CraftItem>    
+	<CraftItem ID="86" Cat="20" Index="278" Durability="30" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Shining Temple Guard Reinforcement Stone x30 -->
+		<ReqItem ID="86" Cat="20" Index="309" Durability="15" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Shining Imperial Upgrade Stone x15 -->
+	</CraftItem>    
+	<CraftItem ID="87" Cat="20" Index="278" Durability="60" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Shining Temple Guard Reinforcement Stone x60 -->
+		<ReqItem ID="87" Cat="20" Index="309" Durability="30" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Shining Imperial Upgrade Stone x30 -->
+	</CraftItem>    
+	<CraftItem ID="71" Cat="20" Index="278" Durability="250" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Shining Temple Guard Reinforcement Stone x250 -->
+		<ReqItem ID="71" Cat="20" Index="309" Durability="125" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Shining Imperial Upgrade Stone x125 -->
+	</CraftItem>    
+	<CraftItem ID="88" Cat="20" Index="278" Durability="255" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="2" SuccessRate="80"> <!-- Shining Temple Guard Reinforcement Stone x510 -->
+		<ReqItem ID="88" Cat="20" Index="309" Durability="255" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Shining Imperial Upgrade Stone x255 -->
+	</CraftItem>
+
+
+    <!-- Spider Artifact Fragment -->    
+	<CraftItem ID="89" Cat="20" Index="95" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Spider Artifact Fragment x1 -->
+		<ReqItem ID="89" Cat="14" Index="22" Durability="5" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Creation x5 -->
+	</CraftItem> 
+	<CraftItem ID="90" Cat="20" Index="95" Durability="10" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Spider Artifact Fragment x10 -->
+		<ReqItem ID="90" Cat="14" Index="22" Durability="50" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Creation x50 -->
+	</CraftItem> 	
+	<CraftItem ID="91" Cat="20" Index="95" Durability="30" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="80"> <!-- Spider Artifact Fragment x30 -->
+		<ReqItem ID="91" Cat="14" Index="22" Durability="150" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Creation x150 -->
+	</CraftItem>   
+
+
+	<!-- Imp -->    
+	<CraftItem ID="96" Cat="13" Index="1" Durability="255" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="100"> <!-- Imp -->
+		<ReqItem ID="96" Cat="13" Index="0" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Guardian Angel -->
+	</CraftItem> 
+    
+    
+    <!-- Guardian Angel -->    
+	<CraftItem ID="97" Cat="13" Index="0" Durability="255" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="100"> <!-- Guardian Angel -->
+		<ReqItem ID="97" Cat="13" Index="1" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Imp -->
+	</CraftItem>
+    
+    
+    <!-- Seal of Ghost Horses -->    
+	<CraftItem ID="98" Cat="14" Index="477" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Seal of Ghost Horses -->
+		<ReqItem ID="98" Cat="14" Index="466" Durability="10" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="3"/> <!-- Sculpture -->
+	</CraftItem>
+    
+    
+    <!-- Sculpture -->    
+	<CraftItem ID="99" Cat="14" Index="466" Durability="10" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="2" SuccessRate="80"> <!-- Sculpture -->
+		<ReqItem ID="99" Cat="14" Index="477" Durability="1" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Seal of Ghost Horses -->
+	</CraftItem>
+		
+    
+    <!-- Jewel of Kundun -->  
+	<CraftItem ID="202" Cat="20" Index="506" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="70"> <!-- Jewel of Kundun -->
+		<ReqItem ID="1" Cat="14" Index="13" MinLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Bless x255 -->
+		<ReqItem ID="2" Cat="14" Index="14" MinLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Soul x255 -->
+		<ReqItem ID="3" Cat="12" Index="15" MinLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Jewel of Chaos x255 -->
+		<ReqItem ID="4" Cat="14" Index="96" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Talisman of Chaos Assembly -->
+	</CraftItem>
+    
+	<!-- Halloween Fortune Spin -->    
+	<CraftItem ID="100" Cat="14" Index="245" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="60"> <!-- Halloween Fortune Spin -->
+		<ReqItem ID="100" Cat="14" Index="246" Durability="30" MinLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1"/> <!-- Halloween Fragment Fortune Spin -->
+	</CraftItem>
+	
+    <!-- ----------------------------------------------------------------------------------- -->
+
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="300" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="300" Cat="12" Index="180" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Wings of Integrity (SM) -->
+	</CraftItem>    
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="301" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="301" Cat="12" Index="181" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Wings of Destruction (BM) -->
+	</CraftItem>    
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="302" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="302" Cat="12" Index="182" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Wings of Fantasy (ELF) -->
+	</CraftItem>  
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="303" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="303" Cat="12" Index="183" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Wings of Punishment (MG) -->
+	</CraftItem>  
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="304" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="304" Cat="12" Index="184" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Cloak of Yeongdo (DL) -->
+	</CraftItem>  
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="305" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="305" Cat="12" Index="185" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Wings of Barrier (SUM) -->
+	</CraftItem>  
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="306" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="306" Cat="12" Index="186" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Cloak of Oath (RF) -->
+	</CraftItem>  
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="307" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="307" Cat="12" Index="187" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Cloak of Discipline (GL) -->
+	</CraftItem>  
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="308" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="308" Cat="12" Index="188" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Wings of Inevitability (RW) -->
+	</CraftItem>  
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="309" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="309" Cat="12" Index="189" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Wings of Eyes (SL) -->
+	</CraftItem>  
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="310" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="310" Cat="12" Index="190" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Crimson Wings (GC) -->
+	</CraftItem>  
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="311" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="311" Cat="12" Index="191" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Cloak of Movie (LW) -->
+	</CraftItem>  
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="312" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="312" Cat="12" Index="192" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Wings of Eternity (ML) -->
+	</CraftItem>  
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="313" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="313" Cat="12" Index="193" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Cloak of Innocence (IK) -->
+	</CraftItem>  
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="314" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="314" Cat="12" Index="198" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Wings of Wisdom (AC) -->
+	</CraftItem>  
+    
+    
+    <!-- 5th Wing Relic -->
+	<CraftItem ID="315" Cat="20" Index="118" Durability="1" Level="0" Skill="0" Luck="0" Option="0" Exc="-1" Socket="-1" SetItem="0" Count="1" SuccessRate="30"> <!-- 5th Wing Relic -->
+		<ReqItem ID="315" Cat="21" Index="5" Durability="1" Level="15" MinLevel="15" Skill="0" Luck="0" Option="7" Exc="-2" Socket="-1" SetItem="0" Count="1"/> <!-- Cloak of Radiance (CR) -->
+	</CraftItem>   
+
+</ItemList>

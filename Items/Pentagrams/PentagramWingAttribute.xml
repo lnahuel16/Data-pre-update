@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2018 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+//~~ Changes to this file will require modification of WingAttribute.txt (Lang.mpr), section 0-2
+// ### PentagramSystem::ErrtelAddSucessRate ###
+//	LevelX: Chance rate of adding elemental option to the wings depending of Errtel level, n/100
+//
+// ### PentagramSystem::MainOption ###
+//	ValueX: Value of main option at specified level
+//	Name: Name of option, used for description and logging purpose
+//
+// ### PentagramSystem::AdditionalOptions ###
+//	ApplyChanceRate: Chance of getting additional option, n/10000
+//
+// ### PentagramSystem::AdditionalOptions::Option ###
+//	Index: Unique, infile option index
+//	Rate: Chance rate of getting specified option, total is sum of all rates, cannoot exceed 2147483647
+//	ValueX: Value of the option at specified level
+//	Name: Name of option, used for description and logging purpose
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+<PentagramSystem>
+	<ErrtelAddSucessRate Level0="1" Level1="5" Level2="10" Level3="15" Level4="20" Level5="40" Level6="50" Level7="60" Level8="70" Level9="80" Level10="90" />
+	<MainOption Value0="100" Value1="200" Value2="300" Value3="400" Value4="500" Value5="600" Value6="700" Value7="800" Value8="900" Value9="1000" Value10="1100" Value11="1200" Value12="1300" Value13="1400" Value14="1500" Value15="1600" Name="Elemental Defense Increase" />      
+
+	<AdditionalOptions ApplyChanceRate="7500">          
+		<Option Index="0" Rate="150000" Value0="100" Value1="200" Value2="300" Value3="400" Value4="500" Value5="600" Value6="700" Value7="800" Value8="900" Value9="1000" Value10="1100" Value11="1200" Value12="1300" Value13="1400" Value14="1500" Value15="1600" Name="Elemental Damage Increase" />
+        
+		<Option Index="1" Rate="150000" Value0="5" Value1="10" Value2="15" Value3="20" Value4="26" Value5="32" Value6="38" Value7="45" Value8="52" Value9="59" Value10="67" Value11="75" Value12="84" Value13="93" Value14="104" Value15="125" Name="Elemental Attack Success Rate Increase" />
+        
+		<Option Index="2" Rate="150000" Value0="5" Value1="10" Value2="15" Value3="20" Value4="26" Value5="32" Value6="38" Value7="45" Value8="52" Value9="59" Value10="67" Value11="75" Value12="84" Value13="93" Value14="104" Value15="125" Name="Elemental Defense Success Rate Increase" />
+        
+		<Option Index="3" Rate="75000" Value0="200" Value1="400" Value2="600" Value3="800" Value4="1000" Value5="1200" Value6="1400" Value7="1600" Value8="1800" Value9="2000" Value10="2200" Value11="2400" Value12="2600" Value13="2800" Value14="3000" Value15="3200" Name="Elemental Damage (II) Increase" />
+        
+		<Option Index="4" Rate="75000" Value0="200" Value1="400" Value2="600" Value3="800" Value4="1000" Value5="1200" Value6="1400" Value7="1600" Value8="1800" Value9="2000" Value10="2200" Value11="2400" Value12="2600" Value13="2800" Value14="3000" Value15="3200" Name="Elemental Defense (II) Increase" />
+        
+		<Option Index="5" Rate="75000" Value0="10" Value1="20" Value2="30" Value3="40" Value4="52" Value5="64" Value6="76" Value7="90" Value8="104" Value9="118" Value10="134" Value11="150" Value12="168" Value13="186" Value14="208" Value15="250" Name="Elemental Attack Success Rate (II) Increase" />
+        
+		<Option Index="6" Rate="75000" Value0="10" Value1="20" Value2="30" Value3="40" Value4="52" Value5="64" Value6="76" Value7="90" Value8="104" Value9="118" Value10="134" Value11="150" Value12="168" Value13="186" Value14="208" Value15="250" Name="Elemental Defense Success Rate (II) Increase" /> 
+	</AdditionalOptions>  
+</PentagramSystem>        

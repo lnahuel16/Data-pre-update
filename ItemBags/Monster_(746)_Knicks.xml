@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010 - 2018 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// STRICTLY NO COMMENTS INSIDE TAGS 
+-->
+<ItemBag>
+	<BagConfig Name="Monster_(746)_Knicks" ItemRate="10000" SetItemRate="0" MoneyDrop="2000" BagUseRate="10000"  PartyDropRate="0" PartyOneDropOnly="0" PartyShareType="0" BagUseType="0" GCStorageType="0" GCRewardType="0" BagUseEffect="0" IsPentagramForBeginnersDrop="0" />
+	<AddCoin PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  Enable="1" CoinType="1" CoinValue="350" />
+	<Ruud PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  GainRate="0" MinValue="2000" MaxValue="4000" />
+	<SummonBook Enable="0" DropRate="0" ItemCat="14" ItemIndex="217" />
+	<DropSection UseMode="-1" DisplayName="Section 1"> <DropAllow DW="1" DK="1" ELF="1" MG="1" DL="1" SU="1" RF="1" GL="1" RW="1" SLA="1" GC="1" LW="1" LM="1" IK="1" AC="1" CR="1" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+        
+		<Drop Rate="7000" Count="6"> 
+			<!--Ruud Box (10000)-->
+			<Item Cat="20" Index="125" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+			<!--Ruud Box (10000)-->
+			<Item Cat="20" Index="125" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+			<!--Golden Sentence-->
+			<Item Cat="13" Index="468" ItemMinLevel="0" ItemMaxLevel="0" Durability="50" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" />
+            
+            <!--Garuda's Feather-->
+            <Item Cat="13" Index="467" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Guardian Enhanced Stone -->
+			<Item Cat="14" Index="467" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Elite Guardian Enhanced Stone -->
+			<Item Cat="14" Index="468" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lapidary Stone -->
+            <Item Cat="13" Index="510" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Manticore Soul -->
+            <Item Cat="14" Index="501" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Manticore Soul -->
+            <Item Cat="14" Index="501" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+            <!-- Brilliant Soul -->
+            <Item Cat="12" Index="81" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+
+            <!-- Manticore Anvil -->
+            <Item Cat="12" Index="82" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+            <!-- Manticore Anvil -->
+            <Item Cat="12" Index="82" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+		
+            <!-- Brilliant Anvil -->
+            <Item Cat="12" Index="86" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Daze Frame -->
+            <Item Cat="20" Index="83" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Daze Frame -->
+            <Item Cat="20" Index="83" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Binding Frame -->
+            <Item Cat="20" Index="112" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Seal of Ur -->
+            <Item Cat="20" Index="119" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+			<!-- Top Grade Spirit Stone x5 -->
+			<Item Cat="12" Index="99" Durability="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!--Seed Sphere (Water) lvl 7-->
+			<Item Cat="12" Index="318" ItemMinLevel="0" ItemMaxLevel="4" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!--Seed Sphere (Wind) lvl 7-->
+			<Item Cat="12" Index="320" ItemMinLevel="0" ItemMaxLevel="5" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!--Seed Sphere (Earth) lvl 7-->
+			<Item Cat="12" Index="322" ItemMinLevel="0" ItemMaxLevel="3" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+            <!-- Wing Core Reinforcement Stone -->
+            <Item Cat="20" Index="161" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Ability Crystal -->
+            <Item Cat="20" Index="164" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />	
+			
+            <!-- Ability Crystal -->
+            <Item Cat="20" Index="164" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />			
+        </Drop>
+        
+        <Drop Rate="3000" Count="6">
+			<!--Ruud Box (10000)-->
+			<Item Cat="20" Index="125" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+ 			<!--Ruud Box (10000)-->
+			<Item Cat="20" Index="125" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />    
+			
+			<!--Golden Sentence-->
+			<Item Cat="13" Index="468" ItemMinLevel="0" ItemMaxLevel="0" Durability="50" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" />
+            
+            <!--Garuda's Feather-->
+            <Item Cat="13" Index="467" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Guardian Enhanced Stone -->
+			<Item Cat="14" Index="467" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Elite Guardian Enhanced Stone -->
+			<Item Cat="14" Index="468" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lapidary Stone -->
+            <Item Cat="13" Index="510" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+ 			
+            <!-- Brilliant Soul -->
+            <Item Cat="12" Index="81" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+            <!-- Brilliant Soul -->
+            <Item Cat="12" Index="81" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Soul of Apocalypse -->
+            <Item Cat="12" Index="85" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  /> 
+            
+            <!-- Soul of Apocalypse -->
+            <Item Cat="12" Index="85" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  /> 
+			
+            <!-- Brilliant Anvil -->
+            <Item Cat="12" Index="86" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+ 			
+            <!-- Brilliant Anvil -->
+            <Item Cat="12" Index="86" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+            <!-- Apocalypse Anvil -->
+            <Item Cat="12" Index="92" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  />
+			
+            <!-- Apocalypse Anvil -->
+            <Item Cat="12" Index="92" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  />
+			
+            <!-- Daze Frame -->
+            <Item Cat="20" Index="83" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+ 			
+            <!-- Daze Frame -->
+            <Item Cat="20" Index="83" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Binding Frame -->
+            <Item Cat="20" Index="112" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+            <!-- Binding Frame -->
+            <Item Cat="20" Index="112" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+            <!-- Seal of Ur -->
+            <Item Cat="20" Index="119" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+            <!-- Seal of Ur -->
+            <Item Cat="20" Index="119" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+			<!-- Top Grade Spirit Stone x5 -->
+			<Item Cat="12" Index="99" Durability="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+			<!-- Top Grade Spirit Stone x5 -->
+			<Item Cat="12" Index="99" Durability="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Wing Core Reinforcement Stone -->
+            <Item Cat="20" Index="161" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Ability Crystal -->
+            <Item Cat="20" Index="164" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />	
+			
+            <!-- Ability Crystal -->
+            <Item Cat="20" Index="164" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />			
+        </Drop>	
+		
+	</DropAllow> </DropSection>
+</ItemBag>

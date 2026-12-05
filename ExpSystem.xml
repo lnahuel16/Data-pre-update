@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2024 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### ExpSystem ###
+//	CalcType: Defines formula ID used in ExpCalc.lua -> ExpSystemCalc function, default configuration offers below formulas:
+//		0: Static exp only
+//				~ StaticExp + (EventExp + VipExp + BonusEvent + MapBonusExp)
+//		1: Static plus Dynamic
+//				~ StaticExp + DynamicExp + (EventExp + VipExp + BonusEvent + MapBonusExp)
+//		2: Static multiply Dynamic plus Bonus
+//				~ StaticExp * DynamicExp + (EventExp + VipExp + BonusEvent + MapBonusExp)
+//		3: Dynamic only
+//				~ DynamicExp + (EventExp + VipExp + BonusEvent + MapBonusExp)
+//		4: (Static plus Bonus) multiply Dynamic
+//				~ (StaticExp + EventExp + VipExp + BonusEvent + MapBonusExp) * DynamicExp
+//		5: (Static plus Dynamic) multiply VipExp
+//				~ (StaticExp + DynamicExp + EventExp + BonusEvent + MapBonusExp) * VipExp
+//
+//	PartyExpGainRange: Max distance (tiles) from other party member to apply party exp
+//	DebugMode: If enables will display a log in Game Server, 0/1
+//
+// ### ExpSystem::StaticExp ###
+//	Normal: The normal experience multiplier, float 
+//	Master: The master experience multiplier, third character class of minimum level of "MaxNormalLevel", float
+//	Majestic: The majestic experience multiplier, fourth character class of minimum level of "MaxMasterLevelFor3rdClass", float
+//	Event: The event experience bonus, float
+//	Quest: The quest experience multiplier (quests received from Quests System), float
+//	OffLevel: Multiplier of StaticExp for players in Offline Levelling mode, if not owning the plugin it is always 1.0
+//
+// ### ExpSystem::PartyRegAddExp ###
+//	One: Party AddExp value for regular party of one member
+//	Two: Party AddExp value for regular party of two members
+//	Three: Party AddExp value for regular party of three members
+//	Four: Party AddExp value for regular party of four members
+//	Five: Party AddExp value for regular party of five members
+//
+// ### ExpSystem::PartySetAddExp ###
+//	Two: Party AddExp value for special party of two members
+//	Three: Party AddExp value for special party of three members
+//	Four: Party AddExp value for special party of four members
+//	Five: Party AddExp value for special party of five members
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ SetParty exp is applied when party is built from at least 3 different classes
+//~~ PartyRegAddExp and PartySetAddExp are used in Exp section of ExpManager.xml
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// ### ExpSystem::DynamicExpRangeList ###
+//	MinGrandReset: Start range of grand resets count to apply the rule, optional or -1 if not applies
+//	MaxGrandReset: End range of grand resets count to apply the rule, optional or -1 if not applies
+//	MinReset: Start range of resets count to apply the rule
+//	MaxReset: End range of resets count to apply the rule
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ If MAX used as value then max grand/reset attribute is set to MaxReset value from Common.ini
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//	MinLevel: Start range of level to apply the rule
+//	MaxLevel: End range of level to apply the rule
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ If MAX used as value then max level attribute is set to sum of MaxNormalLevel and MaxMasterLevel from Common.ini
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//	NormalExp: Regular experience multiplier
+//	MasterExp: Master experience multiplier
+//	MajesticExp: Majestic experience multiplier
+//	OffLevelExp: Multiplier of DynamicExp for players in Offline Levelling mode, if not owning the plugin it is always 1.0
+//
+// ### PremiumExpRangeList::Range ### ~ exp percentage value added upon use of premium items
+//	MinExpPercent: Minimum range value of exp gain percentage 
+//	MaxExpPercent: Maximum range value of exp gain percentage 
+//	PremiumExpBonus: Percentage value of bonus to added
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ If MAX used as value then MinExpPercent is set to "infinite" (2147483647)
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// Formula: GainExp = BaseExp * PremiumItemIncreaseValue / 100 * (100 + PremiumExpBonus) / 100
+// e.g. with Panda Pet, GainExp = 3380 * 150 / 100 * (100 + 10) / 100 = 55717
+// GainExp value is exp after all other bonuses explained in CalcType part above
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+//
+-->
+
+<ExpSystem CalcType="3" PartyExpGainRange="10" DebugMode="1">
+	<StaticExp Normal="650.0" Master="500.0" Majestic="2500.0" Event="0.0" Quest="1.0" OffLevel="1.0" />
+	<PartyRegAddExp One="1.2" Two="2.35" Three="4.10" Four="5.50" Five="7.30" />
+	<PartySetAddExp Two="2.55" Three="4.7" Four="6.20" Five="8.10" />
+	
+	<DynamicExpRangeList> <!-- First rule that matches player requirements will be applied, therefore order of entries matters -->
+        <!-- 0 Resets -->
+		<Range MinReset="0" MaxReset="2" MinLevel="1" MaxLevel="MAX" NormalExp="650" MasterExp="500" MajesticExp="2500" OffLevelExp="1.0"/>
+		<Range MinReset="3" MaxReset="5" MinLevel="1" MaxLevel="MAX" NormalExp="645" MasterExp="500" MajesticExp="2500" OffLevelExp="1.0"/>
+		<Range MinReset="6" MaxReset="8" MinLevel="1" MaxLevel="MAX" NormalExp="640" MasterExp="500" MajesticExp="2500" OffLevelExp="1.0"/>
+		<Range MinReset="9" MaxReset="11" MinLevel="1" MaxLevel="MAX" NormalExp="630" MasterExp="500" MajesticExp="2500" OffLevelExp="1.0"/>
+		<Range MinReset="12" MaxReset="14" MinLevel="1" MaxLevel="MAX" NormalExp="620" MasterExp="490" MajesticExp="2550" OffLevelExp="1.0"/>
+		<Range MinReset="15" MaxReset="17" MinLevel="1" MaxLevel="MAX" NormalExp="610" MasterExp="480" MajesticExp="2600" OffLevelExp="1.0"/>
+		<Range MinReset="18" MaxReset="20" MinLevel="1" MaxLevel="MAX" NormalExp="600" MasterExp="470" MajesticExp="2650" OffLevelExp="1.0"/>	
+		<Range MinReset="21" MaxReset="25" MinLevel="1" MaxLevel="MAX" NormalExp="550" MasterExp="450" MajesticExp="2700" OffLevelExp="1.0"/>		
+		<Range MinReset="26" MaxReset="30" MinLevel="1" MaxLevel="MAX" NormalExp="550" MasterExp="450" MajesticExp="2750" OffLevelExp="1.0"/>		
+		<Range MinReset="31" MaxReset="35" MinLevel="1" MaxLevel="MAX" NormalExp="550" MasterExp="450" MajesticExp="2800" OffLevelExp="1.0"/>		
+		<Range MinReset="36" MaxReset="40" MinLevel="1" MaxLevel="MAX" NormalExp="550" MasterExp="450" MajesticExp="2850" OffLevelExp="1.0"/>	
+		<Range MinReset="41" MaxReset="45" MinLevel="1" MaxLevel="MAX" NormalExp="550" MasterExp="450" MajesticExp="2900" OffLevelExp="1.0"/>
+		<Range MinReset="46" MaxReset="50" MinLevel="1" MaxLevel="MAX" NormalExp="550" MasterExp="450" MajesticExp="2950" OffLevelExp="1.0"/>
+		<Range MinReset="51" MaxReset="1999" MinLevel="1" MaxLevel="MAX" NormalExp="550" MasterExp="450" MajesticExp="3000" OffLevelExp="1.0"/>
+	</DynamicExpRangeList>
+	
+	
+	<PremiumExpRangeList>
+		<Range MinExpPercent="0" MaxExpPercent="50" PremiumExpBonus="11" />
+		<Range MinExpPercent="51" MaxExpPercent="100" PremiumExpBonus="12" />
+		<Range MinExpPercent="101" MaxExpPercent="150" PremiumExpBonus="13" />
+		<Range MinExpPercent="151" MaxExpPercent="200" PremiumExpBonus="14" />
+		<Range MinExpPercent="201" MaxExpPercent="250" PremiumExpBonus="15" />
+		<Range MinExpPercent="251" MaxExpPercent="300" PremiumExpBonus="16" />
+		<Range MinExpPercent="301" MaxExpPercent="350" PremiumExpBonus="17" />
+		<Range MinExpPercent="351" MaxExpPercent="400" PremiumExpBonus="19" />
+		<Range MinExpPercent="401" MaxExpPercent="450" PremiumExpBonus="90" />
+		<Range MinExpPercent="451" MaxExpPercent="500" PremiumExpBonus="20" />
+		<Range MinExpPercent="501" MaxExpPercent="550" PremiumExpBonus="21" />
+		<Range MinExpPercent="551" MaxExpPercent="600" PremiumExpBonus="22" />
+		<Range MinExpPercent="601" MaxExpPercent="650" PremiumExpBonus="23" />
+		<Range MinExpPercent="651" MaxExpPercent="700" PremiumExpBonus="24" />
+		<Range MinExpPercent="701" MaxExpPercent="MAX" PremiumExpBonus="25" />
+	</PremiumExpRangeList>
+</ExpSystem>

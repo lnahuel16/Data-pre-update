@@ -1,0 +1,950 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2024 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### MonsterGroupRegenSystem ###
+//	SpawnNotice: Enables or disabled the spawn notice configurable in GroupSettings section, 0/1
+//	MonsterKillRewardType: monsters kill reward loot type
+//		~ 0: Last Hit
+//		~ 1: Most Damage
+//
+// ### MonsterGroupRegenSystem::GroupSettings::Group ###
+//	Enable: Deactivates or activates specific group spawn, 0/1
+//	Index: Group number definition, unique in the section
+//	Duration: Time after which monsters will be deleted if not killed, minutes, if -1 is specified then monsters remain until killed
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ If Duration is set to longer than next spawn schedule then monsters are being removed on a basis of schedule higher priority spawn
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//	MapNumber: Map to spawn the Monster Group on
+//	BossMonsterIndex: Index of Boss Monster for the Group
+//	BossMonsterName: Name of Boss Monster, used for in-file information only
+//	AllowMove: Determines whether group monsters will be moving after spawn or not, 0/1
+//	SpawnNotice: Notice to display in-game upon spawn of the monsters group
+//	DespawnNotice: Notice to display in-game upon despawn of the monsters group
+//
+// ### MonsterGroupRegenSystem::SpotSettings::Group ###
+//	Index: Index of Group number, references to setting from GroupSettings section
+//	StartX: Start X coordinate of spot spawn location for the Monster of the Group (StartX must be greater than EndX)
+//	StartY: Start Y coordinate of spot spawn location for the Monster of the Group (StartY must be greater than EndY)
+//	EndX: End X coordinate of spot spawn location for the Monster of the Group
+//	EndY: End Y coordinate of spot spawn location for the Monster of the Group
+//
+// ### MonsterGroupRegenSystem::MonsterSettings::Group ###
+//	Index: Index of Group number, references to setting from GroupSettings section
+//
+// ### MonsterGroupRegenSystem::MonsterSettings::Group::Monster ###
+//	Index: Index of a monster belonging to the group, refer to MonsterList.xml
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Boss Monster must be defined in first row of the section
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//	MoveRange: Distance in tiles of how far the monsters can move from initial location after spawn
+//	SpawnType: Determines relation to BossMonsterIndex of specific group, if set to higher than 0 the monsters will be treated as minions and spawned around the boss.
+//			   Value specified in SpawnType will be used as distance the monsters will be spawned from the boss. Boss monsters should always be set with value 0
+//	Count: Count of monsters of specified type to spawn
+//	OverrideDefaultSettings: Determines whether to use monster attributes from MonsterList.xml or override them with attributes defined from this file, 0/1
+//	EventID: ID of event item bag type defined in ItemBagScript.lua
+//	HP: Value of health to set for specified monster
+//	DamageMin: Value of minimum damage to set for specified monster
+//	DamageMax: Value of maximum damage to set for specified monster
+//	Defense: Value of defense to set for specified monster
+//	AttackRate: Value of Attack Rate to set for specified monster
+//	DefenseRate: Value of Defense Rate to set for specified monster
+//	EliteMark: Whether or not, disaplay elite mark under boss monster, 0/1	 
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Override values of monster attributes applies only if OverrideDefaultSettings is set to 1
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// ### MonsterGroupRegenSystem::SpawnSettings::Group ###
+//	Index: Index of Group number, references to setting from GroupSettings section
+//
+// ### MonsterGroupRegenSystem::SpawnSettings::Group::Spawn ###
+//	DayOfMonth: Day of month the spawn will run on, 1-31 or -1 for any day
+//	DayOfWeek: Day of a week the spawn will run on:
+//		~ 1: Sunday
+//		~ 2: Monday
+//		~ 3: Tuesday
+//		~ 4: Wednesday
+//		~ 5: Thursday
+//		~ 6: Friday
+//		~ 7: Saturday
+//		~ -1: every day
+//	Hour: Start hour for the spawn, 0-23
+//	Minute: Start minute for the spawn, 0-59
+//	AppearanceRate: Chance to process specified spawn, expressed in percent, 0-100
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+
+<MonsterGroupRegenSystem SpawnNotice="1" MonsterKillRewardType="0">
+	<GroupSettings>
+        <!-- Medusa -->
+		<Group Enable="1" Index="0" Duration="90" MapNumber="56" BossMonsterIndex="561" BossMonsterName="Medusa" SpawnNotice="Medusa y sus alidos invadieron Calmness" DespawnNotice="Medusa vencio a los guerreros." />
+		
+        <!-- Erohim -->
+        <Group Enable="1" Index="1" Duration="90" MapNumber="31" BossMonsterIndex="295" BossMonsterName="Erohim" AllowMove="1" SpawnNotice="Erohim aparecio en el puente de Land of Trials!" DespawnNotice="Erohim vencio a los dueños del castillo!" PreNotice="Erohim invadira Land of Trials en %d minutes" />
+        
+        <!-- Core Magriffy -->
+        <Group Enable="0" Index="2" Duration="90" MapNumber="110" BossMonsterIndex="716" BossMonsterName="Core Magriffy" SpawnNotice="Core Magriffy aparecio en Nars" DespawnNotice="Nadie pudo destruir al Core Magriffy" PreNotice="Core Magriffy aparecera en Nars en %d minutes"/>
+        
+        <!-- Lord Silvester -->
+        <Group Enable="0" Index="3" Duration="90" MapNumber="100" BossMonsterIndex="673" BossMonsterName="Lord Silvester" SpawnNotice="Lord Silvester aparecio en Uruk Mountain" DespawnNotice="Nadie pudo destruir a Rocky." PreNotice="Lord Silvester aparecera en Uruk Mountain en %d minutes"/>
+        
+        <!-- Kundun7 Kalima -->
+		<Group Enable="0" Index="4" Duration="90" MapNumber="36" BossMonsterIndex="275" BossMonsterName="Kundum" AllowMove="0" SpawnNotice="Kundun invadio Kalima 7" DespawnNotice="Kundun desaparecio de Kalima 7" PreNotice="Kundun aparecera en Kalima 7 en %d Minutos" />
+		
+        <!-- (Elite) Underground Persona -->
+        <Group Enable="0" Index="5" Duration="90" MapNumber="137" BossMonsterIndex="908" BossMonsterName="(Elite) Underground Persona" AllowMove="0" SpawnNotice="(Elite) Underground Persona invadio Kanturu Underground" PreNotice="(Elite) Underground Persona invadira Kanturu Underground en %d Minutos" />
+        
+        <!-- (Elite) Underground Twin Tale -->
+        <Group Enable="0" Index="6" Duration="90" MapNumber="137" BossMonsterIndex="909" BossMonsterName="(Elite) Underground Twin Tale" AllowMove="0" SpawnNotice="(Elite) Underground Twin Tale invadio Kanturu Underground" PreNotice="(Elite) Underground Twin Tale invadira Kanturu Underground en %d Minutos" />
+        
+        <!-- (Elite) Underground Dreadfear -->
+        <Group Enable="0" Index="7" Duration="90" MapNumber="137" BossMonsterIndex="910" BossMonsterName="(Elite) Underground Dreadfear" AllowMove="0" SpawnNotice="(Elite) Underground Dreadfear invadio Kanturu Underground" PreNotice="(Elite) Underground Dreadfear invadira Kanturu Underground en %d Minutos" />
+        
+        <!-- (Elite) Magma Gladiator -->
+        <Group Enable="0" Index="8" Duration="90" MapNumber="138" BossMonsterIndex="914" BossMonsterName="(Elite) Magma Gladiator" AllowMove="0" SpawnNotice="(Elite) Magma Gladiator invadio Ignis Volcano" PreNotice="(Elite) Magma Gladiator invadira Ignis Volcano en %d Minutos" />
+        
+        <!-- (Elite) Magma Hook -->
+        <Group Enable="0" Index="9" Duration="90" MapNumber="138" BossMonsterIndex="915" BossMonsterName="(Elite) Magma Hook" AllowMove="0" SpawnNotice="(Elite) Magma Hook invadio Ignis Volcano" PreNotice="(Elite) Magma Hook invadira Ignis Volcano en %d Minutos" />
+        
+        <!-- (Elite) Magma Shaman -->
+        <Group Enable="0" Index="10" Duration="90" MapNumber="138" BossMonsterIndex="916" BossMonsterName="(Elite) Magma Shaman" AllowMove="0" SpawnNotice="(Elite) Magma Shaman invadio Ignis Volcano" PreNotice="(Elite) Magma Shaman invadira Ignis Volcano en %d Minutos" />
+        
+        <!-- (Elite) Bloody Wolf of Fresh Blood -->
+        <Group Enable="0" Index="11" Duration="90" MapNumber="140" BossMonsterIndex="930" BossMonsterName="(Elite) Bloody Wolf of Fresh Blood" AllowMove="1" SpawnNotice="(Elite) Bloody Wolf of Fresh Blood invadio Bloody Tarkan" PreNotice="(Elite) Bloody Wolf of Fresh Blood invadira Bloody Tarkan en %d Minutos" />
+        
+        <!-- (Elite) Bloody Beam Knight -->
+        <Group Enable="0" Index="12" Duration="90" MapNumber="140" BossMonsterIndex="931" BossMonsterName="(Elite) Bloody Beam Knight" AllowMove="1" SpawnNotice="(Elite) Bloody Beam Knight invadio Bloody Tarkan" PreNotice="(Elite) Bloody Beam Knight invadira Bloody Tarkan en %d Minutos" />
+        
+        <!-- (Elite) Bloody Tantalus -->
+        <Group Enable="0" Index="13" Duration="90" MapNumber="140" BossMonsterIndex="932" BossMonsterName="(Elite) Bloody Tantalus" AllowMove="1" SpawnNotice="(Elite) Bloody Tantalus invadio Bloody Tarkan" PreNotice="(Elite) Bloody Tantalus invadira Bloody Tarkan en %d Minutos" />
+        
+        <!-- (Elite) Storm Guard -->
+        <Group Enable="0" Index="14" Duration="90" MapNumber="141" BossMonsterIndex="945" BossMonsterName="(Elite) Storm Guard" AllowMove="1" SpawnNotice="(Elite) Storm Guard invadio Tormenta Island" PreNotice="(Elite) Storm Guard invadira Tormenta Island en %d Minutos" />
+        
+        <!-- (Elite) Storm Reaper -->
+        <Group Enable="0" Index="15" Duration="90" MapNumber="141" BossMonsterIndex="946" BossMonsterName="(Elite) Storm Reaper" AllowMove="1" SpawnNotice="(Elite) Storm Reaper invadio Tormenta Island" PreNotice="(Elite) Storm Reaper invadira Tormenta Island en %d Minutos" />
+        
+        <!-- (Elite) Storm Fiend -->
+        <Group Enable="0" Index="16" Duration="90" MapNumber="141" BossMonsterIndex="947" BossMonsterName="(Elite) Storm Fiend" AllowMove="1" SpawnNotice="(Elite) Storm Fiend invadio Tormenta Island" PreNotice="(Elite) Storm Fiend invadira Tormenta Island en %d Minutos" />
+        
+        <!-- (Elite) Twisted Crypta -->
+        <Group Enable="0" Index="17" Duration="90" MapNumber="142" BossMonsterIndex="958" BossMonsterName="(Elite) Twisted Crypta" AllowMove="1" SpawnNotice="(Elite) Twisted Crypta invadio Twisted Karutan" PreNotice="(Elite) Twisted Crypta invadira Twisted Karutan en %d Minutos" />
+        
+        <!-- (Elite) Twisted Gollock -->
+        <Group Enable="0" Index="18" Duration="90" MapNumber="142" BossMonsterIndex="959" BossMonsterName="(Elite) Twisted Gollock" AllowMove="1" SpawnNotice="(Elite) Twisted Gollock invadio Twisted Karutan" PreNotice="(Elite) Twisted Gollock invadira Twisted Karutan en %d Minutos" />
+        
+        <!-- (Elite) Twisted Condra -->
+        <Group Enable="0" Index="19" Duration="90" MapNumber="142" BossMonsterIndex="960" BossMonsterName="(Elite) Twisted Condra" AllowMove="1" SpawnNotice="(Elite) Twisted Condra invadio Twisted Karutan" PreNotice="(Elite) Twisted Condra invadira Twisted Karutan en %d Minutos" />
+        
+        <!-- Gens Goblin -->
+        <Group Enable="1" Index="20" Duration="90" MapNumber="63" BossMonsterIndex="652" BossMonsterName="Gens Goblin" SpawnNotice="Gens Goblin aparecio en Vulcanus" DespawnNotice="Nadie pudo destruir al Gens Goblin" PreNotice="Gens Goblin aparecera en Vulcanus en %d minutes"/>
+        
+        <!-- (Elite) Devil Sword -->
+        <Group Enable="0" Index="21" Duration="90" MapNumber="143" BossMonsterIndex="966" BossMonsterName="(Elite) Devil Sword" AllowMove="1" SpawnNotice="(Elite) Devil Sword invadio Kardamahal Underground Temple" PreNotice="(Elite) Devil Sword invadira Kardamahal Underground Temple en %d Minutos" />
+        
+        <!-- (Elite) Devil Scythe -->
+        <Group Enable="0" Index="22" Duration="90" MapNumber="143" BossMonsterIndex="967" BossMonsterName="(Elite) Devil Scythe" AllowMove="1" SpawnNotice="(Elite) Devil Scythe invadio Kardamahal Underground Temple" PreNotice="(Elite) Devil Scythe invadira Kardamahal Underground Temple en %d Minutos" />
+        
+        <!-- (Elite) Devil Sorcerer -->
+        <Group Enable="0" Index="23" Duration="90" MapNumber="143" BossMonsterIndex="968" BossMonsterName="(Elite) Devil Sorcerer" AllowMove="1" SpawnNotice="(Elite) Devil Sorcerer invadio Kardamahal Underground Temple" PreNotice="(Elite) Devil Sorcerer invadira Kardamahal Underground Temple en %d Minutos" />
+        
+        <!-- (Elite) Shadow Master of Destruction -->
+        <Group Enable="0" Index="24" Duration="90" MapNumber="144" BossMonsterIndex="972" BossMonsterName="(Elite) Devil Sword" AllowMove="1" SpawnNotice="(Elite) Shadow Master of Destruction invadio Swamp of Destruction" PreNotice="(Elite) Shadow Master of Destruction invadira Swamp of Destruction en %d Minutos" />
+        
+        <!-- (Elite) Napin of Destruction -->
+        <Group Enable="0" Index="25" Duration="90" MapNumber="144" BossMonsterIndex="973" BossMonsterName="(Elite) Devil Scythe" AllowMove="1" SpawnNotice="(Elite) Napin of Destruction invadio Swamp of Destruction" PreNotice="(Elite) Napin of Destruction invadira Swamp of Destruction en %d Minutos" />
+        
+        <!-- (Elite) Sapi Queen of Destruction -->
+        <Group Enable="0" Index="26" Duration="90" MapNumber="144" BossMonsterIndex="974" BossMonsterName="(Elite) Devil Sorcerer" AllowMove="1" SpawnNotice="(Elite) Sapi Queen of Destruction invadio Swamp of Destruction" PreNotice="(Elite) Sapi Queen of Destruction invadira Swamp of Destruction en %d Minutos" />
+        
+        <!-- Cursed Santa -->
+        <Group Enable="0" Index="27" Duration="90" MapNumber="62" BossMonsterIndex="476" BossMonsterName="Cursed Santa" AllowMove="1" SpawnNotice="Cursed Santa invadio Santa Village" PreNotice="Cursed Santa invadira Santa Village en %d Minutos" />
+        
+        <!-- Faraona Rubi -->
+        <Group Enable="1" Index="28" Duration="90" MapNumber="76" BossMonsterIndex="618" BossMonsterName="Faraona Rubi" AllowMove="1" SpawnNotice="Faraona Rubi aparecio en su guarida" PreNotice="Faraona Rubi aparecera en su guarida en %d Minutos" />
+        
+        <!-- (Elite) Aquila Warrior -->
+        <Group Enable="1" Index="29" Duration="90" MapNumber="145" BossMonsterIndex="978" BossMonsterName="(Elite) Aquila Warrior" AllowMove="1" SpawnNotice="(Elite) Aquila Warrior invadio Aquilas Temple" PreNotice="(Elite) Aquila Warrior invadira Aquilas Temple en %d Minutos" />
+        
+        <!-- (Elite) Aquila Gunner -->
+        <Group Enable="1" Index="30" Duration="90" MapNumber="145" BossMonsterIndex="979" BossMonsterName="(Elite) Aquila Gunner" AllowMove="1" SpawnNotice="(Elite) Aquila Gunner invadio Aquilas Temple" PreNotice="(Elite) Aquila Gunner invadira Aquilas Temple en %d Minutos" />
+        
+        <!-- (Elite) Aquila Magician -->
+        <Group Enable="1" Index="31" Duration="90" MapNumber="145" BossMonsterIndex="980" BossMonsterName="(Elite) Aquila Magician" AllowMove="1" SpawnNotice="(Elite) Aquila Magician invadio Aquilas Temple" PreNotice="(Elite) Aquila Magician invadira Aquilas Temple en %d Minutos" />
+        
+        <!-- Kronos -->
+        <Group Enable="1" Index="32" Duration="90" MapNumber="8" BossMonsterIndex="647" BossMonsterName="Kronos" AllowMove="1" SpawnNotice="Kronos aparecio en Tarkan" PreNotice="Kronos aparecera en Tarkan en %d Minutos" />
+        
+        <!-- Seraphon 1 -->
+        <Group Enable="1" Index="33" Duration="90" MapNumber="0" BossMonsterIndex="648" BossMonsterName="Seraphon" AllowMove="1" SpawnNotice="El 1er Seraphon llego a Lorencia!!" PreNotice="El 1er Seraphon llegara a Lorencia en %d Minutos" />
+        
+        <!-- Seraphon 2 -->
+        <Group Enable="1" Index="34" Duration="90" MapNumber="0" BossMonsterIndex="648" BossMonsterName="Seraphon" AllowMove="1" SpawnNotice="El 2do Seraphon llego a Lorencia!!" PreNotice="El 2do Seraphon llegara a Lorencia en %d Minutos" />
+        
+        <!-- Seraphon 3 -->
+        <Group Enable="1" Index="35" Duration="90" MapNumber="0" BossMonsterIndex="648" BossMonsterName="Seraphon" AllowMove="1" SpawnNotice="El 3er Seraphon llego a Lorencia!!" PreNotice="El 3er Seraphon llegara a Lorencia en %d Minutos" />
+    
+        <!-- Seraphon 4 -->
+        <Group Enable="1" Index="36" Duration="90" MapNumber="0" BossMonsterIndex="648" BossMonsterName="Seraphon" AllowMove="1" SpawnNotice="El 4to Seraphon llego a Lorencia!!" PreNotice="El 4to Seraphon llegara a Lorencia en %d Minutos" />
+        
+        <!-- (Elite) Giant Mammoth of Oblivion -->
+        <Group Enable="1" Index="37" Duration="90" MapNumber="146" BossMonsterIndex="986" BossMonsterName="(Elite) Giant Mammoth of Oblivion" AllowMove="1" SpawnNotice="(Elite) Giant Mammoth of Oblivion invadio Raklion of Oblivion" PreNotice="(Elite) Giant Mammoth of Oblivion invadira Raklion of Oblivion en %d Minutos" />
+        
+        <!-- (Elite) Giant of Oblivion -->
+        <Group Enable="1" Index="38" Duration="90" MapNumber="146" BossMonsterIndex="987" BossMonsterName="(Elite) Giant of Oblivion" AllowMove="1" SpawnNotice="(Elite) Giant of Oblivion invadio Raklion of Oblivion" PreNotice="(Elite) Giant of Oblivion invadira Raklion of Oblivion en %d Minutos" />
+        
+        <!-- (Elite) Iron Knight of Oblivion -->
+        <Group Enable="1" Index="39" Duration="90" MapNumber="146" BossMonsterIndex="988" BossMonsterName="(Elite) Iron Knight of Oblivion" AllowMove="1" SpawnNotice="(Elite) Iron Knight of Oblivion invadio Raklion of Oblivion" PreNotice="(Elite) Iron Knight of Oblivion invadira Raklion of Oblivion en %d Minutos" />
+	</GroupSettings>
+ 
+	<SpotSettings>
+        <!-- Medusa -->
+		<Group Index="0">
+			<Area StartX="50"  StartY="103" EndX="57"  EndY="114" />
+			<Area StartX="127" StartY="162" EndX="136" EndY="171" />
+			<Area StartX="149" StartY="10"  EndX="162" EndY="19" />
+			<Area StartX="178" StartY="114" EndX="184" EndY="129" />
+		</Group>
+        
+        <!-- Erohim -->
+		<Group Index="1">
+			<Area StartX="227"  StartY="62" EndX="228"  EndY="64" />
+		</Group>
+        
+        <!-- Core Magriffy -->
+        <Group Index="2">
+			<Area StartX="147"  StartY="141" EndX="152"  EndY="147" />
+		</Group>
+        
+        <!-- Lord Silvester -->
+        <Group Index="3">
+			<Area StartX="126"  StartY="108" EndX="134"  EndY="120" />
+		</Group>
+        
+         <!-- Kundun -->
+        <Group Index="4">
+			<Area StartX="26" StartY="76" EndX="28" EndY="77" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Underground Persona -->
+		<Group Index="5">
+			<Area StartX="55" StartY="9" EndX="56" EndY="10" />
+            <Area StartX="22" StartY="237" EndX="23" EndY="238" />
+            <Area StartX="98" StartY="14" EndX="99" EndY="15" />
+            <Area StartX="228" StartY="240" EndX="229" EndY="241" />
+            <Area StartX="210" StartY="15" EndX="211" EndY="16" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Underground Twin Tale -->
+		<Group Index="6">
+			<Area StartX="55" StartY="9" EndX="56" EndY="10" />
+            <Area StartX="22" StartY="237" EndX="23" EndY="238" />
+            <Area StartX="98" StartY="14" EndX="99" EndY="15" />
+            <Area StartX="228" StartY="240" EndX="229" EndY="241" />
+            <Area StartX="210" StartY="15" EndX="211" EndY="16" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Underground Dreadfear -->
+		<Group Index="7">
+			<Area StartX="55" StartY="9" EndX="56" EndY="10" />
+            <Area StartX="22" StartY="237" EndX="23" EndY="238" />
+            <Area StartX="98" StartY="14" EndX="99" EndY="15" />
+            <Area StartX="228" StartY="240" EndX="229" EndY="241" />
+            <Area StartX="210" StartY="15" EndX="211" EndY="16" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Magma Gladiator -->
+		<Group Index="8">
+			<Area StartX="171" StartY="40" EndX="173" EndY="43" />
+            <Area StartX="30" StartY="135" EndX="33" EndY="138" />
+            <Area StartX="105" StartY="37" EndX="107" EndY="40" />
+            <Area StartX="47" StartY="223" EndX="49" EndY="226" />
+            <Area StartX="214" StartY="196" EndX="211" EndY="199" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Magma Hook -->
+		<Group Index="9">
+			<Area StartX="171" StartY="40" EndX="173" EndY="43" />
+            <Area StartX="30" StartY="135" EndX="33" EndY="138" />
+            <Area StartX="105" StartY="37" EndX="107" EndY="40" />
+            <Area StartX="47" StartY="223" EndX="49" EndY="226" />
+            <Area StartX="214" StartY="196" EndX="211" EndY="199" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Magma Shaman -->
+		<Group Index="10">
+			<Area StartX="171" StartY="40" EndX="173" EndY="43" />
+            <Area StartX="30" StartY="135" EndX="33" EndY="138" />
+            <Area StartX="105" StartY="37" EndX="107" EndY="40" />
+            <Area StartX="47" StartY="223" EndX="49" EndY="226" />
+            <Area StartX="214" StartY="196" EndX="211" EndY="199" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Bloody Wolf of Fresh Blood -->
+		<Group Index="11">
+			<Area StartX="20" StartY="53" EndX="25" EndY="58" />
+            <Area StartX="240" StartY="215" EndX="245" EndY="220" />
+            <Area StartX="77" StartY="108" EndX="80" EndY="110" />
+            <Area StartX="20" StartY="221" EndX="23" EndY="226" />
+            <Area StartX="239" StartY="27" EndX="241" EndY="30" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Bloody Beam Knight -->
+		<Group Index="12">
+			<Area StartX="20" StartY="53" EndX="25" EndY="58" />
+            <Area StartX="240" StartY="215" EndX="245" EndY="220" />
+            <Area StartX="77" StartY="108" EndX="80" EndY="110" />
+            <Area StartX="20" StartY="221" EndX="23" EndY="226" />
+            <Area StartX="239" StartY="27" EndX="241" EndY="30" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Bloody Tantalus -->
+		<Group Index="13">
+			<Area StartX="20" StartY="53" EndX="25" EndY="58" />
+            <Area StartX="240" StartY="215" EndX="245" EndY="220" />
+            <Area StartX="77" StartY="108" EndX="80" EndY="110" />
+            <Area StartX="20" StartY="221" EndX="23" EndY="226" />
+            <Area StartX="239" StartY="27" EndX="241" EndY="30" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Storm Guard -->
+		<Group Index="14">
+			<Area StartX="219" StartY="223" EndX="223" EndY="227" />
+            <Area StartX="85" StartY="241" EndX="89" EndY="245" />
+            <Area StartX="125" StartY="34" EndX="129" EndY="38" />
+            <Area StartX="201" StartY="32" EndX="205" EndY="36" />
+            <Area StartX="83" StartY="11" EndX="87" EndY="15" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Storm Reaper -->
+		<Group Index="15">
+			<Area StartX="219" StartY="223" EndX="223" EndY="227" />
+            <Area StartX="85" StartY="241" EndX="89" EndY="245" />
+            <Area StartX="125" StartY="34" EndX="129" EndY="38" />
+            <Area StartX="201" StartY="32" EndX="205" EndY="36" />
+            <Area StartX="83" StartY="11" EndX="87" EndY="15" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Storm Fiend -->
+		<Group Index="16">
+			<Area StartX="219" StartY="223" EndX="223" EndY="227" />
+            <Area StartX="85" StartY="241" EndX="89" EndY="245" />
+            <Area StartX="125" StartY="34" EndX="129" EndY="38" />
+            <Area StartX="201" StartY="32" EndX="205" EndY="36" />
+            <Area StartX="83" StartY="11" EndX="87" EndY="15" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Twisted Crypta -->
+		<Group Index="17">
+			<Area StartX="226" StartY="54" EndX="223" EndY="57" />
+            <Area StartX="224" StartY="197" EndX="222" EndY="195" />
+            <Area StartX="122" StartY="23" EndX="124" EndY="25" />
+            <Area StartX="25" StartY="116" EndX="27" EndY="118" />
+            <Area StartX="88" StartY="231" EndX="87" EndY="232" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Twisted Gollock -->
+		<Group Index="18">
+			<Area StartX="226" StartY="54" EndX="223" EndY="57" />
+            <Area StartX="224" StartY="197" EndX="222" EndY="195" />
+            <Area StartX="122" StartY="23" EndX="124" EndY="25" />
+            <Area StartX="25" StartY="116" EndX="27" EndY="118" />
+            <Area StartX="88" StartY="231" EndX="87" EndY="232" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Twisted Condra -->
+		<Group Index="19">
+			<Area StartX="226" StartY="54" EndX="223" EndY="57" />
+            <Area StartX="224" StartY="197" EndX="222" EndY="195" />
+            <Area StartX="122" StartY="23" EndX="124" EndY="25" />
+            <Area StartX="25" StartY="116" EndX="27" EndY="118" />
+            <Area StartX="88" StartY="231" EndX="87" EndY="232" />
+		</Group>
+        
+        <!-- Gens Goblin -->
+        <Group Index="20">
+			<Area StartX="210"  StartY="130" EndX="211"  EndY="131" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Devil Sword -->
+		<Group Index="21">
+			<Area StartX="11" StartY="10" EndX="12" EndY="11" />
+			<Area StartX="241" StartY="53" EndX="242" EndY="51" />
+			<Area StartX="241" StartY="88" EndX="242" EndY="89" />
+			<Area StartX="64" StartY="87" EndX="66" EndY="89" />
+			<Area StartX="106" StartY="80" EndX="108" EndY="81" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Devil Scythe -->
+		<Group Index="22">
+			<Area StartX="11" StartY="10" EndX="12" EndY="11" />
+			<Area StartX="241" StartY="53" EndX="242" EndY="51" />
+			<Area StartX="241" StartY="88" EndX="242" EndY="89" />
+			<Area StartX="64" StartY="87" EndX="66" EndY="89" />
+			<Area StartX="106" StartY="80" EndX="108" EndY="81" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Devil Sorcerer -->
+		<Group Index="23">
+			<Area StartX="11" StartY="10" EndX="12" EndY="11" />
+			<Area StartX="241" StartY="53" EndX="242" EndY="51" />
+			<Area StartX="241" StartY="88" EndX="242" EndY="89" />
+			<Area StartX="64" StartY="87" EndX="66" EndY="89" />
+			<Area StartX="106" StartY="80" EndX="108" EndY="81" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Shadow Master of Destruction -->
+		<Group Index="24">
+			<Area StartX="25" StartY="19" EndX="27" EndY="21" />
+			<Area StartX="27" StartY="232" EndX="29" EndY="234" />
+			<Area StartX="204" StartY="233" EndX="206" EndY="235" />
+			<Area StartX="191" StartY="15" EndX="193" EndY="17" />
+			<Area StartX="239" StartY="80" EndX="238" EndY="81" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Napin of Destruction -->
+		<Group Index="25">
+			<Area StartX="25" StartY="19" EndX="27" EndY="21" />
+			<Area StartX="27" StartY="232" EndX="29" EndY="234" />
+			<Area StartX="204" StartY="233" EndX="206" EndY="235" />
+			<Area StartX="191" StartY="15" EndX="193" EndY="17" />
+			<Area StartX="239" StartY="80" EndX="238" EndY="81" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Sapi Queen of Destruction -->
+		<Group Index="26">
+			<Area StartX="25" StartY="19" EndX="27" EndY="21" />
+			<Area StartX="27" StartY="232" EndX="29" EndY="234" />
+			<Area StartX="204" StartY="233" EndX="206" EndY="235" />
+			<Area StartX="191" StartY="15" EndX="193" EndY="17" />
+			<Area StartX="239" StartY="80" EndX="238" EndY="81" />
+		</Group>     
+        
+        <!-- Cursed Santa -->
+		<Group Index="27">
+			<Area StartX="176" StartY="179" EndX="175" EndY="178" />
+		</Group>       
+        
+        <!-- Faraona Rubi -->
+		<Group Index="28">
+			<Area StartX="47" StartY="218" EndX="47" EndY="218" />
+		</Group> 
+        
+        <!-- Invasion de (Elite) Aquila Warrior -->
+		<Group Index="29">
+			<Area StartX="61" StartY="13" EndX="62" EndY="14" />
+			<Area StartX="182" StartY="13" EndX="183" EndY="14" />
+			<Area StartX="12" StartY="174" EndX="13" EndY="175" />
+			<Area StartX="232" StartY="129" EndX="233" EndY="130" />
+			<Area StartX="84" StartY="217" EndX="85" EndY="218" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Aquila Gunner -->
+		<Group Index="30">
+			<Area StartX="61" StartY="13" EndX="62" EndY="14" />
+			<Area StartX="182" StartY="13" EndX="183" EndY="14" />
+			<Area StartX="12" StartY="174" EndX="13" EndY="175" />
+			<Area StartX="232" StartY="129" EndX="233" EndY="130" />
+			<Area StartX="84" StartY="217" EndX="85" EndY="218" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Aquila Magician -->
+		<Group Index="31">
+			<Area StartX="61" StartY="13" EndX="62" EndY="14" />
+			<Area StartX="182" StartY="13" EndX="183" EndY="14" />
+			<Area StartX="12" StartY="174" EndX="13" EndY="175" />
+			<Area StartX="232" StartY="129" EndX="233" EndY="130" />
+			<Area StartX="84" StartY="217" EndX="85" EndY="218" />
+		</Group>     
+        
+        <!-- Kronos -->
+		<Group Index="32">
+			<Area StartX="30" StartY="225" EndX="31" EndY="226" />
+		</Group>   
+        
+        <!-- Seraphon 1 -->
+		<Group Index="33">
+			<Area StartX="36"  StartY="35" EndX="37"  EndY="36" />
+			<Area StartX="31" StartY="226" EndX="32" EndY="227" />
+			<Area StartX="193" StartY="230"  EndX="192" EndY="231" />
+			<Area StartX="231" StartY="53" EndX="232" EndY="54" />
+		</Group> 
+        
+        <!-- Seraphon 2 -->
+		<Group Index="34">
+			<Area StartX="36"  StartY="35" EndX="37"  EndY="36" />
+			<Area StartX="31" StartY="226" EndX="32" EndY="227" />
+			<Area StartX="193" StartY="230"  EndX="192" EndY="231" />
+			<Area StartX="231" StartY="53" EndX="232" EndY="54" />
+		</Group> 
+        
+        <!-- Seraphon 3 -->
+		<Group Index="35">
+			<Area StartX="36"  StartY="35" EndX="37"  EndY="36" />
+			<Area StartX="31" StartY="226" EndX="32" EndY="227" />
+			<Area StartX="193" StartY="230"  EndX="192" EndY="231" />
+			<Area StartX="231" StartY="53" EndX="232" EndY="54" />
+		</Group> 
+        
+        <!-- Seraphon 4 -->
+		<Group Index="36">
+			<Area StartX="36"  StartY="35" EndX="37"  EndY="36" />
+			<Area StartX="31" StartY="226" EndX="32" EndY="227" />
+			<Area StartX="193" StartY="230"  EndX="192" EndY="231" />
+			<Area StartX="231" StartY="53" EndX="232" EndY="54" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Giant Mammoth of Oblivion -->
+		<Group Index="37">
+			<Area StartX="238" StartY="43" EndX="239" EndY="44" />
+			<Area StartX="74" StartY="93" EndX="73" EndY="94" />
+			<Area StartX="19" StartY="138" EndX="18" EndY="137" />
+			<Area StartX="239" StartY="146" EndX="238" EndY="147" />
+			<Area StartX="175" StartY="232" EndX="176" EndY="233" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Giant of Oblivion -->
+		<Group Index="38">
+			<Area StartX="238" StartY="43" EndX="239" EndY="44" />
+			<Area StartX="74" StartY="93" EndX="73" EndY="94" />
+			<Area StartX="19" StartY="138" EndX="18" EndY="137" />
+			<Area StartX="239" StartY="146" EndX="238" EndY="147" />
+			<Area StartX="175" StartY="232" EndX="176" EndY="233" />
+		</Group>
+        
+        <!-- Invasion de (Elite) Iron Knight of Oblivion -->
+		<Group Index="39">
+			<Area StartX="238" StartY="43" EndX="239" EndY="44" />
+			<Area StartX="74" StartY="93" EndX="73" EndY="94" />
+			<Area StartX="19" StartY="138" EndX="18" EndY="137" />
+			<Area StartX="239" StartY="146" EndX="238" EndY="147" />
+			<Area StartX="175" StartY="232" EndX="176" EndY="233" />
+		</Group> 
+	</SpotSettings>
+ 
+	<MonsterSettings>
+        <!-- Medusa -->
+		<Group Index="0">
+			<Monster Index="560" SpawnType="0" Count="1" OverrideDefaultSettings="1" EventID="151" HP="25000000" DamageMin="10000" DamageMax="35000" Defense="1000" AttackRate="16000" DefenseRate="1135" EliteMark="0" SendKillNotice="0" KillNotice="%s aniquilo a las Sapi Queen de Medusa! " />
+			<Monster Index="561" SpawnType="0" Count="1" OverrideDefaultSettings="1" EventID="150" HP="700000000" DamageMin="25000" DamageMax="45000" Defense="1450" AttackRate="26000" DefenseRate="3800" EliteMark="0" SendKillNotice="1" KillNotice="%s asesino a Medusa!" />
+        </Group>
+        
+        <!-- Erohim -->
+		<Group Index="1">
+			<Monster Index="295" MoveRange="10" SpawnType="0" Count="1" OverrideDefaultSettings="1" EventID="295" HP="800000000" DamageMin="2000" DamageMax="15000" Defense="3700" AttackRate="30000" DefenseRate="3700" EliteMark="0" SendKillNotice="1" KillNotice="Erohim King fue asesinado por %s !" />		
+		</Group>
+        
+        <!-- Core Magriffy -->
+        <Group Index="2">
+		      <Monster Index="716" SpawnType="0" Count="1" OverrideDefaultSettings="1" EventID="55" HP="800000000" DamageMin="80000" DamageMax="100000" Defense="3000" AttackRate="27500" DefenseRate="5200" EliteMark="0" SendKillNotice="1" KillNotice="Core Magriffy fue asesinado por %s !" />
+        </Group>
+        
+        <!-- Lord Silvester -->
+        <Group Index="3">
+		      <Monster Index="673" SpawnType="0" Count="1" OverrideDefaultSettings="1" EventID="46" HP="750000000" DamageMin="100000" DamageMax="120000" Defense="3000" AttackRate="27500" DefenseRate="5200" EliteMark="0" SendKillNotice="1" KillNotice="Rambo fue asesinado por %s !" />
+        </Group>
+        
+        <!-- Kundun -->
+        <Group Index="4">
+			<Monster Index="275" MoveRange="10" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="26" HP="200000000" DamageMin="2000" DamageMax="3500" Defense="2000" AttackRate="2000" EliteMark="0" SendKillNotice="1" KillNotice="[KUNDUN] %s Asesino al Kundun!" />
+		</Group>
+        
+        <!-- (Elite) Underground Persona -->
+		<Group Index="5">
+			<Monster Index="908" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="908" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Underground Persona fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Underground Twin Tale -->
+		<Group Index="6">
+			<Monster Index="909" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="909" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Underground Twin Tale fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Underground Dreadfear -->
+		<Group Index="7">
+			<Monster Index="910" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="910" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Underground Dreadfear fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Magma Gladiator -->
+		<Group Index="8">
+			<Monster Index="914" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="914" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Magma Gladiator fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Magma Hook -->
+		<Group Index="9">
+			<Monster Index="915" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="915" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Magma Hook fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Magma Shaman -->
+		<Group Index="10">
+			<Monster Index="916" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="916" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Magma Hook fue asesinado por %s !" />
+		</Group>		
+        
+        <!-- (Elite) Bloody Wolf of Fresh Blood -->
+		<Group Index="11">
+			<Monster Index="930" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="930" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Bloody Wolf of Fresh Blood fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Bloody Beam Knight -->
+		<Group Index="12">
+			<Monster Index="931" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="931" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Bloody Beam Knight fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Bloody Tantalus -->
+		<Group Index="13">
+			<Monster Index="932" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="932" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Bloody Tantalus fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Storm Guard -->
+		<Group Index="14">
+			<Monster Index="945" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="945" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Storm Guard fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Storm Reaper -->
+		<Group Index="15">
+			<Monster Index="946" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="946" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Storm Reaper fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Storm Fiend -->
+		<Group Index="16">
+			<Monster Index="947" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="947" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Storm Fiend fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Twisted Crypta -->
+		<Group Index="17">
+			<Monster Index="958" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="958" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Twisted Crypta fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Twisted Gollock -->
+		<Group Index="18">
+			<Monster Index="959" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="959" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Twisted Gollock fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Twisted Condra -->
+		<Group Index="19">
+			<Monster Index="960" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="960" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Twisted Condra fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Gens Goblin -->
+		<Group Index="20">
+			<Monster Index="652" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="40" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="Gens Goblin fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Devil Sword -->
+		<Group Index="21">
+			<Monster Index="966" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="966" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Devil Sword fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Devil Scythe -->
+		<Group Index="22">
+			<Monster Index="967" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="967" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Devil Scythe fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Devil Sorcerer -->
+		<Group Index="23">
+			<Monster Index="968" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="968" HP="90000000" DamageMin="50000" DamageMax="100000" Defense="2750" AttackRate="75000" DefenseRate="7600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Devil Sorcerer fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Shadow Master of Destruction -->
+		<Group Index="24">
+			<Monster Index="972" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="972" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Shadow Master of Destruction fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Napin of Destruction -->
+		<Group Index="25">
+			<Monster Index="973" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="973" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Napin of Destruction fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Sapi Queen of Destruction -->
+		<Group Index="26">
+			<Monster Index="974" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="974" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Sapi Queen of Destruction fue asesinado por %s !" />
+		</Group>
+        
+        <!-- Cursed Santa -->
+		<Group Index="27">
+			<Monster Index="476" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="476" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="Cursed Santa fue acribillado por %s !" />
+		</Group>
+        
+        <!-- Faraona Rubi -->
+		<Group Index="28">
+			<Monster Index="618" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="618" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="Faraona Rubi fue exorcizado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Aquila Warrior -->
+		<Group Index="29">
+			<Monster Index="978" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="978" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Aquila Warrior fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Aquila Gunner -->
+		<Group Index="30">
+			<Monster Index="979" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="979" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Aquila Gunner fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Aquila Magician -->
+		<Group Index="31">
+			<Monster Index="980" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="980" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Aquila Magician fue asesinado por %s !" />
+		</Group>
+        
+        <!-- Kronos -->
+		<Group Index="32">
+			<Monster Index="647" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="647" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="Kronos fue acribillado por %s !" />
+		</Group>
+        
+        <!-- Seraphon 1 -->
+		<Group Index="33">
+			<Monster Index="648" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="648" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="El 1er Seraphon fue masacrado por %s !" />
+		</Group>
+        
+        <!-- Seraphon 2 -->
+		<Group Index="34">
+			<Monster Index="648" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="648" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="El 2do Seraphon fue masacrado por %s !" />
+		</Group>
+        
+        <!-- Seraphon 3 -->
+		<Group Index="35">
+			<Monster Index="648" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="648" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="El 3er Seraphon fue masacrado por %s !" />
+		</Group>
+        
+        <!-- Seraphon 4 -->
+		<Group Index="36">
+			<Monster Index="648" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="648" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="El 4to Seraphon fue masacrado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Giant Mammoth of Oblivion -->
+		<Group Index="37">
+			<Monster Index="978" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="986" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Giant Mammoth of Oblivion fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Giant of Oblivion -->
+		<Group Index="38">
+			<Monster Index="979" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="987" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Giant of Oblivion fue asesinado por %s !" />
+		</Group>
+        
+        <!-- (Elite) Iron Knight of Oblivion -->
+		<Group Index="39">
+			<Monster Index="980" SpawnType="0" Count="1" OverrideDefaultSettings="0" EventID="988" HP="100000000" DamageMin="60000" DamageMax="120000" Defense="3000" AttackRate="85000" DefenseRate="8600" EliteMark="0" SendKillNotice="1" KillNotice="(Elite) Iron Knight of Oblivion fue asesinado por %s !" />
+		</Group>
+        
+	</MonsterSettings>
+ 
+	<SpawnSettings>
+        <!-- Medusa -->
+		<Group Index="0">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="14" Minute="30" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- Erohim -->
+		<Group Index="1">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="18" Minute="00" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- Core Magriffy -->
+        <Group Index="2">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="18" Minute="30" AppearanceRate="0" />
+		</Group> 
+        
+        <!-- Lord Silvester -->
+        <Group Index="3">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="18" Minute="45" AppearanceRate="0" />
+		</Group> 
+        
+         <!-- Kundun -->
+		<Group Index="4">
+		  <Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="12" Minute="30" AppearanceRate="0" />	
+		</Group>
+        
+        <!-- (Elite) Underground Persona -->
+		<Group Index="5">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="00" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Underground Twin Tale -->
+		<Group Index="6">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="00" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Underground Dreadfear -->
+		<Group Index="7">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="00" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Magma Gladiator -->
+		<Group Index="8">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="50" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Magma Hook -->
+		<Group Index="9">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="50" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Magma Shaman -->
+		<Group Index="10">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="50" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Bloody Wolf of Fresh Blood -->
+		<Group Index="11">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="23" Minute="00" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite)  Bloody Beam Knight -->
+		<Group Index="12">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="23" Minute="10" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Bloody Tantalus -->
+		<Group Index="13">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="23" Minute="20" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Storm Guard -->
+		<Group Index="14">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="23" Minute="40" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Storm Reaper -->
+		<Group Index="15">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="23" Minute="50" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Storm Fiend -->
+		<Group Index="16">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="00" Minute="00" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Twisted Crypta -->
+		<Group Index="17">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="00" Minute="00" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Twisted Gollock -->
+		<Group Index="18">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="00" Minute="00" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Twisted Condra -->
+		<Group Index="19">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="00" Minute="00" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- Gens Goblin -->
+		<Group Index="20">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="30" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- (Elite) Devil Sword -->
+		<Group Index="21">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="23" Minute="00" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Devil Scythe -->
+		<Group Index="22">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="23" Minute="00" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Devil Sorcerer -->
+		<Group Index="23">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="23" Minute="00" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Shadow Master of Destruction -->
+		<Group Index="24">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="15" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Napin of Destruction -->
+		<Group Index="25">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="15" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- (Elite) Sapi Queen of Destruction -->
+		<Group Index="26">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="15" AppearanceRate="00" />
+		</Group> 
+        
+        <!-- Cursed Santa -->
+		<Group Index="27">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="01" Minute="00" AppearanceRate="0" />
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="10" Minute="00" AppearanceRate="0" />
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="13" Minute="00" AppearanceRate="0" />
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="16" Minute="00" AppearanceRate="0" />
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="19" Minute="00" AppearanceRate="0" />
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="00" AppearanceRate="0" />
+		</Group> 
+        
+        <!-- Faraona Rubi -->
+		<Group Index="28">
+			<Spawn DayOfMonth="-1" DayOfWeek="6" Hour="22" Minute="00" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- (Elite) Aquila Warrior -->
+		<Group Index="29">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="23" Minute="00" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- (Elite) Aquila Gunner -->
+		<Group Index="30">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="23" Minute="00" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- (Elite) Aquila Magician -->
+		<Group Index="31">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="23" Minute="00" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- Kronos -->
+		<Group Index="32">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="01" Minute="00" AppearanceRate="100" />
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="10" Minute="00" AppearanceRate="100" />
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="13" Minute="00" AppearanceRate="100" />
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="16" Minute="00" AppearanceRate="100" />
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="19" Minute="00" AppearanceRate="100" />
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="00" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- Seraphon 1 -->
+		<Group Index="33">
+			<Spawn DayOfMonth="-1" DayOfWeek="5" Hour="21" Minute="0" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- Seraphon 2 -->
+		<Group Index="34">
+			<Spawn DayOfMonth="-1" DayOfWeek="5" Hour="21" Minute="15" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- Seraphon 3 -->
+		<Group Index="35">
+			<Spawn DayOfMonth="-1" DayOfWeek="5" Hour="21" Minute="30" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- Seraphon 4 -->
+		<Group Index="36">
+			<Spawn DayOfMonth="-1" DayOfWeek="5" Hour="21" Minute="45" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- (Elite) Giant Mammoth of Oblivion -->
+		<Group Index="37">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="15" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- (Elite) Giant of Oblivion -->
+		<Group Index="38">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="15" AppearanceRate="100" />
+		</Group> 
+        
+        <!-- (Elite) (Elite) Iron Knight of Oblivion -->
+		<Group Index="39">
+			<Spawn DayOfMonth="-1" DayOfWeek="-1" Hour="22" Minute="15" AppearanceRate="100" />
+		</Group> 
+
+
+	</SpawnSettings>
+</MonsterGroupRegenSystem>

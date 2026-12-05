@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2019 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == Modify if you know what you do only!
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+//
+// ### ComboSettings ###
+//	Enable: Disables or enables the plugin, 0/1
+//
+// ### ComboSettings::Class ###
+//	Id: Class number:
+//		~ 0: Dark Wizard
+//		~ 1: Dark Knight
+//		~ 2: Fairy Elf
+//		~ 3: Magic Gladiator
+//		~ 4: Dark Lord
+//		~ 5: Summoner
+//		~ 6: Rage Fighter
+//		~ 7: Grow Lancer
+//		~ 8: Rune Wizard
+//		~ 9: Slayer
+//
+//	StaminaCost: Stamina cost, expressed in percentage
+//
+// ### ComboSettings::Class::Skill ###
+//	Pos: Skill use sequence:
+//		~ 0: Always must be casted as firstname
+//		~ 1: Second and third skill, sequence does not matter
+//
+//	SkillId: Skill index, see SkillList.xml
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+<ComboSettings Enabled="1">
+	<Class Id="0" StaminaCost="90" ComboTriggerCount="3"> <!-- Dark Wizard -->
+
+	</Class>
+	
+	<Class Id="1" StaminaCost="2" ComboTriggerCount="3"> <!-- Dark Knight -->
+		<Skill Pos="0" SkillId="19" /> <!-- Falling Slash -->
+		<Skill Pos="0" SkillId="20" /> <!-- Lunge -->
+		<Skill Pos="0" SkillId="21" /> <!-- Uppercut -->
+		<Skill Pos="0" SkillId="22" /> <!-- Cyclone -->
+		<Skill Pos="0" SkillId="23" /> <!-- Slash -->
+		<Skill Pos="0" SkillId="326" /> <!-- Cyclone Strengthener -->
+		<Skill Pos="0" SkillId="327" /> <!-- Slash Strengthener -->
+		<Skill Pos="0" SkillId="328" /> <!-- Falling Slash Strengthener -->
+		<Skill Pos="0" SkillId="329" /> <!-- Lunge Strengthener -->
+		<Skill Pos="0" SkillId="631" /> <!-- Rush -->
+		<Skill Pos="0" SkillId="813" /> <!-- Rush -->
+		<Skill Pos="1" SkillId="330" /> <!-- Twisting Slash Strengthener -->
+		<Skill Pos="1" SkillId="811" /> <!-- Tornado Strengthener -->
+		<Skill Pos="1" SkillId="331" /> <!-- Anger Blow Strengthener -->
+		<Skill Pos="1" SkillId="41" /> <!-- Twisting Slash -->
+		<Skill Pos="1" SkillId="42" /> <!-- Anger Strike -->
+		<Skill Pos="1" SkillId="232" /> <!-- Strike of Destruction -->
+		<Skill Pos="1" SkillId="340" /> <!-- Strike of Destruction Proficiency -->
+		<Skill Pos="1" SkillId="343" /> <!-- Strike of Destruction Mastery -->
+		<Skill Pos="1" SkillId="807" /> <!-- Strike of Destruction Strengthener -->
+		<Skill Pos="1" SkillId="809" /> <!-- Strike of Destruction Mastery -->
+		<Skill Pos="1" SkillId="1202" /> <!-- Strike of Destruction Enhancement Skill -->
+		<Skill Pos="1" SkillId="723" /> <!-- Fire Blow -->
+		<Skill Pos="1" SkillId="1069" /> <!-- Anger Blow Enhancement Skill -->
+		<Skill Pos="1" SkillId="1072" /> <!-- Fire Blow Enhancement Skill -->
+		<Skill Pos="1" SkillId="2043" /> <!-- Destruction of Gale -->
+	</Class>
+	
+	<Class Id="2" StaminaCost="90" ComboTriggerCount="3"> <!-- Fairy Elf -->
+
+	</Class>
+	
+	<Class Id="3" StaminaCost="90" ComboTriggerCount="3"> <!-- Magic Gladiator -->
+
+	
+	</Class>
+	
+	<Class Id="4" StaminaCost="90" ComboTriggerCount="3"> <!-- Dark Lord -->
+
+	</Class>
+	
+	<Class Id="5" StaminaCost="90" ComboTriggerCount="3"> <!-- Summoner -->
+
+	</Class>
+	
+	<Class Id="6" StaminaCost="90" ComboTriggerCount="3"> <!-- Rage Fighter-->
+
+	</Class>
+	
+	<Class Id="7" StaminaCost="90" ComboTriggerCount="3"> <!-- Grow Lancer -->
+
+	</Class>
+	
+	<Class Id="8" StaminaCost="90" ComboTriggerCount="3"> <!-- Rune Wizard -->
+
+
+	</Class>
+	
+	<Class Id="9" StaminaCost="2" ComboTriggerCount="3"> <!-- Slayer -->
+
+        <Skill Pos="0" SkillId="631" /> <!-- Rush -->  
+		<Skill Pos="0" SkillId="326" /> <!-- Cyclone Strengthener -->
+		<Skill Pos="0" SkillId="22" /> <!-- Cyclone -->
+		
+		<Skill Pos="1" SkillId="293" /> <!-- Bat Flock -->
+		<Skill Pos="1" SkillId="781" /> <!-- Bat Flock -->
+		<Skill Pos="1" SkillId="782" /> <!-- Bat Flock -->
+		<Skill Pos="1" SkillId="1159" /> <!-- Bat Flock --> 
+        
+        <Skill Pos="1" SkillId="294" /> <!-- Pierce Attack -->
+		<Skill Pos="1" SkillId="1160" /> <!-- Pierce Attack -->
+		<Skill Pos="1" SkillId="2071" /> <!-- Pierce Attack -->
+        
+	</Class>
+	
+	<Class Id="10" StaminaCost="90" ComboTriggerCount="3"> <!-- Gun Crusher -->
+
+	</Class>
+</ComboSettings>

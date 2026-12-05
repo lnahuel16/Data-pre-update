@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2016 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+//~~ For detailed explanation of the bags system refer to ### Item Bags System Description ###.txt included in \IGCData\ItemBags\
+-->
+
+<ItemBag>
+<BagConfig Name="Item_Sacred_Birth_Star" ItemRate="10000" SetItemRate="0" SetItemCount="1" MasterySetItemInclude="0" MoneyDrop="200" IsPentagramForBeginnersDrop="0" PartyDropRate="0" PartyOneDropOnly="0" PartyShareType="0" BagUseEffect="-1" BagUseType="0" GCStorageType="0" GCRewardType="0" BagUseRate="10000" />
+<SummonBook Enable="0" DropRate="0" ItemCat="0" ItemIndex="0" />
+<AddCoin Enable="1" CoinType="1" CoinValue="350" PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX" />
+<Ruud GainRate="0" MinValue="1" MaxValue="10" PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX" />
+
+<DropSection UseMode="-1" DisplayName="Section 1"> <DropAllow DW="1" DK="1" ELF="1" MG="1" DL="1" SU="1" RF="1" GL="1" RW="1" SLA="1" GC="1" LW="1" LM="1" IK="1" AC="1" CR="1" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+        
+		<Drop Rate="7000" Count="12">
+            <!-- Guardian Enhanced Stone -->
+			<Item Cat="14" Index="467" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Elite Guardian Enhanced Stone -->
+            <Item Cat="14" Index="468" Durability="25" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lapidary Stone -->
+            <Item Cat="13" Index="510" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Artifact Enchantment Stone -->
+            <Item Cat="20" Index="94" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Jewel of Kundun -->
+            <Item Cat="20" Index="506" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Manticore Soul -->
+            <Item Cat="14" Index="501" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Brilliant Soul -->
+            <Item Cat="12" Index="81" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Manticore Anvil -->
+            <Item Cat="12" Index="82" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Brilliant Anvil -->
+            <Item Cat="12" Index="86" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Daze Frame -->
+            <Item Cat="20" Index="83" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Binding Frame -->
+            <Item Cat="20" Index="112" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Shining Tail's Seal -->
+            <Item Cat="20" Index="84" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Seal of Ur -->
+            <Item Cat="20" Index="119" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />   
+            
+            <!-- Spider Artifact Fragment -->
+			<Item Cat="20" Index="95" Durability="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+			<!--Mastery Reward Chest(2000)-->
+			<Item Cat="14" Index="287" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />  
+            
+            <!--Garuda's Feather-->
+            <Item Cat="13" Index="467" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+			<!--Ruud Box (10000)-->
+			<Item Cat="20" Index="125" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lucky Coin -->            
+			<Item Cat="14" Index="100" Durability="2" ItemMinLevel="2" ItemMaxLevel="2" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lucky Coin -->            
+			<Item Cat="14" Index="100" Durability="2" ItemMinLevel="2" ItemMaxLevel="2" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lucky Coin -->            
+			<Item Cat="14" Index="100" Durability="2" ItemMinLevel="2" ItemMaxLevel="2" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lucky Coin -->            
+			<Item Cat="14" Index="100" Durability="2" ItemMinLevel="2" ItemMaxLevel="2" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lucky Coin -->            
+			<Item Cat="14" Index="100" Durability="2" ItemMinLevel="2" ItemMaxLevel="2" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+        </Drop>
+        
+        <Drop Rate="3000" Count="12">
+            <!-- Guardian Enhanced Stone -->
+			<Item Cat="14" Index="467" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Elite Guardian Enhanced Stone -->
+            <Item Cat="14" Index="468" Durability="25" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lapidary Stone -->
+            <Item Cat="13" Index="510" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Artifact Enchantment Stone -->
+            <Item Cat="20" Index="94" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Jewel of Kundun -->
+            <Item Cat="20" Index="506" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Spider Artifact Fragment -->
+			<Item Cat="20" Index="95" Durability="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />  
+                                    
+            <!-- Wing Core Reinforcement Stone -->
+            <Item Cat="20" Index="161" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+                                    
+            <!-- Ability Crystal -->
+            <Item Cat="20" Index="164" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Ability Enhancement Stone -->
+            <Item Cat="20" Index="239" Durability="100" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+			<!--Mastery Reward Chest(2000)-->
+			<Item Cat="14" Index="287" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />   
+            
+            <!--Garuda's Feather-->
+            <Item Cat="13" Index="467" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!--Uriel's Feather-->					
+            <Item Cat="20" Index="158" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+			<!--Ruud Box (10000)-->
+			<Item Cat="20" Index="125" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lucky Coin -->            
+			<Item Cat="14" Index="100" Durability="2" ItemMinLevel="2" ItemMaxLevel="2" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lucky Coin -->            
+			<Item Cat="14" Index="100" Durability="2" ItemMinLevel="2" ItemMaxLevel="2" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lucky Coin -->            
+			<Item Cat="14" Index="100" Durability="2" ItemMinLevel="2" ItemMaxLevel="2" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lucky Coin -->            
+			<Item Cat="14" Index="100" Durability="2" ItemMinLevel="2" ItemMaxLevel="2" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lucky Coin -->            
+			<Item Cat="14" Index="100" Durability="2" ItemMinLevel="2" ItemMaxLevel="2" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+        </Drop>
+</DropAllow> </DropSection>
+</ItemBag>

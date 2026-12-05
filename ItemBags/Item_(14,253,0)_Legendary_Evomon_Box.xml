@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2016 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+//	BAG ITEM: NO LIMIT
+//
+// ### ItemBag::BagConfig ###
+//	Name: Name of an Item or Monster
+//	ItemRate: Chance to get an item from the bag, n/10000
+//	SetItemRate: Drop rate of random set item selected from entire pool of available ancients, n/10000, can be 0
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ The SetItemRate is not available for all EVENT_BAG types. Define Set Items via Drop sectionas manually instead
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+//	MoneyDrop: Money (Zen) amount to drop from bag (must be greater than 0 if ItemRate is lower than 10000)
+//	IsPentagramForBeginnersDrop: Defines whether to drop Pentagram for Beginners with pre-defined Errtels for Beginners, 0/1
+//	BagUseEffect:
+//			-1: no effect
+//			 0: Firecracker effect type
+//			 2: Silver and Gold Medals effect type, Box of Heaven
+//			58: Cherry Blossom Play Box effect type
+//
+//	BagUseRate: Defines probability to use Bag, n/10000.
+//				If value is lower than 10000 (100%) then a draw is performed between item bag and another drop system in hierarchy
+//
+// ### ItemBag:::SummonBook ### - drops random Summon Book from range - Cat: 14; Index: 217-221
+//	Enable: Activates or deactivates the Summon Book drop, 0/1
+//	DropRate: Summon Book drop rate, n/1000000
+//	ItemCat: Category of Summon Book Item: 14
+//	ItemIndex: Index of Summon Book Item: 217-221
+//
+// ### ItemBag::AddCoin ### - awards with configured coin type and count
+//	Enable: Activates or deactivates the coin award, 0/1
+//	CoinType: 0 - WCoin, 1 - Goblin Point
+//	CoinValue: Points count to award with
+//
+// ### ItemBag::Ruud ### - awards with configured count of Ruud basing of the rate
+//	GainRate: Chance rate to award with configured amount of Ruud, n/10000, can be 0
+//	MinValue: Minimum amount of Ruud to award with
+//	MaxValue: Maximum amount of Ruud to award with
+//
+// ### ItemBag::DropAllow ### - by setting lower class the higher one automatically is being allowed
+//	Wizard: 0 - Disallow, 1 - Dark Wizard, 2 - Sould Master, 3 - Grand Master, 4 - Sould Wizard
+//	Knight: 0 - Disallow, 1 - Dark Knight, 2 - Blade Knight, 3 - Blade Master, 4 - Dragon Knight
+//	FairyElf: 0 - Disallow, 1 - Fairy Elf, 2 - Muse Elf, 3 - High Elf, 4 - Noble Elf
+//	MagicGladiator: 0 - Disallow, 1 - Magic Gladiator, 2 - Duel Master, 4 - Magic Knight
+//	DarkLord: 0 - Disallow, 1 - Dark Lord, 2 - Lord Emperor, 4 - Empire Lord
+//	Summoner: 0 - Disallow, 1 - Summoner, 2 - Bloody Summoner, 3 - Dimension Master, 4 - Dimension Summoner
+//	RageFighter: 0 - Disallow, 1 - Rage Fighter, 2 - Fist Master, 4 - Fist Blazer
+//	GrowLancer: 0 - Disallow, 1 - Grow Lancer, 2 - Miracle Lancer, 4 - Shining Lancer
+//	PlayerMinLevel: Minimum level of player to apply drop of items from the section (must be lower or equal to PlayerMaxLevel)
+//	PlayerMaxLevel: Maximum level of player to apply drop of items from the section (must be greater or equal to PlayerMinLevel)
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ For easier configuration use PlayerMaxLevel="MAX" to configure maximum level available for the server (automated sum of MaxNormalLevel and MaxMasterLevel)
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+//	MapNumber: Map Number the drop of items applies to, -1 for all maps
+//
+// ### DropAllow::Drop ###
+//	Rate: Drop rate of items from the section, n/10000
+//	Count: Items count to be dropped at a time - option ignored for MuRuumy reward, always 1
+//
+// ### DropAllow::Drop::Item ###
+//	Cat: Category of the item, refer to \Data\Items\IGC_ItemList.xml
+//	Index: Index of the item, refer to \Data\Items\IGC_ItemList.xml
+//	ItemMinLevel: Minimum level the item should drop with (must be lower or equal to ItemMaxLevel)
+//	ItemMaxLevel: Maximum level of the item should drop with (must be greater or equal to ItemMinLevel)
+//	Durability: Durability is optional attribute, if used then defined value will be used, otherwise generated automatically, 0-255
+//	Skill: 0 - no Skill, -1 - Random (50/50% chance), 1 - with Skill
+//	Luck: 0 - no Luck, -1 - Random (50/50% chance), 1 - with Luck
+//	Option: 0 - no Option, -1 - Random, 1,2,3,4,5,6,7 - with specified option - +4,+8,+12,+16,+20,+24,+28
+//	Exc:
+//		-1: No exc option
+//		-2: Random count of random options (based on rates from IGC_ExcellentOptions.xml)
+//		-3;X: Specified count of random options, the 'X' defines count of excellent options, max 9 (options selection based on rates from IGC_ExcellentOptions.xml)
+//		X;X;X;X;X;X;X;X;X: Defined excellent options, the 'X' is excellent option ID based on IGC_ExcellentOptions.xml, maximum 9 options can be defined
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Advanced config notes: The values -1, -2 and -3 are stored under Exc1 variable in ItemBagScript.lua, the options count (X) for -3 value is stored under Exc2 variable
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//	SetItem: 0 ~ no ancient, 1 ~ ancient (random Tier of specified item) - must be added as ancient, otherwise option will be ignored
+//	SocketCount:
+//		0: no Socket slots
+//		1: up to one slot
+//		2: up to two slots
+//		3: up to three slots
+//		4: up to four slots
+//		5: up to five slots
+//	   -2: random cound of socket slots (Pentagrams and Socket Items)
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Type attribute of the item must be set to 2 - refer to IGC_ItemList.xml
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//	ElementalItem: 0 ~ no Elemental attribute, 1 ~ Fire, 2 ~ Water, 3 ~ Earth, 4 ~ Wind, 5 ~ Darkness, -1 ~ Random attribute
+//	MuunEvolutionItemCat: Attribute used and required for item 16,211 (Evolution Stone) only, defines Muun Item Category
+//	MuunEvolutionItemIndex: Attribute used and required for item 16,211 (Evolution Stone) only, defines Muun Item Index
+//	KindA: Attribute automatically assigned on a basis on ItemList.xml configuration, no necessary to be defined in bag
+//	Duration: Allows to drop expirable item, seconds (not every item is suitable for period items system, please test before putting on live server)
+//
+// Bag Structure Supports multiple DropAllow sections. Each DropAllow section may have multiple Drop sub-sections
+//
+// STRICTLY NO COMMENTS INSIDE TAGS 
+-->
+<ItemBag>
+	<BagConfig Name="Item_(14,253,0)_Legendary_Evomon_Box" ItemRate="10000" SetItemRate="0" MoneyDrop="0" BagUseRate="10000"  PartyDropRate="0" PartyOneDropOnly="0" PartyShareType="0" BagUseEffect="0" IsPentagramForBeginnersDrop="0" />
+	<AddCoin PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  Enable="0" CoinType="0" CoinValue="0" />
+	<Ruud PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  GainRate="0" MinValue="1" MaxValue="10" />
+	<SummonBook Enable="0" DropRate="0" ItemCat="14" ItemIndex="217" />
+	<DropSection UseMode="-1" DisplayName="Section 1"> <DropAllow DW="1" DK="1" ELF="1" MG="1" DL="1" SU="1" RF="1" GL="1" RW="1" SLA="1" GC="1" LW="1" LM="1" IK="1" AC="1" CR="1" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="9500" Type="0" Count="2">
+			<!--Jewel of Dark Bless-->
+			<Item Cat="20" Index="500" ItemMinLevel="0" ItemMaxLevel="0" Durability="2" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Jewel of Dark Soul-->
+			<Item Cat="20" Index="501" ItemMinLevel="0" ItemMaxLevel="0" Durability="2" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Jewel of Dark Life-->
+			<Item Cat="20" Index="502" ItemMinLevel="0" ItemMaxLevel="0" Durability="2" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Jewel of Luck-->
+			<Item Cat="20" Index="504" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Jewel of Wisdom-->
+			<Item Cat="20" Index="508" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Jewel of Kondar-->
+			<Item Cat="20" Index="507" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />				
+			<!--Mastery Reward Chest(2000)-->
+			<Item Cat="14" Index="287" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			</Drop>
+			<Drop Rate="500" Type="0" Count="1">
+			<!--Jewel of kundun -->
+			<Item Cat="20" Index="506" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+	</DropAllow> </DropSection>
+</ItemBag>

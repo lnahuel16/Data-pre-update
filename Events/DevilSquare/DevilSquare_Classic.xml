@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2024 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ IMPORTANT: The event must have its monsters defined only in DevilSquare_Classic_Monsters.xml
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// ### DevilSquare_Classic ###
+//	Enable: Allow to activate or disable the event, 0/1
+//	MaxPlayerPerRoom: Maximum players count that can participate each event level in a single cycle, max is 10
+//
+// ### DevilSquare_Classic::Time ###
+//	Close: Time to close the event after notification period, seconds
+//	ToOpen: Time to open the event from notification moment, minutes
+//	PlayDuration: Duration of the event, minutes
+//
+// ### DevilSquare_Classic::Schedule::Start ###
+//	Year: Year to start the event, -1 if not applies
+//	Month: Month number to start the event 1-12, -1 if not applies
+//	Day: Day of a month to start the event, 1-31, -1 if not applies
+//	DayOfWeek: Day of a week to start the event, -1 if not applies
+//		~ 1: Sunday
+//		~ 2: Monday
+//		~ 3: Tuesday
+//		~ 4: Wednesday
+//		~ 5: Thursday
+//		~ 6: Friday
+//		~ 7: Saturday
+//
+//	Hour: Hour to start the event, 0-23
+//	Minute: Minute to start the event: 0-59
+//	Second: Second to start the event, 0-59 or -1 if not applies
+//
+// ### DevilSquare_Classic::EntryLevel::Square ###
+//	Level: Level of the event the the configuration applies to
+//	MinLevel: Minimum level of player to allow entry to specified event level
+//	MaxLevel: Maximum level of player to allow entry to specified event level, max is currently 800
+//
+// ### DevilSquare_Classic::MonsterAppearanceSettings::Square ###
+//	Level: Level of the event the the configuration applies to
+//	MonsterIndex: Index of monster to spawn, see MonsterList.xml
+//	SpawnStartTime: Time of the event (minute) the monster will START spawning at
+//	SpawnEndTime: Time of the event (minute) the monster will STOP spawning at
+//	Name: Name of the monster, used for logging and in-file description purpose
+//
+// ### DevilSquare_Classic::BossAppearanceSettings::Square ###
+//	Level: Level of the event the the configuration applies to
+//	MonsterIndex: Index of monster to spawn, see MonsterList.xml
+//	SpawnTime: Time of the event (minute) the monster will spawn at
+//	StartX: Start X Coordinate the monster will spawn at, must be higher than StartY
+//	StartY: Start Y Coordinate the monster will spawn at, must be lower than StartX
+//	EndX: End X Coordinate the monster will spawn at, must be higher than EndY 
+//	EndY: End Y Coordinate the monster will spawn at, must be lower than EndX
+//	Name: Name of the monster, used for logging and in-file description purpose
+//
+// ### DevilSquare_Classic::RankingBonusSettings::Square ###
+//	Level: Level of the event the the configuration applies to
+//	RankingPlace: Ranking place definition, max 4 per event level, configuration starts from 0
+//	ExpBonus: Exp reward to apply for winning the event at specified place
+//	ZenBonus: Zen reward to apply for winning the event at specified place
+//
+// ### DevilSquare_Classic::RewardExpSettings::Square ###
+//	Level: Level of the event the the configuration applies to
+//	Multiplier: Multiplier of reward exp (received after completing the event)
+//
+// STRICTLY NO COMMENTS INSIDE TAGS 
+-->
+
+<DevilSquare_Classic Enable="1" MaxPlayerPerRoom="15">
+	<Time Close="5" ToOpen="5" PlayDuration="10" />
+
+	<Schedule>
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="0" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="0" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="1" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="1" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="2" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="2" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="3" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="3" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="4" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="4" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="5" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="5" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="6" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="6" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="7" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="7" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="8" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="8" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="9" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="9" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="10" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="10" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="11" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="11" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="12" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="12" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="13" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="13" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="14" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="14" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="15" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="15" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="16" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="16" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="17" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="17" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="18" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="18" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="19" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="19" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="20" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="20" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="21" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="21" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="22" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="22" Minute="55" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="23" Minute="20" Second="-1" />
+        <Start Year="-1" Month="-1" Day="-1" DayOfWeek="-1" Hour="23" Minute="55" Second="-1" />
+	</Schedule>
+	
+	<EntryLevel>
+		<Square Level="0" MinLevel="50"  MaxLevel="399" /> <!-- Devil Square 1 -->
+		<Square Level="1" MinLevel="400" MaxLevel="599" /> <!-- Devil Square 2 -->
+		<Square Level="2" MinLevel="600" MaxLevel="799" /> <!-- Devil Square 3 -->
+		<Square Level="3" MinLevel="800" MaxLevel="999" /> <!-- Devil Square 4 -->
+		<Square Level="4" MinLevel="1000" MaxLevel="1099" /> <!-- Devil Square 5 -->
+		<Castle Level="5" MinLevel="1100" MaxLevel="1299" /> <!-- Devil Square 6 -->
+		<Castle Level="6" MinLevel="1300" MaxLevel="MAX" /> <!-- Devil Square 7 -->
+    </EntryLevel>
+	
+	<MonsterAppearanceSettings>
+	<!-- Devil Square 1 -->
+		<Square Level="0" MonsterIndex="41"	SpawnStartTime="0" SpawnEndTime="5"	Name="Death Cow" />
+		<Square Level="0" MonsterIndex="37"	SpawnStartTime="0" SpawnEndTime="5"	Name="Devil" />
+		<Square Level="0" MonsterIndex="40"	SpawnStartTime="0" SpawnEndTime="5"	Name="Death Knight" />
+		<Square Level="0" MonsterIndex="51"	SpawnStartTime="4" SpawnEndTime="10" Name="Great Bahamut" />
+		<Square Level="0" MonsterIndex="52"	SpawnStartTime="4" SpawnEndTime="10" Name="Silver Valkyrie" />
+		<Square Level="0" MonsterIndex="48"	SpawnStartTime="4" SpawnEndTime="10" Name="Lizard King" />
+        
+	<!-- Devil Square 2 -->
+		<Square Level="1" MonsterIndex="272" SpawnStartTime="0"	SpawnEndTime="4" Name="Rogue Centurion 6" />
+		<Square Level="1" MonsterIndex="270" SpawnStartTime="0"	SpawnEndTime="4" Name="Blood Soldier 6" />
+		<Square Level="1" MonsterIndex="268" SpawnStartTime="3"	SpawnEndTime="7" Name="Death Angel 6" />
+		<Square Level="1" MonsterIndex="273" SpawnStartTime="3"	SpawnEndTime="7" Name="Necron 6" />
+		<Square Level="1" MonsterIndex="269" SpawnStartTime="6" SpawnEndTime="10" Name="Death Centurion 6" />
+		<Square Level="1" MonsterIndex="274" SpawnStartTime="6" SpawnEndTime="10" Name="Schriker 6" />
+        
+	<!-- Devil Square 3 -->
+		<Square Level="2" MonsterIndex="670" SpawnStartTime="0" SpawnEndTime="5" Name="Uruk Devil Fairy" />
+		<Square Level="2" MonsterIndex="671" SpawnStartTime="0"	SpawnEndTime="5" Name="Uruk Elemental Beast" />
+		<Square Level="2" MonsterIndex="672" SpawnStartTime="0"	SpawnEndTime="5" Name="Uruk Elemental Knight" />
+		<Square Level="2" MonsterIndex="358" SpawnStartTime="4"	SpawnEndTime="10" Name="Persona" />
+		<Square Level="2" MonsterIndex="359" SpawnStartTime="4" SpawnEndTime="10" Name="Twin Tale" />
+		<Square Level="2" MonsterIndex="360" SpawnStartTime="4" SpawnEndTime="10" Name="Dreadfear" />
+        
+	<!-- Devil Square 4 -->
+		<Square Level="3" MonsterIndex="730" SpawnStartTime="0" SpawnEndTime="4" Name="Ferea Knight" />
+		<Square Level="3" MonsterIndex="731" SpawnStartTime="0" SpawnEndTime="4" Name="Ferea Archer" />
+		<Square Level="3" MonsterIndex="732" SpawnStartTime="3" SpawnEndTime="7" Name="Ferea Fighter" />
+		<Square Level="3" MonsterIndex="730" SpawnStartTime="3" SpawnEndTime="7" Name="Ferea Knight" />
+		<Square Level="3" MonsterIndex="731" SpawnStartTime="6" SpawnEndTime="10" Name="Ferea Archer" />
+		<Square Level="3" MonsterIndex="732" SpawnStartTime="6" SpawnEndTime="10" Name="Ferea Fighter" />
+        
+	<!-- Devil Square 5 -->
+		<Square Level="4" MonsterIndex="767" SpawnStartTime="0" SpawnEndTime="4" Name="Deep Dungeon Skeleton Warrior" />
+		<Square Level="4" MonsterIndex="770" SpawnStartTime="0" SpawnEndTime="4" Name="Deep Dungeon Larva" />
+		<Square Level="4" MonsterIndex="771" SpawnStartTime="3" SpawnEndTime="7" Name="Deep Dungeon Cyclops" />
+		<Square Level="4" MonsterIndex="775" SpawnStartTime="3" SpawnEndTime="7" Name="Deep Dungeon Thunder Lich" />
+		<Square Level="4" MonsterIndex="776" SpawnStartTime="6" SpawnEndTime="10" Name="Deep Dungeon Poison Bull Fighter" />
+		<Square Level="4" MonsterIndex="777" SpawnStartTime="6" SpawnEndTime="10" Name="Deep Dungeon Dark Knight" />
+        
+	<!-- Devil Square 6 -->
+		<Square Level="5" MonsterIndex="832" SpawnStartTime="0" SpawnEndTime="4" Name="Bahamut of Abyss" />
+		<Square Level="5" MonsterIndex="833" SpawnStartTime="0"	SpawnEndTime="4" Name="Vepar of Abyss" />
+		<Square Level="5" MonsterIndex="834" SpawnStartTime="3"	SpawnEndTime="7" Name="Medium Bahamut of Abyss" />
+		<Square Level="5" MonsterIndex="835" SpawnStartTime="3"	SpawnEndTime="7" Name="Silver Valkyrie of Abyss" />
+		<Square Level="5" MonsterIndex="836" SpawnStartTime="6" SpawnEndTime="10" Name="Great Bahamut of Abyss" />
+		<Square Level="5" MonsterIndex="837" SpawnStartTime="6" SpawnEndTime="10" Name="Lizard King of Abyss" />
+        
+	<!-- Devil Square 7 -->
+		<Square Level="6" MonsterIndex="845" SpawnStartTime="0" SpawnEndTime="5" Name="Scotched Warrior" />
+		<Square Level="6" MonsterIndex="846" SpawnStartTime="0" SpawnEndTime="5" Name="Scorched Assassin" />
+		<Square Level="6" MonsterIndex="847" SpawnStartTime="0" SpawnEndTime="5" Name="Scotch Wizard" />
+		<Square Level="6" MonsterIndex="859" SpawnStartTime="4" SpawnEndTime="10" Name="Red Alquamos" />
+		<Square Level="6" MonsterIndex="860" SpawnStartTime="4" SpawnEndTime="10" Name="Red Mega Crust" />
+		<Square Level="6" MonsterIndex="861" SpawnStartTime="4" SpawnEndTime="10" Name="Red Queen Rainier" />
+	</MonsterAppearanceSettings>
+
+	<BossAppearanceSettings>
+	<!-- Devil Square 1 -->
+		<Square Level="0" MonsterIndex="161" SpawnTime="5" StartX="119" StartY="80" EndX="150" EndY="115" Name="Illusion of Kundun 1" />
+		<Square Level="0" MonsterIndex="161" SpawnTime="8" StartX="119" StartY="80" EndX="150" EndY="115" Name="Illusion of Kundun 1" />
+        
+	<!-- Devil Square 2 -->
+		<Square Level="1" MonsterIndex="181" SpawnTime="3" StartX="121" StartY="152" EndX="151" EndY="184" Name="Illusion of Kundun 2" />
+		<Square Level="1" MonsterIndex="181" SpawnTime="5" StartX="121" StartY="152" EndX="151" EndY="184" Name="Illusion of Kundun 2" />
+		<Square Level="1" MonsterIndex="181" SpawnTime="8" StartX="121" StartY="152" EndX="151" EndY="184" Name="Illusion of Kundun 2" />
+        
+	<!-- Devil Square 3 -->
+		<Square Level="2" MonsterIndex="189" SpawnTime="3" StartX="49" StartY="138" EndX="79" EndY="173" Name="Illusion of Kundun 3" />	
+		<Square Level="2" MonsterIndex="189" SpawnTime="5" StartX="49" StartY="138" EndX="79" EndY="173" Name="Illusion of Kundun 3" />
+		<Square Level="2" MonsterIndex="189" SpawnTime="8" StartX="49" StartY="138" EndX="79" EndY="173" Name="Illusion of Kundun 3" />
+        
+	<!-- Devil Square 4 -->
+		<Square Level="3" MonsterIndex="197" SpawnTime="3" StartX="53" StartY="74" EndX="83" EndY="109" Name="Illusion of Kundun 4" />
+		<Square Level="3" MonsterIndex="197" SpawnTime="5" StartX="53" StartY="74" EndX="83" EndY="109" Name="Illusion of Kundun 4" />
+		<Square Level="3" MonsterIndex="197" SpawnTime="8" StartX="53" StartY="74" EndX="83" EndY="109" Name="Illusion of Kundun 4" />
+		<Square Level="3" MonsterIndex="197" SpawnTime="8" StartX="53" StartY="74" EndX="83" EndY="109" Name="Illusion of Kundun 4" />
+        
+	<!-- Devil Square 5 -->
+		<Square Level="4" MonsterIndex="267" SpawnTime="3" StartX="120" StartY="80" EndX="150" EndY="115" Name="Illusion of Kundun 5" />
+		<Square Level="4" MonsterIndex="267" SpawnTime="5" StartX="120" StartY="80" EndX="150" EndY="115" Name="Illusion of Kundun 5" />
+		<Square Level="4" MonsterIndex="267" SpawnTime="8" StartX="120" StartY="80" EndX="150" EndY="115" Name="Illusion of Kundun 5" />
+		<Square Level="4" MonsterIndex="267" SpawnTime="8" StartX="120" StartY="80" EndX="150" EndY="115" Name="Illusion of Kundun 5" />
+        
+	<!-- Devil Square 6 -->
+		<Square Level="5" MonsterIndex="338" SpawnTime="2" StartX="122" StartY="152" EndX="151" EndY="184" Name="Illusion of Kundun 6" />
+		<Square Level="5" MonsterIndex="338" SpawnTime="4" StartX="122" StartY="152" EndX="151" EndY="184" Name="Illusion of Kundun 6" />
+		<Square Level="5" MonsterIndex="338" SpawnTime="6" StartX="122" StartY="152" EndX="151" EndY="184" Name="Illusion of Kundun 6" />
+		<Square Level="5" MonsterIndex="338" SpawnTime="8" StartX="122" StartY="152" EndX="151" EndY="184" Name="Illusion of Kundun 6" />
+		<Square Level="5" MonsterIndex="338" SpawnTime="9" StartX="122" StartY="152" EndX="151" EndY="184" Name="Illusion of Kundun 6" />
+	
+	<!-- Devil Square 7 -->
+		<Square Level="6" MonsterIndex="338" SpawnTime="2" StartX="50" StartY="138" EndX="79" EndY="173" Name="Illusion of Kundun 6" />
+		<Square Level="6" MonsterIndex="338" SpawnTime="4" StartX="50" StartY="138" EndX="79" EndY="173" Name="Illusion of Kundun 6" />
+		<Square Level="6" MonsterIndex="338" SpawnTime="6" StartX="50" StartY="138" EndX="79" EndY="173" Name="Illusion of Kundun 6" />
+		<Square Level="6" MonsterIndex="338" SpawnTime="8" StartX="50" StartY="138" EndX="79" EndY="173" Name="Illusion of Kundun 6" />  
+		<Square Level="6" MonsterIndex="338" SpawnTime="9" StartX="50" StartY="138" EndX="79" EndY="173" Name="Illusion of Kundun 6" /> 
+	</BossAppearanceSettings>
+
+	<RankingBonusSettings>
+	<!-- Devil Square 1 -->
+		<Square Level="0" RankingPlace="0" ExpBonus="6000" ZenBonus="30000" />
+		<Square Level="0" RankingPlace="1" ExpBonus="4000" ZenBonus="25000" />
+		<Square Level="0" RankingPlace="2" ExpBonus="2000" ZenBonus="20000" />
+		<Square Level="0" RankingPlace="3" ExpBonus="1000" ZenBonus="15000" />
+	<!-- Devil Square 2 -->
+		<Square Level="1" RankingPlace="0" ExpBonus="8000" ZenBonus="40000" />
+		<Square Level="1" RankingPlace="1" ExpBonus="6000" ZenBonus="35000" />
+		<Square Level="1" RankingPlace="2" ExpBonus="4000" ZenBonus="30000" />
+		<Square Level="1" RankingPlace="3" ExpBonus="2000" ZenBonus="25000" />
+	<!-- Devil Square 3 -->
+		<Square Level="2" RankingPlace="0" ExpBonus="10000" ZenBonus="50000" />
+		<Square Level="2" RankingPlace="1" ExpBonus="8000" ZenBonus="45000" />
+		<Square Level="2" RankingPlace="2" ExpBonus="6000" ZenBonus="40000" />
+		<Square Level="2" RankingPlace="3" ExpBonus="4000" ZenBonus="35000" />
+	<!-- Devil Square 4 -->
+		<Square Level="3" RankingPlace="0" ExpBonus="20000" ZenBonus="60000" />
+		<Square Level="3" RankingPlace="1" ExpBonus="10000" ZenBonus="55000" />
+		<Square Level="3" RankingPlace="2" ExpBonus="8000" ZenBonus="50000" />
+		<Square Level="3" RankingPlace="3" ExpBonus="6000" ZenBonus="45000" />
+	<!-- Devil Square 5 -->
+		<Square Level="4" RankingPlace="0" ExpBonus="22000" ZenBonus="70000" />
+		<Square Level="4" RankingPlace="1" ExpBonus="20000" ZenBonus="65000" />
+		<Square Level="4" RankingPlace="2" ExpBonus="10000" ZenBonus="60000" />
+		<Square Level="4" RankingPlace="3" ExpBonus="8000" ZenBonus="55000" />
+	<!-- Devil Square 6 -->
+		<Square Level="5" RankingPlace="0" ExpBonus="24000" ZenBonus="80000" />
+		<Square Level="5" RankingPlace="1" ExpBonus="22000" ZenBonus="75000" />
+		<Square Level="5" RankingPlace="2" ExpBonus="20000" ZenBonus="70000" />
+		<Square Level="5" RankingPlace="3" ExpBonus="10000" ZenBonus="65000" />
+	<!-- Devil Square 7 -->
+		<Square Level="6" RankingPlace="0" ExpBonus="26000" ZenBonus="150000" />
+		<Square Level="6" RankingPlace="1" ExpBonus="24000" ZenBonus="140000" />
+		<Square Level="6" RankingPlace="2" ExpBonus="22000" ZenBonus="120000" />
+		<Square Level="6" RankingPlace="3" ExpBonus="20000" ZenBonus="90000" />
+    </RankingBonusSettings>
+
+	<RewardExpSettings>
+		<Square Level="0" Multiplier="2.0" /> <!-- Devil Square 1 -->
+		<Square Level="1" Multiplier="2.5" /> <!-- Devil Square 2 -->
+		<Square Level="2" Multiplier="2.5" /> <!-- Devil Square 3 -->
+		<Square Level="3" Multiplier="3.0" /> <!-- Devil Square 4 -->
+		<Square Level="4" Multiplier="3.0" /> <!-- Devil Square 5 -->
+		<Square Level="5" Multiplier="3.0" /> <!-- Devil Square 6 -->
+		<Square Level="6" Multiplier="3.0" /> <!-- Devil Square 7 -->
+	</RewardExpSettings>
+</DevilSquare_Classic>

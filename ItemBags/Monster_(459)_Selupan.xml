@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010 - 2018 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// STRICTLY NO COMMENTS INSIDE TAGS 
+-->
+<ItemBag>
+	<BagConfig Name="Monster_Selupan" ItemRate="10000" SetItemRate="0" MoneyDrop="10" BagUseRate="10000"  PartyDropRate="0" PartyShareType="0" BagUseEffect="0" IsPentagramForBeginnersDrop="0" />
+	<AddCoin PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  Enable="1" CoinType="1" CoinValue="100" />
+	<Ruud PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  GainRate="0" MinValue="1" MaxValue="10" />
+	<SummonBook Enable="0" DropRate="0" ItemCat="0" ItemIndex="0" />
+	<DropSection UseMode="-1" DisplayName="Section 1"> <DropAllow DW="1" DK="1" ELF="1" MG="1" DL="1" SU="1" RF="1" GL="1" RW="1" SLA="1" GC="1" LW="1" LM="1" IK="1" AC="1" CR="1" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1" DisplayName="DropAllow">
+        
+        <Drop Rate="10000" Type="0" Count="5"> 
+            
+            <!-- Awakening -->
+            <Item Cat="14" Index="415" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  /> 
+			
+            <!-- Awakening -->
+            <Item Cat="14" Index="415" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  /> 
+            
+            <!-- Cold Marriage -->
+            <Item Cat="14" Index="449" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  /> 
+			
+            <!-- Cold Marriage -->
+            <Item Cat="14" Index="449" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  /> 
+            
+            <!-- Ancestral Spirit -->
+            <Item Cat="14" Index="494" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  /> 
+            
+            <!-- Manticore Soul -->
+            <Item Cat="14" Index="501" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  />
+			
+            <!-- Soul Moru -->
+            <Item Cat="14" Index="450" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  /> 
+			
+            <!-- Soul Moru -->
+            <Item Cat="14" Index="450" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  /> 
+			
+            <!-- Blue Eye Anvil -->
+            <Item Cat="14" Index="495" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  /> 
+			
+            <!-- Blue Eye Anvil -->
+            <Item Cat="14" Index="495" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  /> 
+			
+            <!-- Silverheart Anvil -->
+            <Item Cat="14" Index="502" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  />
+            
+            <!-- Manticore Anvil -->
+            <Item Cat="12" Index="82" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0"  />
+            
+            <!-- Guardian Enhanced Stone -->
+			<Item Cat="14" Index="467" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+             
+            <!-- Guardian Enhanced Stone -->
+			<Item Cat="14" Index="467" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Elite Guardian Enhanced Stone -->
+            <Item Cat="14" Index="468" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Wing Core Reinforcement Stone -->
+            <Item Cat="20" Index="161" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Ability Enhancement Stone -->
+            <Item Cat="20" Index="239" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Ability Enhancement Stone -->
+            <Item Cat="20" Index="239" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+			<!--Mastery Reward Chest(2000)-->
+			<Item Cat="14" Index="287" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+			<!--Mastery Reward Chest(2000)-->
+			<Item Cat="14" Index="287" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 			
+		</Drop>
+        
+	</DropAllow> </DropSection>
+</ItemBag>

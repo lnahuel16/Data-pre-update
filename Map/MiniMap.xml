@@ -1,0 +1,2110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2023 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### MiniMapObjects::TypeOne::Tag ###
+//	Id: Unique ID per MapNumber
+//	MapNumber: Number of a map
+//	NPCIndex: Index of NPC (Monster.xml)
+//	X - Coordinate X
+//	Y - Coordinate Y
+//	DisplayType:
+//		~ 1: Shield Icon
+//		~ 2: Conversation Icon (three dots in cloud)
+//		~ 3: Hammer Icon
+//		~ 4: Elixir Icon
+//		~ 5: Locker Icon
+//		~ 6: Object Icon
+//	SyncType:
+//		~ 0: Tag is not displayed
+//		~ 1: Tag displayed always
+//		~ 2: Tag displayed only if Monster/NPC present in-Game
+//	Name: Name of Tag to display on Mini Map
+//
+// ### MiniMapObjects::TypeTwo::Tag ###
+//	Id: Unique ID per MapNumber
+//	MapNumber: Number of a map
+//	X - Coordinate X
+//	Y - Coordinate Y
+//	Name: Name of Tag to display on Mini Map
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+<MiniMapObjects>
+<TypeOne>
+<!-- Faraona's Liar -->
+<Tag Id="0" MapNumber="76" NPCIndex="255" X="104" Y="224" DisplayType="4" SyncType="1" Name="Lumen the Barmaid" />
+<Tag Id="1" MapNumber="76" NPCIndex="240" X="104" Y="212" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="2" MapNumber="76" NPCIndex="618" X="47" Y="218" DisplayType="1" SyncType="1" Name="Faraona Rubi" />
+<Tag Id="3" MapNumber="76" NPCIndex="650" X="89" Y="223" DisplayType="6" SyncType="1" Name="Portal A" />
+<Tag Id="4" MapNumber="76" NPCIndex="650" X="89" Y="213" DisplayType="6" SyncType="1" Name="Portal B" />
+<!-- PVP Event -->
+<Tag Id="0" MapNumber="75" NPCIndex="255" X="93" Y="46" DisplayType="4" SyncType="1" Name="Lumen the Barmaid" />
+<Tag Id="1" MapNumber="75" NPCIndex="240" X="94" Y="50" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="2" MapNumber="75" NPCIndex="650" X="89" Y="39" DisplayType="6" SyncType="1" Name="Gate Rojo" />
+<Tag Id="3" MapNumber="75" NPCIndex="650" X="89" Y="56" DisplayType="6" SyncType="1" Name="Gate Azul" />
+<Tag Id="4" MapNumber="75" NPCIndex="650" X="44" Y="21" DisplayType="1" SyncType="1" Name="Boss Rojo" />
+<Tag Id="5" MapNumber="75" NPCIndex="650" X="43" Y="77" DisplayType="1" SyncType="1" Name="Boss Azul" />
+    
+<!-- VIP -->
+<Tag Id="0" MapNumber="78" NPCIndex="255" X="123" Y="132" DisplayType="4" SyncType="1" Name="Lumen the Barmaid" />
+<Tag Id="1" MapNumber="78" NPCIndex="240" X="116" Y="142" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="2" MapNumber="78" NPCIndex="257" X="180" Y="148" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="78" NPCIndex="257" X="180" Y="110" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="4" MapNumber="78" NPCIndex="257" X="210" Y="146" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="5" MapNumber="78" NPCIndex="257" X="210" Y="109" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="78" NPCIndex="257" X="115" Y="179" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="78" NPCIndex="257" X="168" Y="180" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="78" NPCIndex="257" X="97" Y="77" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="78" NPCIndex="257" X="150" Y="77" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="78" NPCIndex="257" X="235" Y="127" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="78" NPCIndex="257" X="110" Y="25" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="78" NPCIndex="257" X="135" Y="201" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="13" MapNumber="78" NPCIndex="257" X="175" Y="204" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="14" MapNumber="78" NPCIndex="257" X="85" Y="55" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="15" MapNumber="78" NPCIndex="257" X="146" Y="53" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="16" MapNumber="78" NPCIndex="257" X="70" Y="15" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="17" MapNumber="78" NPCIndex="257" X="40" Y="15" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="18" MapNumber="78" NPCIndex="257" X="15" Y="45" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="19" MapNumber="78" NPCIndex="257" X="35" Y="97" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="20" MapNumber="78" NPCIndex="257" X="50" Y="130" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="21" MapNumber="78" NPCIndex="257" X="60" Y="155" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="22" MapNumber="78" NPCIndex="257" X="65" Y="190" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="23" MapNumber="78" NPCIndex="257" X="15" Y="207" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="24" MapNumber="78" NPCIndex="257" X="72" Y="230" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="25" MapNumber="78" NPCIndex="257" X="105" Y="235" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="26" MapNumber="78" NPCIndex="257" X="225" Y="235" DisplayType="1" SyncType="1" Name="Sea Worm" />
+    
+<!-- Old Ketothum  -->
+<Tag Id="1" MapNumber="135" NPCIndex="770" X="70" Y="63" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="2" MapNumber="135" NPCIndex="770" X="61" Y="15" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="19" MapNumber="135" NPCIndex="770" X="99" Y="9" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="20" MapNumber="135" NPCIndex="770" X="42" Y="58" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="3" MapNumber="135" NPCIndex="770" X="65" Y="132" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="4" MapNumber="135" NPCIndex="770" X="34" Y="166" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="15" MapNumber="135" NPCIndex="770" X="15" Y="133" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="16" MapNumber="135" NPCIndex="770" X="46" Y="111" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="5" MapNumber="135" NPCIndex="770" X="18" Y="212" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="6" MapNumber="135" NPCIndex="770" X="60" Y="208" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="7" MapNumber="135" NPCIndex="770" X="149" Y="212" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="8" MapNumber="135" NPCIndex="770" X="121" Y="213" DisplayType="1" SyncType="1" Name="Dark" />
+
+<Tag Id="9" MapNumber="135" NPCIndex="770" X="219" Y="190" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="10" MapNumber="135" NPCIndex="770" X="232" Y="144" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="13" MapNumber="135" NPCIndex="770" X="223" Y="111" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="14" MapNumber="135" NPCIndex="770" X="197" Y="105" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="11" MapNumber="135" NPCIndex="770" X="164" Y="14" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="12" MapNumber="135" NPCIndex="770" X="237" Y="16" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="17" MapNumber="135" NPCIndex="770" X="219" Y="41" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="18" MapNumber="135" NPCIndex="770" X="232" Y="63" DisplayType="1" SyncType="1" Name="Earth" />
+
+
+<!-- Burning Ketothum  -->
+<Tag Id="9" MapNumber="136" NPCIndex="770" X="219" Y="190" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="10" MapNumber="136" NPCIndex="770" X="232" Y="144" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="13" MapNumber="136" NPCIndex="770" X="223" Y="111" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="14" MapNumber="136" NPCIndex="770" X="196" Y="106" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="3" MapNumber="136" NPCIndex="770" X="65" Y="132" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="4" MapNumber="136" NPCIndex="770" X="34" Y="166" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="15" MapNumber="136" NPCIndex="770" X="16" Y="132" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="16" MapNumber="136" NPCIndex="770" X="46" Y="110" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="11" MapNumber="136" NPCIndex="770" X="164" Y="14" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="12" MapNumber="136" NPCIndex="770" X="237" Y="16" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="17" MapNumber="136" NPCIndex="770" X="217" Y="39" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="18" MapNumber="136" NPCIndex="770" X="189" Y="15" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="1" MapNumber="136" NPCIndex="770" X="67" Y="63" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="2" MapNumber="136" NPCIndex="770" X="61" Y="15" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="19" MapNumber="136" NPCIndex="770" X="78" Y="33" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="20" MapNumber="136" NPCIndex="770" X="99" Y="9" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="5" MapNumber="136" NPCIndex="770" X="18" Y="212" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="6" MapNumber="136" NPCIndex="770" X="60" Y="208" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="7" MapNumber="136" NPCIndex="770" X="149" Y="212" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="8" MapNumber="136" NPCIndex="770" X="121" Y="213" DisplayType="1" SyncType="1" Name="Dark" />
+
+<Tag Id="21" MapNumber="136" NPCIndex="770" X="38" Y="10" DisplayType="1" SyncType="1" Name="Elite Fire" />
+<Tag Id="22" MapNumber="136" NPCIndex="770" X="13" Y="102" DisplayType="1" SyncType="1" Name="Elite Water" />
+<Tag Id="23" MapNumber="136" NPCIndex="770" X="188" Y="72" DisplayType="1" SyncType="1" Name="Elite Earth" />
+<Tag Id="24" MapNumber="136" NPCIndex="770" X="42" Y="59" DisplayType="1" SyncType="1" Name="Elite Wind" />
+<Tag Id="25" MapNumber="136" NPCIndex="770" X="53" Y="237" DisplayType="1" SyncType="1" Name="Elite Dark" />
+
+<!-- Kanturu Underground -->
+<Tag Id="1" MapNumber="137" NPCIndex="770" X="95" Y="143" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="137" NPCIndex="770" X="54" Y="146" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="137" NPCIndex="770" X="26" Y="121" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="21" MapNumber="137" NPCIndex="770" X="98" Y="165" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="4" MapNumber="137" NPCIndex="770" X="144" Y="157" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="5" MapNumber="137" NPCIndex="770" X="163" Y="192" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="6" MapNumber="137" NPCIndex="770" X="191" Y="193" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="22" MapNumber="137" NPCIndex="770" X="180" Y="232" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="7" MapNumber="137" NPCIndex="770" X="246" Y="125" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="8" MapNumber="137" NPCIndex="770" X="165" Y="141" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="9" MapNumber="137" NPCIndex="770" X="197" Y="98" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="23" MapNumber="137" NPCIndex="770" X="230" Y="130" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="10" MapNumber="137" NPCIndex="770" X="148" Y="91" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="11" MapNumber="137" NPCIndex="770" X="165" Y="96" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="12" MapNumber="137" NPCIndex="770" X="196" Y="53" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="24" MapNumber="137" NPCIndex="770" X="154" Y="53" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="13" MapNumber="137" NPCIndex="770" X="101" Y="104" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="14" MapNumber="137" NPCIndex="770" X="108" Y="88" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="15" MapNumber="137" NPCIndex="770" X="38" Y="70" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="25" MapNumber="137" NPCIndex="770" X="83" Y="112" DisplayType="1" SyncType="1" Name="Dark" />
+
+<Tag Id="16" MapNumber="137" NPCIndex="770" X="55" Y="9" DisplayType="1" SyncType="1" Name="Elite Fire" />
+<Tag Id="17" MapNumber="137" NPCIndex="770" X="22" Y="237" DisplayType="1" SyncType="1" Name="Elite Water" />
+<Tag Id="18" MapNumber="137" NPCIndex="770" X="98" Y="14" DisplayType="1" SyncType="1" Name="Elite Earth" />
+<Tag Id="19" MapNumber="137" NPCIndex="770" X="228" Y="240" DisplayType="1" SyncType="1" Name="Elite Wind" />
+<Tag Id="20" MapNumber="137" NPCIndex="770" X="210" Y="15" DisplayType="1" SyncType="1" Name="Elite Dark" />
+
+<!-- Ferea -->
+<Tag Id="1" MapNumber="112" NPCIndex="845" X="157" Y="170" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="112" NPCIndex="845" X="166" Y="154" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="112" NPCIndex="845" X="185" Y="217" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="112" NPCIndex="845" X="222" Y="213" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="5" MapNumber="112" NPCIndex="845" X="173" Y="194" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="6" MapNumber="112" NPCIndex="845" X="142" Y="210" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="7" MapNumber="112" NPCIndex="845" X="114" Y="192" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="8" MapNumber="112" NPCIndex="845" X="126" Y="214" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="9" MapNumber="112" NPCIndex="845" X="108" Y="232" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="10" MapNumber="112" NPCIndex="845" X="62" Y="237" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="11" MapNumber="112" NPCIndex="845" X="14" Y="236" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="12" MapNumber="112" NPCIndex="845" X="35" Y="217" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="13" MapNumber="112" NPCIndex="845" X="15" Y="202" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="14" MapNumber="112" NPCIndex="845" X="31" Y="182" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="15" MapNumber="112" NPCIndex="845" X="78" Y="191" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="16" MapNumber="112" NPCIndex="845" X="61" Y="170" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="17" MapNumber="112" NPCIndex="845" X="19" Y="163" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="18" MapNumber="112" NPCIndex="845" X="135" Y="168" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="19" MapNumber="112" NPCIndex="845" X="120" Y="144" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="20" MapNumber="112" NPCIndex="845" X="98" Y="168" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="21" MapNumber="112" NPCIndex="845" X="83" Y="163" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="22" MapNumber="112" NPCIndex="845" X="142" Y="143" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="23" MapNumber="112" NPCIndex="845" X="117" Y="106" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="24" MapNumber="112" NPCIndex="845" X="166" Y="136" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="24" MapNumber="112" NPCIndex="845" X="207" Y="113" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="25" MapNumber="112" NPCIndex="845" X="235" Y="106" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="26" MapNumber="112" NPCIndex="845" X="214" Y="60" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="27" MapNumber="112" NPCIndex="845" X="240" Y="52" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="28" MapNumber="112" NPCIndex="845" X="241" Y="35" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="29" MapNumber="112" NPCIndex="845" X="216" Y="40" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="30" MapNumber="112" NPCIndex="845" X="228" Y="18" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="31" MapNumber="112" NPCIndex="845" X="196" Y="31" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="32" MapNumber="112" NPCIndex="845" X="170" Y="17" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="33" MapNumber="112" NPCIndex="845" X="158" Y="18" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="34" MapNumber="112" NPCIndex="845" X="142" Y="19" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="35" MapNumber="112" NPCIndex="845" X="157" Y="71" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="36" MapNumber="112" NPCIndex="845" X="184" Y="73" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="37" MapNumber="112" NPCIndex="845" X="125" Y="71" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="38" MapNumber="112" NPCIndex="845" X="119" Y="17" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="39" MapNumber="112" NPCIndex="845" X="89" Y="90" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="40" MapNumber="112" NPCIndex="845" X="70" Y="70" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="41" MapNumber="112" NPCIndex="845" X="59" Y="54" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="42" MapNumber="112" NPCIndex="845" X="47" Y="55" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="43" MapNumber="112" NPCIndex="845" X="97" Y="42" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="44" MapNumber="112" NPCIndex="845" X="83" Y="13" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="45" MapNumber="112" NPCIndex="845" X="37" Y="14" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="46" MapNumber="112" NPCIndex="845" X="47" Y="34" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="47" MapNumber="112" NPCIndex="845" X="24" Y="56" DisplayType="1" SyncType="1" Name="Dark" />
+
+<!-- Losttower -->
+<Tag Id="0" MapNumber="4" NPCIndex="257" X="206" Y="82" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="1" MapNumber="4" NPCIndex="257" X="238" Y="243" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="2" MapNumber="4" NPCIndex="257" X="84" Y="171" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="3" MapNumber="4" NPCIndex="257" X="85" Y="91" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="4" MapNumber="4" NPCIndex="257" X="126" Y="57" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="5" MapNumber="4" NPCIndex="257" X="49" Y="58" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="6" MapNumber="4" NPCIndex="257" X="10" Y="87" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="7" MapNumber="4" NPCIndex="240" X="97" Y="173" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="8" MapNumber="4" NPCIndex="257" X="196" Y="105" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="4" NPCIndex="257" X="196" Y="54" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="4" NPCIndex="257" X="193" Y="25" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="4" NPCIndex="257" X="212" Y="213" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="4" NPCIndex="257" X="212" Y="191" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="13" MapNumber="4" NPCIndex="257" X="236" Y="212" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="14" MapNumber="4" NPCIndex="257" X="97" Y="170" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="15" MapNumber="4" NPCIndex="257" X="100" Y="221" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="16" MapNumber="4" NPCIndex="257" X="86" Y="114" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="17" MapNumber="4" NPCIndex="257" X="118" Y="120" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="18" MapNumber="4" NPCIndex="257" X="111" Y="26" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="19" MapNumber="4" NPCIndex="257" X="129" Y="26" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="20" MapNumber="4" NPCIndex="257" X="54" Y="91" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="21" MapNumber="4" NPCIndex="257" X="26" Y="103" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="22" MapNumber="4" NPCIndex="257" X="54" Y="115" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="23" MapNumber="4" NPCIndex="257" X="23" Y="41" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="24" MapNumber="4" NPCIndex="257" X="31" Y="17" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="25" MapNumber="4" NPCIndex="257" X="54" Y="16" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="26" MapNumber="4" NPCIndex="257" X="7" Y="108" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="26" MapNumber="4" NPCIndex="257" X="37" Y="173" DisplayType="1" SyncType="1" Name="Spot" />
+
+<!-- Raklion -->
+<Tag Id="0" MapNumber="57" NPCIndex="845" X="150" Y="218" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="1" MapNumber="57" NPCIndex="845" X="120" Y="180" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="57" NPCIndex="845" X="171" Y="183" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="57" NPCIndex="845" X="107" Y="219" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="4" MapNumber="57" NPCIndex="845" X="96" Y="193" DisplayType="1" SyncType="1" Name="Spot" />
+
+<Tag Id="5" MapNumber="57" NPCIndex="845" X="36" Y="153" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="57" NPCIndex="845" X="51" Y="202" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="57" NPCIndex="845" X="68" Y="98" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="57" NPCIndex="845" X="29" Y="106" DisplayType="1" SyncType="1" Name="Spot" />
+
+<!-- Tarkan -->
+<Tag Id="1" MapNumber="8" NPCIndex="62" X="148" Y="41" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="8" NPCIndex="62" X="125" Y="43" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="8" NPCIndex="62" X="136" Y="71" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="4" MapNumber="8" NPCIndex="62" X="156" Y="106" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="5" MapNumber="8" NPCIndex="62" X="154" Y="153" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="8" NPCIndex="62" X="107" Y="86" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="8" NPCIndex="62" X="73" Y="81" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="8" NPCIndex="62" X="36" Y="66" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="8" NPCIndex="62" X="30" Y="128" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="8" NPCIndex="62" X="36" Y="171" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="8" NPCIndex="62" X="62" Y="138" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="8" NPCIndex="62" X="112" Y="163" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="13" MapNumber="8" NPCIndex="62" X="122" Y="187" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="14" MapNumber="8" NPCIndex="62" X="114" Y="212" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="15" MapNumber="8" NPCIndex="62" X="30" Y="225" DisplayType="1" SyncType="1" Name="Kronos" />
+
+<!-- Kubera Mine Fire -->
+<Tag Id="0" MapNumber="123" NPCIndex="240" X="144" Y="8" DisplayType="1" SyncType="1" Name="Super Spot" />
+<Tag Id="1" MapNumber="123" NPCIndex="240" X="144" Y="35" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="123" NPCIndex="240" X="236" Y="16" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="123" NPCIndex="240" X="222" Y="44" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="4" MapNumber="123" NPCIndex="240" X="89" Y="56" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="5" MapNumber="123" NPCIndex="240" X="109" Y="77" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="123" NPCIndex="240" X="127" Y="92" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="123" NPCIndex="240" X="155" Y="97" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="123" NPCIndex="240" X="205" Y="89" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="123" NPCIndex="240" X="185" Y="116" DisplayType="1" SyncType="1" Name="Spot" />
+
+<!-- Kubera Mine Water -->
+<Tag Id="0" MapNumber="124" NPCIndex="240" X="144" Y="8" DisplayType="1" SyncType="1" Name="Super Spot" />
+<Tag Id="1" MapNumber="124" NPCIndex="240" X="144" Y="35" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="124" NPCIndex="240" X="236" Y="16" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="124" NPCIndex="240" X="222" Y="44" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="4" MapNumber="124" NPCIndex="240" X="89" Y="56" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="5" MapNumber="124" NPCIndex="240" X="109" Y="77" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="124" NPCIndex="240" X="127" Y="92" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="124" NPCIndex="240" X="155" Y="97" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="124" NPCIndex="240" X="205" Y="89" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="124" NPCIndex="240" X="185" Y="116" DisplayType="1" SyncType="1" Name="Spot" />
+
+<!-- Kubera Mine Earth -->
+<Tag Id="0" MapNumber="125" NPCIndex="240" X="144" Y="8" DisplayType="1" SyncType="1" Name="Super Spot" />
+<Tag Id="1" MapNumber="125" NPCIndex="240" X="144" Y="35" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="125" NPCIndex="240" X="236" Y="16" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="125" NPCIndex="240" X="222" Y="44" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="4" MapNumber="125" NPCIndex="240" X="89" Y="56" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="5" MapNumber="125" NPCIndex="240" X="109" Y="77" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="125" NPCIndex="240" X="127" Y="92" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="125" NPCIndex="240" X="155" Y="97" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="125" NPCIndex="240" X="205" Y="89" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="125" NPCIndex="240" X="185" Y="116" DisplayType="1" SyncType="1" Name="Spot" />
+
+<!-- Kubera Mine Wind -->
+<Tag Id="0" MapNumber="126" NPCIndex="240" X="144" Y="8" DisplayType="1" SyncType="1" Name="Super Spot" />
+<Tag Id="1" MapNumber="126" NPCIndex="240" X="144" Y="35" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="126" NPCIndex="240" X="236" Y="16" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="126" NPCIndex="240" X="222" Y="44" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="4" MapNumber="126" NPCIndex="240" X="89" Y="56" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="5" MapNumber="126" NPCIndex="240" X="109" Y="77" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="126" NPCIndex="240" X="127" Y="92" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="126" NPCIndex="240" X="155" Y="97" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="126" NPCIndex="240" X="205" Y="89" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="126" NPCIndex="240" X="185" Y="116" DisplayType="1" SyncType="1" Name="Spot" />
+
+<!-- Kubera Mine Dark -->
+<Tag Id="0" MapNumber="127" NPCIndex="240" X="144" Y="8" DisplayType="1" SyncType="1" Name="Super Spot" />
+<Tag Id="1" MapNumber="127" NPCIndex="240" X="144" Y="35" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="127" NPCIndex="240" X="236" Y="16" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="127" NPCIndex="240" X="222" Y="44" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="4" MapNumber="127" NPCIndex="240" X="89" Y="56" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="5" MapNumber="127" NPCIndex="240" X="109" Y="77" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="127" NPCIndex="240" X="127" Y="92" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="127" NPCIndex="240" X="155" Y="97" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="127" NPCIndex="240" X="205" Y="89" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="127" NPCIndex="240" X="185" Y="116" DisplayType="1" SyncType="1" Name="Spot" />
+
+
+
+<!-- Deep Dungeon 1 -->
+<Tag Id="1" MapNumber="116" NPCIndex="770" X="11" Y="141" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="116" NPCIndex="770" X="60" Y="130" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="116" NPCIndex="770" X="99" Y="131" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="116" NPCIndex="770" X="47" Y="186" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="5" MapNumber="116" NPCIndex="770" X="11" Y="173" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="6" MapNumber="116" NPCIndex="770" X="112" Y="156" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="7" MapNumber="116" NPCIndex="770" X="99" Y="170" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="8" MapNumber="116" NPCIndex="770" X="126" Y="168" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="9" MapNumber="116" NPCIndex="770" X="37" Y="237" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="10" MapNumber="116" NPCIndex="770" X="22" Y="230" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="11" MapNumber="116" NPCIndex="770" X="141" Y="244" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="12" MapNumber="116" NPCIndex="770" X="148" Y="227" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="13" MapNumber="116" NPCIndex="770" X="125" Y="187" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="14" MapNumber="116" NPCIndex="770" X="96" Y="240" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="15" MapNumber="116" NPCIndex="770" X="163" Y="240" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="16" MapNumber="116" NPCIndex="770" X="172" Y="177" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="17" MapNumber="116" NPCIndex="770" X="213" Y="234" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="18" MapNumber="116" NPCIndex="770" X="213" Y="215" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="19" MapNumber="116" NPCIndex="770" X="195" Y="194" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="20" MapNumber="116" NPCIndex="770" X="190" Y="178" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="21" MapNumber="116" NPCIndex="770" X="239" Y="165" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="22" MapNumber="116" NPCIndex="770" X="230" Y="141" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="23" MapNumber="116" NPCIndex="770" X="246" Y="147" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="24" MapNumber="116" NPCIndex="770" X="209" Y="140" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="25" MapNumber="116" NPCIndex="770" X="239" Y="179" DisplayType="1" SyncType="1" Name="Dark" />
+
+
+<!-- Deep Dungeon 2 -->
+<Tag Id="1" MapNumber="117" NPCIndex="770" X="19" Y="85" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="117" NPCIndex="770" X="92" Y="116" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="117" NPCIndex="770" X="53" Y="126" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="117" NPCIndex="770" X="16" Y="106" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="5" MapNumber="117" NPCIndex="770" X="54" Y="11" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="6" MapNumber="117" NPCIndex="770" X="9" Y="36" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="7" MapNumber="117" NPCIndex="770" X="98" Y="77" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="8" MapNumber="117" NPCIndex="770" X="71" Y="61" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="9" MapNumber="117" NPCIndex="770" X="91" Y="20" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="10" MapNumber="117" NPCIndex="770" X="136" Y="17" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="11" MapNumber="117" NPCIndex="770" X="122" Y="6" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="12" MapNumber="117" NPCIndex="770" X="143" Y="55" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="13" MapNumber="117" NPCIndex="770" X="169" Y="75" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="14" MapNumber="117" NPCIndex="770" X="200" Y="50" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="15" MapNumber="117" NPCIndex="770" X="234" Y="7" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="16" MapNumber="117" NPCIndex="770" X="167" Y="22" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="17" MapNumber="117" NPCIndex="770" X="179" Y="110" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="18" MapNumber="117" NPCIndex="770" X="215" Y="89" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="19" MapNumber="117" NPCIndex="770" X="246" Y="116" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="20" MapNumber="117" NPCIndex="770" X="221" Y="119" DisplayType="1" SyncType="1" Name="Dark" />
+
+
+<!-- Deep Dungeon 3 -->
+<Tag Id="1" MapNumber="118" NPCIndex="770" X="49" Y="28" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="118" NPCIndex="770" X="76" Y="73" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="118" NPCIndex="770" X="43" Y="51" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="4" MapNumber="118" NPCIndex="770" X="34" Y="104" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="5" MapNumber="118" NPCIndex="770" X="7" Y="100" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="6" MapNumber="118" NPCIndex="770" X="9" Y="139" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="7" MapNumber="118" NPCIndex="770" X="103" Y="182" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="8" MapNumber="118" NPCIndex="770" X="89" Y="174" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="9" MapNumber="118" NPCIndex="770" X="71" Y="243" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="10" MapNumber="118" NPCIndex="770" X="61" Y="176" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="11" MapNumber="118" NPCIndex="770" X="60" Y="198" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="12" MapNumber="118" NPCIndex="770" X="27" Y="226" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="13" MapNumber="118" NPCIndex="770" X="204" Y="181" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="14" MapNumber="118" NPCIndex="770" X="153" Y="200" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="15" MapNumber="118" NPCIndex="770" X="164" Y="158" DisplayType="1" SyncType="1" Name="Dark" />
+
+
+<!-- Deep Dungeon 4 -->
+<Tag Id="1" MapNumber="119" NPCIndex="770" X="79" Y="13" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="119" NPCIndex="770" X="99" Y="65" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="119" NPCIndex="770" X="7" Y="15" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="4" MapNumber="119" NPCIndex="770" X="129" Y="62" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="5" MapNumber="119" NPCIndex="770" X="117" Y="14" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="6" MapNumber="119" NPCIndex="770" X="152" Y="29" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="7" MapNumber="119" NPCIndex="770" X="232" Y="136" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="8" MapNumber="119" NPCIndex="770" X="246" Y="69" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="9" MapNumber="119" NPCIndex="770" X="237" Y="93" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="10" MapNumber="119" NPCIndex="770" X="204" Y="57" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="11" MapNumber="119" NPCIndex="770" X="205" Y="31" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="12" MapNumber="119" NPCIndex="770" X="324" Y="19" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="13" MapNumber="119" NPCIndex="770" X="223" Y="233" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="14" MapNumber="119" NPCIndex="770" X="184" Y="132" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="15" MapNumber="119" NPCIndex="770" X="241" Y="183" DisplayType="1" SyncType="1" Name="Dark" />
+
+ <!-- Deep Dungeon 5 -->
+<Tag Id="1" MapNumber="120" NPCIndex="770" X="105" Y="80" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="120" NPCIndex="770" X="92" Y="70" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="120" NPCIndex="770" X="38" Y="10" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="4" MapNumber="120" NPCIndex="770" X="56" Y="130" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="5" MapNumber="120" NPCIndex="770" X="20" Y="194" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="6" MapNumber="120" NPCIndex="770" X="22" Y="219" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="7" MapNumber="120" NPCIndex="770" X="107" Y="231" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="8" MapNumber="120" NPCIndex="770" X="133" Y="183" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="9" MapNumber="120" NPCIndex="770" X="173" Y="209" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="10" MapNumber="120" NPCIndex="770" X="135" Y="44" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="11" MapNumber="120" NPCIndex="770" X="224" Y="25" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="12" MapNumber="120" NPCIndex="770" X="121" Y="17" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="13" MapNumber="120" NPCIndex="770" X="234" Y="164" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="14" MapNumber="120" NPCIndex="770" X="194" Y="139" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="15" MapNumber="120" NPCIndex="770" X="246" Y="104" DisplayType="1" SyncType="1" Name="Dark" />
+
+   
+<!--Swmp of Dark --> 
+<Tag Id="11" MapNumber="122" NPCIndex="845" X="53" Y="163" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="12" MapNumber="122" NPCIndex="845" X="88" Y="148" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="13" MapNumber="122" NPCIndex="845" X="85" Y="123" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="14" MapNumber="122" NPCIndex="845" X="74" Y="166" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="15" MapNumber="122" NPCIndex="845" X="110" Y="175" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="16" MapNumber="122" NPCIndex="845" X="190" Y="84" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="17" MapNumber="122" NPCIndex="845" X="228" Y="75" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="18" MapNumber="122" NPCIndex="845" X="220" Y="24" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="19" MapNumber="122" NPCIndex="845" X="235" Y="45" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="20" MapNumber="122" NPCIndex="845" X="226" Y="109" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="21" MapNumber="122" NPCIndex="845" X="24" Y="96" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="22" MapNumber="122" NPCIndex="845" X="89" Y="74" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="23" MapNumber="122" NPCIndex="845" X="90" Y="56" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="24" MapNumber="122" NPCIndex="845" X="62" Y="42" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="25" MapNumber="122" NPCIndex="845" X="82" Y="37" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="26" MapNumber="122" NPCIndex="845" X="237" Y="135" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="27" MapNumber="122" NPCIndex="845" X="209" Y="143" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="28" MapNumber="122" NPCIndex="845" X="210" Y="178" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="29" MapNumber="122" NPCIndex="845" X="227" Y="194" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="30" MapNumber="122" NPCIndex="845" X="212" Y="194" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="31" MapNumber="122" NPCIndex="845" X="143" Y="53" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="32" MapNumber="122" NPCIndex="845" X="150" Y="21" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="33" MapNumber="122" NPCIndex="845" X="124" Y="13" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="34" MapNumber="122" NPCIndex="845" X="98" Y="14" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="35" MapNumber="122" NPCIndex="845" X="147" Y="36" DisplayType="1" SyncType="1" Name="Dark" />
+
+
+
+<!-- Loren Market -->
+<Tag Id="0" MapNumber="79" NPCIndex="240" X="45" Y="75" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="1" MapNumber="79" NPCIndex="240" X="77" Y="45" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="2" MapNumber="79" NPCIndex="546" X="60" Y="39" DisplayType="4" SyncType="1" Name="Jeweler Raul" />
+<Tag Id="3" MapNumber="79" NPCIndex="545" X="43" Y="46" DisplayType="4" SyncType="1" Name="Christine the Merchant" />
+<Tag Id="4" MapNumber="79" NPCIndex="547" X="53" Y="72" DisplayType="2" SyncType="1" Name="Julia" />
+<Tag Id="5" MapNumber="79" NPCIndex="651" X="38" Y="64" DisplayType="2" SyncType="1" Name="Private Store Bulletin Board" />
+<Tag Id="6" MapNumber="79" NPCIndex="651" X="68" Y="73" DisplayType="2" SyncType="1" Name="Private Store Bulletin Board" />
+<Tag Id="8" MapNumber="79" NPCIndex="540" X="14" Y="59" DisplayType="2" SyncType="1" Name="Rugard" />
+<Tag Id="9" MapNumber="79" NPCIndex="385" X="14" Y="67" DisplayType="2" SyncType="1" Name="Mirage" />
+<Tag Id="10" MapNumber="79" NPCIndex="669" X="44" Y="62" DisplayType="2" SyncType="1" Name="Ellin" />
+<!-- Event Square (Market) -->
+<Tag Id="11" MapNumber="79" NPCIndex="719" X="186" Y="93" DisplayType="2" SyncType="1" Name="Archangel's Spirit (BC)" />
+<Tag Id="12" MapNumber="79" NPCIndex="720" X="221" Y="95" DisplayType="2" SyncType="1" Name="Charon (Devil's Square)" />
+<Tag Id="13" MapNumber="79" NPCIndex="721" X="234" Y="30" DisplayType="2" SyncType="1" Name="Jerint (Empire Guardians)" />
+<Tag Id="14" MapNumber="79" NPCIndex="723" X="168" Y="57" DisplayType="2" SyncType="1" Name="Rugard (Doppelganger)" />
+<Tag Id="15" MapNumber="79" NPCIndex="240" X="197" Y="66" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="16" MapNumber="79" NPCIndex="240" X="169" Y="51" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="17" MapNumber="79" NPCIndex="240" X="230" Y="97" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="18" MapNumber="79" NPCIndex="240" X="185" Y="89" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="19" MapNumber="79" NPCIndex="240" X="188" Y="16" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="20" MapNumber="79" NPCIndex="240" X="234" Y="23" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="21" MapNumber="79" NPCIndex="725" X="215" Y="56" DisplayType="4" SyncType="1" Name="Priest James" />
+<Tag Id="22" MapNumber="79" NPCIndex="238" X="217" Y="62" DisplayType="2" SyncType="1" Name="Chaos Goblin" />
+<Tag Id="23" MapNumber="79" NPCIndex="255" X="208" Y="62" DisplayType="4" SyncType="1" Name="Lumen" />
+<Tag Id="24" MapNumber="79" NPCIndex="238" X="194" Y="95" DisplayType="2" SyncType="1" Name="Chaos Goblin" />
+<Tag Id="25" MapNumber="79" NPCIndex="255" X="190" Y="95" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="26" MapNumber="79" NPCIndex="238" X="226" Y="96" DisplayType="2" SyncType="1" Name="Chaos Goblin" />
+<Tag Id="27" MapNumber="79" NPCIndex="255" X="228" Y="93" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="28" MapNumber="79" NPCIndex="238" X="230" Y="30" DisplayType="2" SyncType="1" Name="Chaos Goblin" />
+<Tag Id="29" MapNumber="79" NPCIndex="255" X="231" Y="23" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="30" MapNumber="79" NPCIndex="255" X="194" Y="13" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="31" MapNumber="79" NPCIndex="255" X="169" Y="53" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="32" MapNumber="79" NPCIndex="255" X="208" Y="62" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="33" MapNumber="79" NPCIndex="255" X="208" Y="62" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="34" MapNumber="79" NPCIndex="255" X="190" Y="95" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="35" MapNumber="79" NPCIndex="255" X="226" Y="94" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="36" MapNumber="79" NPCIndex="722" X="188" Y="21" DisplayType="2" SyncType="1" Name="Mirage" />
+<Tag Id="37" MapNumber="79" NPCIndex="547" X="198" Y="49" DisplayType="2" SyncType="1" Name="Julia" />
+<Tag Id="38" MapNumber="79" NPCIndex="758" X="236" Y="59" DisplayType="2" SyncType="1" Name="Dimenson Gates" />
+<Tag Id="39" MapNumber="79" NPCIndex="643" X="46" Y="52" DisplayType="2" SyncType="2" Name="Mait" />
+<!-- Event Square (Instance) -->
+<Tag Id="11" MapNumber="114" NPCIndex="719" X="186" Y="93" DisplayType="2" SyncType="1" Name="Archangel's Spirit (BC)" />
+<Tag Id="12" MapNumber="114" NPCIndex="720" X="221" Y="95" DisplayType="2" SyncType="1" Name="Charon (Devil's Square)" />
+<Tag Id="13" MapNumber="114" NPCIndex="721" X="234" Y="30" DisplayType="2" SyncType="1" Name="Jerint (Empire Guardians)" />
+<Tag Id="14" MapNumber="114" NPCIndex="723" X="168" Y="57" DisplayType="2" SyncType="1" Name="Rugard (Doppelganger)" />
+<Tag Id="15" MapNumber="114" NPCIndex="240" X="197" Y="66" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="16" MapNumber="114" NPCIndex="240" X="169" Y="51" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="17" MapNumber="114" NPCIndex="240" X="230" Y="97" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="18" MapNumber="114" NPCIndex="240" X="185" Y="89" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="19" MapNumber="114" NPCIndex="240" X="188" Y="16" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="20" MapNumber="114" NPCIndex="240" X="234" Y="23" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="21" MapNumber="114" NPCIndex="725" X="215" Y="56" DisplayType="4" SyncType="1" Name="Priest James" />
+<Tag Id="22" MapNumber="114" NPCIndex="238" X="217" Y="62" DisplayType="2" SyncType="1" Name="Chaos Goblin" />
+<Tag Id="23" MapNumber="114" NPCIndex="255" X="208" Y="62" DisplayType="4" SyncType="1" Name="Lumen" />
+<Tag Id="24" MapNumber="114" NPCIndex="238" X="194" Y="95" DisplayType="2" SyncType="1" Name="Chaos Goblin" />
+<Tag Id="25" MapNumber="114" NPCIndex="255" X="190" Y="95" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="26" MapNumber="114" NPCIndex="238" X="226" Y="96" DisplayType="2" SyncType="1" Name="Chaos Goblin" />
+<Tag Id="27" MapNumber="114" NPCIndex="255" X="228" Y="93" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="28" MapNumber="114" NPCIndex="238" X="230" Y="30" DisplayType="2" SyncType="1" Name="Chaos Goblin" />
+<Tag Id="29" MapNumber="114" NPCIndex="255" X="231" Y="23" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="30" MapNumber="114" NPCIndex="255" X="194" Y="13" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="31" MapNumber="114" NPCIndex="255" X="169" Y="53" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="32" MapNumber="114" NPCIndex="255" X="208" Y="62" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="33" MapNumber="114" NPCIndex="255" X="208" Y="62" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="34" MapNumber="114" NPCIndex="255" X="190" Y="95" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="35" MapNumber="114" NPCIndex="255" X="226" Y="94" DisplayType="4" SyncType="1" Name="Lumen the Barmid" />
+<Tag Id="36" MapNumber="79" NPCIndex="722" X="188" Y="21" DisplayType="2" SyncType="1" Name="Mirage" />
+<Tag Id="37" MapNumber="79" NPCIndex="547" X="198" Y="49" DisplayType="2" SyncType="1" Name="Julia" />
+<Tag Id="38" MapNumber="79" NPCIndex="758" X="236" Y="59" DisplayType="2" SyncType="1" Name="Dimenson Gates" />
+<Tag Id="39" MapNumber="79" NPCIndex="643" X="46" Y="52" DisplayType="2" SyncType="2" Name="Mait" />
+<!-- Lorencia -->
+<Tag Id="0" MapNumber="0" NPCIndex="226" X="122" Y="110" DisplayType="2" SyncType="1" Name="Trainer" />
+<Tag Id="1" MapNumber="0" NPCIndex="230" X="71" Y="130" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="0" NPCIndex="250" X="183" Y="137" DisplayType="4" SyncType="1" Name="Wandering Merchant" /> <!-- Herald -->
+<Tag Id="3" MapNumber="0" NPCIndex="253" X="127" Y="86" DisplayType="4" SyncType="1" Name="Potion Girl Amy" />
+<Tag Id="4" MapNumber="0" NPCIndex="251" X="116" Y="141" DisplayType="3" SyncType="1" Name="Hanzo the Blacksmith" />
+<Tag Id="5" MapNumber="0" NPCIndex="255" X="123" Y="135" DisplayType="4" SyncType="1" Name="Lumen the Barmaid" />
+<Tag Id="6" MapNumber="0" NPCIndex="254" X="118" Y="113" DisplayType="4" SyncType="1" Name="Pasi the Mage" />
+<Tag Id="7" MapNumber="0" NPCIndex="547" X="139" Y="138" DisplayType="2" SyncType="1" Name="Market Union Member Julia" />
+<Tag Id="8" MapNumber="0" NPCIndex="240" X="147" Y="115" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="9" MapNumber="0" NPCIndex="257" X="96" Y="129" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="10" MapNumber="0" NPCIndex="257" X="132" Y="165" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="11" MapNumber="0" NPCIndex="257" X="132" Y="90" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="12" MapNumber="0" NPCIndex="257" X="170" Y="129" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="13" MapNumber="0" NPCIndex="543" X="150" Y="118" DisplayType="2" SyncType="1" Name="Gens Duprian Steward" />
+<Tag Id="14" MapNumber="0" NPCIndex="375" X="132" Y="161" DisplayType="2" SyncType="2" Name="Chaos Card Master" />
+<Tag Id="15" MapNumber="0" NPCIndex="240" X="147" Y="145" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="16" MapNumber="0" NPCIndex="584" X="114" Y="132" DisplayType="2" SyncType="1" Name="Sir Lesnar" />
+<Tag Id="17" MapNumber="0" NPCIndex="568" X="131" Y="138" DisplayType="2" SyncType="2" Name="Wandering Merchant Zyro" />
+<Tag Id="18" MapNumber="0" NPCIndex="229" X="137" Y="87" DisplayType="2" SyncType="2" Name="Marlon" />
+<Tag Id="19" MapNumber="0" NPCIndex="236" X="188" Y="120" DisplayType="2" SyncType="2" Name="Spot" />
+<Tag Id="20" MapNumber="0" NPCIndex="764" X="131" Y="147" DisplayType="2" SyncType="1" Name="Cent (Twon)" />
+<Tag Id="21" MapNumber="0" NPCIndex="257" X="149" Y="78" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="22" MapNumber="0" NPCIndex="257" X="122" Y="177" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="23" MapNumber="0" NPCIndex="257" X="62" Y="105" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="24" MapNumber="0" NPCIndex="257" X="134" Y="183" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="25" MapNumber="0" NPCIndex="257" X="88" Y="97" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="26" MapNumber="0" NPCIndex="240" X="130" Y="125" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="27" MapNumber="0" NPCIndex="240" X="130" Y="131" DisplayType="4" SyncType="1" Name="Ellin" />
+<Tag Id="28" MapNumber="0" NPCIndex="240" X="130" Y="125" DisplayType="4" SyncType="1" Name="Doorkeeper Titus" />
+<Tag Id="29" MapNumber="0" NPCIndex="257" X="186" Y="109" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="30" MapNumber="0" NPCIndex="257" X="176" Y="92" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="31" MapNumber="0" NPCIndex="257" X="164" Y="82" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="32" MapNumber="0" NPCIndex="368" X="139" Y="145" DisplayType="1" SyncType="1" Name="Elpis" />
+
+<!-- Dungeon -->
+<Tag Id="0" MapNumber="1" NPCIndex="257" X="213" Y="115" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="1" MapNumber="1" NPCIndex="257" X="178" Y="122" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="1" NPCIndex="257" X="48" Y="161" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="1" NPCIndex="257" X="98" Y="211" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="4" MapNumber="1" NPCIndex="257" X="13" Y="85" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="5" MapNumber="1" NPCIndex="257" X="89" Y="238" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="1" NPCIndex="257" X="201" Y="121" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="1" NPCIndex="257" X="127" Y="119" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="1" NPCIndex="257" X="244" Y="75" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="1" NPCIndex="257" X="9" Y="61" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="1" NPCIndex="257" X="25" Y="67" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="1" NPCIndex="257" X="7" Y="107" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="1" NPCIndex="257" X="156" Y="118" DisplayType="1" SyncType="1" Name="Spot" />
+
+<!-- Kanturu Ruins (1 ~3) -->
+<Tag Id="0" MapNumber="37" NPCIndex="351" X="41" Y="233" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="1" MapNumber="37" NPCIndex="351" X="67" Y="233" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="2" MapNumber="37" NPCIndex="351" X="120" Y="234" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="3" MapNumber="37" NPCIndex="351" X="156" Y="198" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="4" MapNumber="37" NPCIndex="351" X="198" Y="185" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="5" MapNumber="37" NPCIndex="351" X="234" Y="132" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="6" MapNumber="37" NPCIndex="351" X="227" Y="82" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="7" MapNumber="37" NPCIndex="351" X="229" Y="57" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="8" MapNumber="37" NPCIndex="351" X="219" Y="42" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="9" MapNumber="37" NPCIndex="351" X="182" Y="24" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="10" MapNumber="37" NPCIndex="351" X="162" Y="23" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="11" MapNumber="37" NPCIndex="351" X="140" Y="45" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="12" MapNumber="37" NPCIndex="351" X="123" Y="24" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="13" MapNumber="37" NPCIndex="351" X="89" Y="65" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="14" MapNumber="37" NPCIndex="351" X="76" Y="55" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="15" MapNumber="37" NPCIndex="351" X="68" Y="25" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="16" MapNumber="37" NPCIndex="351" X="44" Y="52" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="17" MapNumber="37" NPCIndex="351" X="37" Y="77" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="18" MapNumber="37" NPCIndex="351" X="54" Y="100" DisplayType="1" SyncType="1" Name="Spot" />   
+<Tag Id="19" MapNumber="37" NPCIndex="351" X="58" Y="153" DisplayType="1" SyncType="1" Name="Spot" />  
+<Tag Id="20" MapNumber="37" NPCIndex="351" X="102" Y="155" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="21" MapNumber="37" NPCIndex="351" X="89" Y="123" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="22" MapNumber="37" NPCIndex="351" X="113" Y="102" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="23" MapNumber="37" NPCIndex="351" X="170" Y="112" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="24" MapNumber="37" NPCIndex="618" X="132" Y="125" DisplayType="1" SyncType="1" Name="Faraona Rubi" />
+
+<!-- Kanturu Remain -->
+<Tag Id="0" MapNumber="38" NPCIndex="359" X="101" Y="79" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="1" MapNumber="38" NPCIndex="359" X="135" Y="79" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="2" MapNumber="38" NPCIndex="359" X="138" Y="99" DisplayType="1" SyncType="1" Name="Spot" />      
+<Tag Id="3" MapNumber="38" NPCIndex="359" X="166" Y="95" DisplayType="1" SyncType="1" Name="Spot" />     
+<Tag Id="4" MapNumber="38" NPCIndex="359" X="174" Y="112" DisplayType="1" SyncType="1" Name="Spot" />        
+<Tag Id="5" MapNumber="38" NPCIndex="359" X="173" Y="130" DisplayType="1" SyncType="1" Name="Spot" />     
+<Tag Id="6" MapNumber="38" NPCIndex="359" X="191" Y="139" DisplayType="1" SyncType="1" Name="Spot" />     
+<Tag Id="7" MapNumber="38" NPCIndex="359" X="139" Y="145" DisplayType="1" SyncType="1" Name="Spot" />       
+<Tag Id="8" MapNumber="38" NPCIndex="359" X="118" Y="133" DisplayType="1" SyncType="1" Name="Spot" />     
+
+<!-- Devias -->
+<Tag Id="0" MapNumber="2" NPCIndex="233" X="209" Y="30" DisplayType="2" SyncType="1" Name="Messenger of Archangel" />
+<Tag Id="1" MapNumber="2" NPCIndex="235" X="219" Y="9" DisplayType="2" SyncType="1" Name="Messenger of Archangel" />
+<Tag Id="2" MapNumber="2" NPCIndex="244" X="226" Y="25" DisplayType="4" SyncType="1" Name="Caren the Barmaid" />
+<Tag Id="3" MapNumber="2" NPCIndex="245" X="225" Y="41" DisplayType="2" SyncType="1" Name="Wizard Izabel" />
+<Tag Id="4" MapNumber="2" NPCIndex="246" X="186" Y="47" DisplayType="3" SyncType="1" Name="Weapons Merchant Zienna" />
+<Tag Id="5" MapNumber="2" NPCIndex="241" X="215" Y="45" DisplayType="2" SyncType="1" Name="Royal Guard Captain Lorence" />
+<Tag Id="6" MapNumber="2" NPCIndex="240" X="218" Y="63" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="7" MapNumber="2" NPCIndex="257" X="219" Y="73" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="8" MapNumber="2" NPCIndex="257" X="172" Y="44" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="10" MapNumber="2" NPCIndex="379" X="32" Y="31" DisplayType="4" SyncType="1" Name="Natasha Firecracker Merchant" />
+<Tag Id="11" MapNumber="2" NPCIndex="566" X="204" Y="61" DisplayType="2" SyncType="1" Name="Mercenary Guild Manager" />
+<Tag Id="12" MapNumber="2" NPCIndex="584" X="240" Y="53" DisplayType="2" SyncType="1" Name="Sir Lesnar" />
+<Tag Id="13" MapNumber="2" NPCIndex="568" X="226" Y="52" DisplayType="2" SyncType="2" Name="Wandering Merchant Zyro" />
+<Tag Id="14" MapNumber="2" NPCIndex="229" X="183" Y="30" DisplayType="2" SyncType="2" Name="Marlon" />
+<Tag Id="15" MapNumber="2" NPCIndex="235" X="183" Y="32" DisplayType="2" SyncType="1" Name="Sebina the Priest" />
+<Tag Id="16" MapNumber="2" NPCIndex="939" X="193" Y="12" DisplayType="2" SyncType="1" Name="Eunice (Town)" />
+<Tag Id="18" MapNumber="2" NPCIndex="257" X="160" Y="40" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="19" MapNumber="2" NPCIndex="257" X="225" Y="120" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="20" MapNumber="2" NPCIndex="257" X="171" Y="114" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="21" MapNumber="2" NPCIndex="257" X="142" Y="107" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="22" MapNumber="2" NPCIndex="257" X="119" Y="67" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="23" MapNumber="2" NPCIndex="257" X="63" Y="34" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="24" MapNumber="2" NPCIndex="257" X="206" Y="186" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="25" MapNumber="2" NPCIndex="257" X="17" Y="228" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="26" MapNumber="2" NPCIndex="257" X="35" Y="13" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="27" MapNumber="2" NPCIndex="257" X="25" Y="237" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="17" MapNumber="2" NPCIndex="257" X="29" Y="223" DisplayType="1" SyncType="1" Name="Ice Queen" />
+
+<!-- Noria -->
+<Tag Id="0" MapNumber="3" NPCIndex="237" X="171" Y="105" DisplayType="2" SyncType="1" Name="Charon" />
+<Tag Id="1" MapNumber="3" NPCIndex="242" X="173" Y="125" DisplayType="4" SyncType="1" Name="Elf Lala" />
+<Tag Id="2" MapNumber="3" NPCIndex="243" X="195" Y="124" DisplayType="3" SyncType="1" Name="Eo the Craftsman" />
+<Tag Id="3" MapNumber="3" NPCIndex="240" X="172" Y="96" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="4" MapNumber="3" NPCIndex="238" X="180" Y="103" DisplayType="2" SyncType="1" Name="Chaos Goblin" />
+<Tag Id="5" MapNumber="3" NPCIndex="257" X="167" Y="118" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="6" MapNumber="3" NPCIndex="257" X="166" Y="85" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="7" MapNumber="3" NPCIndex="257" X="201" Y="129" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="8" MapNumber="3" NPCIndex="544" X="167" Y="100" DisplayType="2" SyncType="1" Name="Gens Vanert Steward" />
+<Tag Id="9" MapNumber="3" NPCIndex="580" X="196" Y="113" DisplayType="2" SyncType="1" Name="Captain Slough" />
+<Tag Id="10" MapNumber="3" NPCIndex="584" X="183" Y="126" DisplayType="2" SyncType="1" Name="Sir Lesnar" />
+<Tag Id="11" MapNumber="3" NPCIndex="568" X="186" Y="109" DisplayType="2" SyncType="2" Name="Wandering Merchant Zyro" />
+<Tag Id="12" MapNumber="3" NPCIndex="229" X="169" Y="89" DisplayType="2" SyncType="2" Name="Marlon" />
+<!-- <Tag Id="13" MapNumber="3" NPCIndex="450" X="179" Y="126" DisplayType="2" SyncType="2" Name="Cherry Blossom Tree" /> -->
+<Tag Id="14" MapNumber="3" NPCIndex="257" X="152" Y="129" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="15" MapNumber="3" NPCIndex="257" X="175" Y="70" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="16" MapNumber="3" NPCIndex="257" X="137" Y="102" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="17" MapNumber="3" NPCIndex="257" X="135" Y="79" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="18" MapNumber="3" NPCIndex="257" X="140" Y="64" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="19" MapNumber="3" NPCIndex="257" X="155" Y="51" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="20" MapNumber="3" NPCIndex="257" X="216" Y="92" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="21" MapNumber="3" NPCIndex="257" X="220" Y="139" DisplayType="1" SyncType="1" Name="Spot" />
+<!-- Aida 1 ~ 2 -->
+<Tag Id="0" MapNumber="33" NPCIndex="369" X="78" Y="13" DisplayType="2" SyncType="1" Name="Osbourne" />
+<Tag Id="1" MapNumber="33" NPCIndex="370" X="86" Y="13" DisplayType="2" SyncType="1" Name="Jerridon" />
+<Tag Id="2" MapNumber="33" NPCIndex="371" X="82" Y="16" DisplayType="2" SyncType="2" Name="Leo the Helper" />    
+<Tag Id="3" MapNumber="33" NPCIndex="257" X="114" Y="19" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="4" MapNumber="33" NPCIndex="257" X="128" Y="25" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="5" MapNumber="33" NPCIndex="257" X="143" Y="22" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="6" MapNumber="33" NPCIndex="257" X="164" Y="16" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="7" MapNumber="33" NPCIndex="257" X="192" Y="30" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="9" MapNumber="33" NPCIndex="257" X="227" Y="13" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="10" MapNumber="33" NPCIndex="257" X="213" Y="34" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="11" MapNumber="33" NPCIndex="257" X="226" Y="59" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="12" MapNumber="33" NPCIndex="257" X="211" Y="83" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="13" MapNumber="33" NPCIndex="257" X="230" Y="113" DisplayType="1" SyncType="1" Name="Spot" />  
+<Tag Id="14" MapNumber="33" NPCIndex="257" X="195" Y="204" DisplayType="1" SyncType="1" Name="Spot" />  
+<Tag Id="15" MapNumber="33" NPCIndex="257" X="208" Y="211" DisplayType="1" SyncType="1" Name="Spot" />  
+<Tag Id="16" MapNumber="33" NPCIndex="257" X="220" Y="234" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="17" MapNumber="33" NPCIndex="257" X="157" Y="232" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="18" MapNumber="33" NPCIndex="257" X="129" Y="229" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="19" MapNumber="33" NPCIndex="257" X="24" Y="186" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="20" MapNumber="33" NPCIndex="257" X="49" Y="125" DisplayType="1" SyncType="1" Name="Spot" />
+
+<!-- Crywolf Fortress (First Zone) -->
+<Tag Id="0" MapNumber="34" NPCIndex="406" X="228" Y="48" DisplayType="2" SyncType="1" Name="Apostle Devin" />
+<Tag Id="1" MapNumber="34" NPCIndex="407" X="62" Y="239" DisplayType="2" SyncType="1" Name="Werewolf Quarrel" />
+<Tag Id="2" MapNumber="34" NPCIndex="226" X="135" Y="47" DisplayType="2" SyncType="1" Name="Trainer" />
+<Tag Id="3" MapNumber="34" NPCIndex="248" X="99" Y="40" DisplayType="3" SyncType="1" Name="Wandering Merchant Martin" />
+<Tag Id="4" MapNumber="34" NPCIndex="256" X="96" Y="25" DisplayType="2" SyncType="1" Name="Lahap" />
+<Tag Id="5" MapNumber="34" NPCIndex="251" X="145" Y="14" DisplayType="3" SyncType="1" Name="Hanzo the Blacksmith" />
+<Tag Id="6" MapNumber="34" NPCIndex="240" X="113" Y="56" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="7" MapNumber="34" NPCIndex="310" X="198" Y="52" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="34" NPCIndex="310" X="215" Y="70" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="34" NPCIndex="310" X="213" Y="89" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="34" NPCIndex="310" X="214" Y="117" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="34" NPCIndex="310" X="230" Y="114" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="34" NPCIndex="310" X="236" Y="138" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="13" MapNumber="34" NPCIndex="310" X="168" Y="196" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="14" MapNumber="34" NPCIndex="310" X="155" Y="211" DisplayType="1" SyncType="1" Name="Spot" />  
+
+<!-- Barracks of Balgass -->
+<Tag Id="0" MapNumber="41" NPCIndex="408" X="119" Y="168" DisplayType="2" SyncType="1" Name="Gatekeeper" />
+
+<!-- Elbeland -->
+<Tag Id="0" MapNumber="51" NPCIndex="256" X="37" Y="241" DisplayType="2" SyncType="1" Name="Lahap" />
+<Tag Id="1" MapNumber="51" NPCIndex="415" X="44" Y="229" DisplayType="4" SyncType="1" Name="Silvia" />
+<Tag Id="2" MapNumber="51" NPCIndex="416" X="29" Y="236" DisplayType="3" SyncType="1" Name="Weapons Merchant Rhea" />
+<Tag Id="3" MapNumber="51" NPCIndex="417" X="36" Y="219" DisplayType="4" SyncType="1" Name="Magic Store Marce" />
+<Tag Id="4" MapNumber="51" NPCIndex="257" X="43" Y="191" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="5" MapNumber="51" NPCIndex="257" X="57" Y="232" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="6" MapNumber="51" NPCIndex="257" X="73" Y="220" DisplayType="1" SyncType="1" Name="Shadow Phantom Soldier" />
+<Tag Id="7" MapNumber="51" NPCIndex="240" X="50" Y="229" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="8" MapNumber="51" NPCIndex="452" X="46" Y="243" DisplayType="2" SyncType="1" Name="Seed Master" />
+<Tag Id="9" MapNumber="51" NPCIndex="492" X="22" Y="225" DisplayType="2" SyncType="1" Name="Moss" />
+<Tag Id="10" MapNumber="51" NPCIndex="568" X="55" Y="199" DisplayType="2" SyncType="2" Name="Wandering Merchant Zyro" />
+<Tag Id="11" MapNumber="51" NPCIndex="682" X="24" Y="229" DisplayType="2" SyncType="1" Name="Monica" />
+<Tag Id="12" MapNumber="51" NPCIndex="725" X="31" Y="240" DisplayType="2" SyncType="1" Name="Priest James" />
+<Tag Id="13" MapNumber="51" NPCIndex="582" X="39" Y="214" DisplayType="2" SyncType="2" Name="Errtel Combiner Adniel" />
+<Tag Id="14" MapNumber="51" NPCIndex="310" X="121" Y="223" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="15" MapNumber="51" NPCIndex="310" X="120" Y="191" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="16" MapNumber="51" NPCIndex="310" X="113" Y="157" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="17" MapNumber="51" NPCIndex="310" X="99" Y="137" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="18" MapNumber="51" NPCIndex="310" X="91" Y="47" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="19" MapNumber="51" NPCIndex="310" X="80" Y="17" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="20" MapNumber="51" NPCIndex="310" X="103" Y="67" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="21" MapNumber="51" NPCIndex="310" X="192" Y="137" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="22" MapNumber="51" NPCIndex="310" X="186" Y="93" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="23" MapNumber="51" NPCIndex="310" X="170" Y="76" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="24" MapNumber="51" NPCIndex="310" X="203" Y="28" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="25" MapNumber="51" NPCIndex="310" X="216" Y="46" DisplayType="1" SyncType="1" Name="Spot" />
+    
+<!-- Vulcanus -->
+<Tag Id="0" MapNumber="63" NPCIndex="479" X="122" Y="135" DisplayType="2" SyncType="1" Name="Doorkeeper Titus" />
+<Tag Id="1" MapNumber="63" NPCIndex="490" X="90" Y="180" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="2" MapNumber="63" NPCIndex="490" X="58" Y="138" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="63" NPCIndex="490" X="31" Y="175" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="4" MapNumber="63" NPCIndex="490" X="65" Y="163" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="5" MapNumber="63" NPCIndex="490" X="48" Y="225" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="6" MapNumber="63" NPCIndex="490" X="37" Y="200" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="7" MapNumber="63" NPCIndex="490" X="83" Y="199" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="8" MapNumber="63" NPCIndex="490" X="117" Y="84" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="9" MapNumber="63" NPCIndex="484" X="75" Y="89" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="10" MapNumber="63" NPCIndex="484" X="30" Y="61" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="11" MapNumber="63" NPCIndex="484" X="33" Y="42" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="12" MapNumber="63" NPCIndex="484" X="48" Y="18" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="13" MapNumber="63" NPCIndex="484" X="75" Y="22" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="14" MapNumber="63" NPCIndex="484" X="98" Y="26" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="15" MapNumber="63" NPCIndex="484" X="80" Y="43" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="16" MapNumber="63" NPCIndex="484" X="142" Y="77" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="17" MapNumber="63" NPCIndex="484" X="154" Y="53" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="18" MapNumber="63" NPCIndex="484" X="190" Y="18" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="19" MapNumber="63" NPCIndex="480" X="210" Y="27" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="20" MapNumber="63" NPCIndex="480" X="213" Y="48" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="21" MapNumber="63" NPCIndex="480" X="235" Y="59" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="22" MapNumber="63" NPCIndex="480" X="235" Y="121" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="23" MapNumber="63" NPCIndex="480" X="198" Y="109" DisplayType="1" SyncType="1" Name="Spot" />    
+<Tag Id="24" MapNumber="63" NPCIndex="480" X="177" Y="109" DisplayType="1" SyncType="1" Name="Spot" />   
+<Tag Id="25" MapNumber="63" NPCIndex="480" X="133" Y="201" DisplayType="1" SyncType="1" Name="Spot" />   
+<Tag Id="26" MapNumber="63" NPCIndex="480" X="183" Y="171" DisplayType="1" SyncType="1" Name="Spot" />  
+<Tag Id="27" MapNumber="63" NPCIndex="480" X="229" Y="201" DisplayType="1" SyncType="1" Name="Spot" />  
+<Tag Id="28" MapNumber="63" NPCIndex="480" X="217" Y="227" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="29" MapNumber="63" NPCIndex="480" X="177" Y="227" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="30" MapNumber="63" NPCIndex="240" X="122" Y="135" DisplayType="5" SyncType="1" Name="Safety Guardian" /> 
+<Tag Id="31" MapNumber="63" NPCIndex="845" X="210" Y="130" DisplayType="1" SyncType="1" Name="Gens Goblin" />
+<Tag Id="32" MapNumber="63" NPCIndex="480" X="113" Y="64" DisplayType="1" SyncType="1" Name="Special Spot" />
+<Tag Id="33" MapNumber="63" NPCIndex="480" X="182" Y="65" DisplayType="1" SyncType="1" Name="Special Spot" />
+<Tag Id="34" MapNumber="63" NPCIndex="480" X="218" Y="65" DisplayType="1" SyncType="1" Name="Special Spot" />
+<Tag Id="35" MapNumber="63" NPCIndex="480" X="64" Y="63" DisplayType="1" SyncType="1" Name="Special Spot" />
+<Tag Id="36" MapNumber="63" NPCIndex="480" X="62" Y="209" DisplayType="1" SyncType="1" Name="Special Spot" />
+<Tag Id="37" MapNumber="63" NPCIndex="480" X="145" Y="219" DisplayType="1" SyncType="1" Name="Special Spot" />
+    
+<!-- Karutan 1 -->
+<Tag Id="0" MapNumber="80" NPCIndex="577" X="121" Y="102" DisplayType="4" SyncType="1" Name="Leina the Merchant" />
+<Tag Id="1" MapNumber="80" NPCIndex="578" X="117" Y="126" DisplayType="3" SyncType="1" Name="Weapons Merchant Bolo" />
+<Tag Id="2" MapNumber="80" NPCIndex="240" X="123" Y="132" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="3" MapNumber="80" NPCIndex="240" X="122" Y="96" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="4" MapNumber="80" NPCIndex="240" X="157" Y="127" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="5" MapNumber="80" NPCIndex="570" X="115" Y="178" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="80" NPCIndex="570" X="149" Y="169" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="80" NPCIndex="570" X="66" Y="128" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="80" NPCIndex="570" X="157" Y="71" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="80" NPCIndex="570" X="227" Y="106" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="80" NPCIndex="570" X="200" Y="106" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="80" NPCIndex="570" X="207" Y="179" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="80" X="115" Y="45" Name="Aida Entrance" />
+<Tag Id="13" MapNumber="80" X="187" Y="212" Name="Karutan North Entrance" />
+<!-- <Tag Id="14" MapNumber="80" NPCIndex="652" X="185" Y="55" DisplayType="1" SyncType="1" Name="Gens Goblin" /> -->
+    
+<!-- Karutan 2 -->
+<Tag Id="0" MapNumber="81" NPCIndex="575" X="177" Y="29" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="1" MapNumber="81" NPCIndex="576" X="117" Y="45" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="81" NPCIndex="576" X="220" Y="47" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="81" NPCIndex="571" X="206" Y="156" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="4" MapNumber="81" NPCIndex="576" X="182" Y="66" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="5" MapNumber="81" NPCIndex="576" X="201" Y="80" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="81" NPCIndex="576" X="208" Y="108" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="81" NPCIndex="576" X="138" Y="62" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="81" NPCIndex="576" X="82" Y="47" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="81" X="162" Y="9" Name="Karutan South Entrance" />
+
+<!-- Swamp of Calmness -->
+<Tag Id="0" MapNumber="56" NPCIndex="441" X="174" Y="219" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="1" MapNumber="56" NPCIndex="441" X="235" Y="232" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="56" NPCIndex="441" X="232" Y="203" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="56" NPCIndex="441" X="222" Y="184" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="4" MapNumber="56" NPCIndex="441" X="46" Y="204" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="5" MapNumber="56" NPCIndex="441" X="37" Y="184" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="56" NPCIndex="441" X="11" Y="183" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="56" NPCIndex="441" X="20" Y="203" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="56" NPCIndex="441" X="38" Y="49" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="56" NPCIndex="441" X="54" Y="23" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="56" NPCIndex="441" X="18" Y="12" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="56" NPCIndex="441" X="234" Y="12" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="56" NPCIndex="441" X="209" Y="48" DisplayType="1" SyncType="1" Name="Spot" />
+
+<!-- Acheron -->
+<Tag Id="0" MapNumber="91" NPCIndex="581" X="29" Y="210" DisplayType="2" SyncType="1" Name="Acheron Quest Deruvish" />
+<Tag Id="1" MapNumber="91" NPCIndex="582" X="38" Y="216" DisplayType="2" SyncType="1" Name="Errtel Combiner Adniel" />
+<Tag Id="2" MapNumber="91" NPCIndex="583" X="56" Y="202" DisplayType="4" SyncType="1" Name="Potion Merchant Jin" />
+<!-- <Tag Id="3" MapNumber="91" NPCIndex="195" X="52" Y="52" DisplayType="3" SyncType="1" Name="Weapons Merchant Dre" /> -->
+<Tag Id="4" MapNumber="91" NPCIndex="240" X="50" Y="184" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<!-- Acheron Alkmar -->
+<Tag Id="5" MapNumber="91" NPCIndex="586" X="17" Y="24" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="6" MapNumber="91" NPCIndex="586" X="157" Y="146" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="26" MapNumber="91" NPCIndex="586" X="105" Y="143" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="27" MapNumber="91" NPCIndex="586" X="121" Y="126" DisplayType="1" SyncType="1" Name="Fire" />
+    
+<Tag Id="7" MapNumber="91" NPCIndex="586" X="56" Y="136" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="8" MapNumber="91" NPCIndex="586" X="106" Y="35" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="28" MapNumber="91" NPCIndex="586" X="62" Y="115" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="29" MapNumber="91" NPCIndex="586" X="114" Y="76" DisplayType="1" SyncType="1" Name="Water" />
+    
+<Tag Id="9" MapNumber="91" NPCIndex="586" X="38" Y="112" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="10" MapNumber="91" NPCIndex="586" X="173" Y="41" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="30" MapNumber="91" NPCIndex="586" X="158" Y="67" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="31" MapNumber="91" NPCIndex="586" X="138" Y="40" DisplayType="1" SyncType="1" Name="Earth" />
+    
+<Tag Id="11" MapNumber="91" NPCIndex="586" X="36" Y="83" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="12" MapNumber="91" NPCIndex="586" X="225" Y="20" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="32" MapNumber="91" NPCIndex="586" X="174" Y="20" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="33" MapNumber="91" NPCIndex="586" X="86" Y="23" DisplayType="1" SyncType="1" Name="Wind" />
+    
+<Tag Id="13" MapNumber="91" NPCIndex="586" X="40" Y="56" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="14" MapNumber="91" NPCIndex="586" X="143" Y="11" DisplayType="1" SyncType="1" Name="Dark" />    
+<Tag Id="34" MapNumber="91" NPCIndex="586" X="73" Y="39" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="35" MapNumber="91" NPCIndex="586" X="86" Y="58" DisplayType="1" SyncType="1" Name="Dark" />
+    
+<!-- Acheron Ubaid -->
+<Tag Id="15" MapNumber="91" NPCIndex="589" X="209" Y="57" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="16" MapNumber="91" NPCIndex="589" X="240" Y="50" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="36" MapNumber="91" NPCIndex="589" X="205" Y="96" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="37" MapNumber="91" NPCIndex="589" X="205" Y="117" DisplayType="1" SyncType="1" Name="Fire" />
+    
+<Tag Id="17" MapNumber="91" NPCIndex="589" X="228" Y="140" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="18" MapNumber="91" NPCIndex="589" X="237" Y="86" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="38" MapNumber="91" NPCIndex="589" X="128" Y="122" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="39" MapNumber="91" NPCIndex="589" X="171" Y="102" DisplayType="1" SyncType="1" Name="Water" />
+    
+<Tag Id="19" MapNumber="91" NPCIndex="589" X="207" Y="176" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="20" MapNumber="91" NPCIndex="589" X="191" Y="153" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="40" MapNumber="91" NPCIndex="589" X="181" Y="86" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="41" MapNumber="91" NPCIndex="589" X="190" Y="102" DisplayType="1" SyncType="1" Name="Earth" />
+    
+<Tag Id="21" MapNumber="91" NPCIndex="589" X="239" Y="171" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="22" MapNumber="91" NPCIndex="589" X="240" Y="206" DisplayType="1" SyncType="1" Name="Wind" />
+    
+<Tag Id="23" MapNumber="91" NPCIndex="589" X="215" Y="211" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="24" MapNumber="91" NPCIndex="589" X="239" Y="230" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="25" MapNumber="91" NPCIndex="589" X="189" Y="221" DisplayType="1" SyncType="1" Name="Dark" />    
+    
+<!-- Arca War -->
+<Tag Id="0" MapNumber="92" NPCIndex="604" X="56" Y="202" DisplayType="2" SyncType="1" Name="Jin" />
+
+<!-- Debenter -->
+<Tag Id="0" MapNumber="95" X="17" Y="107" Name="Acheron Village Entrance" />       
+<Tag Id="1" MapNumber="95" NPCIndex="608" X="79" Y="95" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="95" NPCIndex="608" X="34" Y="59" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="95" NPCIndex="608" X="33" Y="23" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="15" MapNumber="95" NPCIndex="608" X="58" Y="89" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="95" NPCIndex="608" X="60" Y="15" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="5" MapNumber="95" NPCIndex="608" X="81" Y="30" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="6" MapNumber="95" NPCIndex="608" X="91" Y="59" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="16" MapNumber="95" NPCIndex="608" X="123" Y="36" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="7" MapNumber="95" NPCIndex="608" X="118" Y="13" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="8" MapNumber="95" NPCIndex="608" X="180" Y="48" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="9" MapNumber="95" NPCIndex="608" X="205" Y="12" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="17" MapNumber="95" NPCIndex="608" X="145" Y="15" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="10" MapNumber="95" NPCIndex="608" X="211" Y="36" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="11" MapNumber="95" NPCIndex="608" X="236" Y="49" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="12" MapNumber="95" NPCIndex="608" X="228" Y="83" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="18" MapNumber="95" NPCIndex="608" X="177" Y="11" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="13" MapNumber="95" NPCIndex="608" X="194" Y="96" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="14" MapNumber="95" NPCIndex="608" X="167" Y="99" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="19" MapNumber="95" NPCIndex="608" X="150" Y="38" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="20" MapNumber="95" NPCIndex="608" X="145" Y="58" DisplayType="1" SyncType="1" Name="Dark" />
+    
+<!-- Uruk Mountain-->        
+<Tag Id="23" MapNumber="100" NPCIndex="670" X="36" Y="41" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="24" MapNumber="100" NPCIndex="670" X="88" Y="94" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="25" MapNumber="100" NPCIndex="670" X="98" Y="70" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="26" MapNumber="100" NPCIndex="670" X="79" Y="131" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="27" MapNumber="100" NPCIndex="670" X="132" Y="156" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="28" MapNumber="100" NPCIndex="670" X="108" Y="199" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="29" MapNumber="100" NPCIndex="670" X="180" Y="193" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="30" MapNumber="100" NPCIndex="670" X="213" Y="213" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="31" MapNumber="100" NPCIndex="670" X="174" Y="127" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="32" MapNumber="100" NPCIndex="670" X="199" Y="132" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="33" MapNumber="100" NPCIndex="670" X="239" Y="135" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="34" MapNumber="100" NPCIndex="670" X="205" Y="111" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="35" MapNumber="100" NPCIndex="670" X="205" Y="51" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="36" MapNumber="100" NPCIndex="670" X="163" Y="82" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="37" MapNumber="100" NPCIndex="670" X="101" Y="11" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="38" MapNumber="100" NPCIndex="670" X="138" Y="36" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="39" MapNumber="100" NPCIndex="670" X="163" Y="55" DisplayType="1" SyncType="1" Name="Dark" />
+    
+<!-- Nars-->
+<Tag Id="7" MapNumber="110" NPCIndex="714" X="88" Y="37" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="8" MapNumber="110" NPCIndex="714" X="94" Y="15" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="9" MapNumber="110" NPCIndex="715" X="194" Y="11" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="10" MapNumber="110" NPCIndex="715" X="23" Y="136" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="11" MapNumber="110" NPCIndex="714" X="26" Y="163" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="12" MapNumber="110" NPCIndex="714" X="22" Y="210" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="13" MapNumber="110" NPCIndex="714" X="84" Y="232" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="14" MapNumber="110" NPCIndex="714" X="131" Y="200" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="15" MapNumber="110" NPCIndex="714" X="122" Y="236" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="16" MapNumber="110" NPCIndex="715" X="144" Y="241" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="17" MapNumber="110" NPCIndex="715" X="241" Y="206" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="18" MapNumber="110" NPCIndex="714" X="17" Y="83" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="19" MapNumber="110" NPCIndex="715" X="36" Y="73" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="20" MapNumber="110" NPCIndex="715" X="120" Y="83" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="21" MapNumber="110" NPCIndex="715" X="182" Y="81" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="22" MapNumber="110" NPCIndex="714" X="217" Y="106" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="23" MapNumber="110" NPCIndex="715" X="235" Y="59" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="24" MapNumber="110" NPCIndex="715" X="202" Y="43" DisplayType="1" SyncType="1" Name="Wind" />
+
+<!-- Atlans (1 ~ 3) -->
+<Tag Id="0" MapNumber="7" NPCIndex="229" X="17" Y="25" DisplayType="2" SyncType="2" Name="Marlon" />
+<Tag Id="1" MapNumber="7" NPCIndex="229" X="46" Y="20" DisplayType="2" SyncType="2" Name="Spot" />
+<Tag Id="2" MapNumber="7" NPCIndex="257" X="71" Y="21" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="7" NPCIndex="257" X="67" Y="54" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="4" MapNumber="7" NPCIndex="257" X="45" Y="37" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="5" MapNumber="7" NPCIndex="257" X="24" Y="44" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="7" NPCIndex="257" X="22" Y="120" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="7" NPCIndex="257" X="117" Y="30" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="7" NPCIndex="257" X="183" Y="21" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="7" NPCIndex="257" X="236" Y="16" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="7" NPCIndex="257" X="231" Y="72" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="7" NPCIndex="257" X="224" Y="125" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="7" NPCIndex="257" X="232" Y="176" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="13" MapNumber="7" NPCIndex="257" X="171" Y="60" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="14" MapNumber="7" NPCIndex="257" X="83" Y="120" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="15" MapNumber="7" NPCIndex="257" X="37" Y="166" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="15" MapNumber="7" NPCIndex="257" X="169" Y="146" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="15" MapNumber="7" NPCIndex="257" X="26" Y="207" DisplayType="1" SyncType="1" Name="Spot" />
+
+<!-- Abyss of Atlans 1 -->	
+<Tag Id="0" MapNumber="128" NPCIndex="257" X="183" Y="169" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="1" MapNumber="128" NPCIndex="257" X="197" Y="175" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="128" NPCIndex="257" X="238" Y="153" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="128" NPCIndex="257" X="240" Y="121" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="4" MapNumber="128" NPCIndex="257" X="131" Y="90" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="5" MapNumber="128" NPCIndex="257" X="103" Y="73" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="6" MapNumber="128" NPCIndex="257" X="74" Y="63" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="7" MapNumber="128" NPCIndex="257" X="52" Y="21" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="8" MapNumber="128" NPCIndex="257" X="99" Y="147" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="9" MapNumber="128" NPCIndex="257" X="149" Y="172" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="10" MapNumber="128" NPCIndex="257" X="130" Y="185" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="11" MapNumber="128" NPCIndex="257" X="121" Y="236" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="12" MapNumber="128" NPCIndex="257" X="201" Y="71" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="13" MapNumber="128" NPCIndex="257" X="177" Y="66" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="14" MapNumber="128" NPCIndex="257" X="162" Y="58" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="15" MapNumber="128" NPCIndex="257" X="233" Y="52" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="16" MapNumber="128" NPCIndex="257" X="102" Y="132" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="17" MapNumber="128" NPCIndex="257" X="59" Y="140" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="18" MapNumber="128" NPCIndex="257" X="36" Y="149" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="19" MapNumber="128" NPCIndex="257" X="70" Y="236" DisplayType="1" SyncType="1" Name="Dark" />
+
+<!-- Abyss of Atlans 2 -->	 
+<Tag Id="0" MapNumber="129" NPCIndex="257" X="165" Y="110" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="1" MapNumber="129" NPCIndex="257" X="161" Y="140" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="129" NPCIndex="257" X="188" Y="121" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="129" NPCIndex="257" X="220" Y="130" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="4" MapNumber="129" NPCIndex="257" X="100" Y="121" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="5" MapNumber="129" NPCIndex="257" X="102" Y="96" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="6" MapNumber="129" NPCIndex="257" X="67" Y="106" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="7" MapNumber="129" NPCIndex="257" X="39" Y="71" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="8" MapNumber="129" NPCIndex="257" X="124" Y="169" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="9" MapNumber="129" NPCIndex="257" X="139" Y="210" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="10" MapNumber="129" NPCIndex="257" X="164" Y="228" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="11" MapNumber="129" NPCIndex="257" X="143" Y="231" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="12" MapNumber="129" NPCIndex="257" X="116" Y="86" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="13" MapNumber="129" NPCIndex="257" X="152" Y="90" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="14" MapNumber="129" NPCIndex="257" X="132" Y="65" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="15" MapNumber="129" NPCIndex="257" X="167" Y="27" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="16" MapNumber="129" NPCIndex="257" X="112" Y="160" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="17" MapNumber="129" NPCIndex="257" X="82" Y="178" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="18" MapNumber="129" NPCIndex="257" X="52" Y="176" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="19" MapNumber="129" NPCIndex="257" X="37" Y="189" DisplayType="1" SyncType="1" Name="Dark" />
+
+<!-- Abyss of Atlans 3 -->	
+<Tag Id="0" MapNumber="130" NPCIndex="257" X="115" Y="154" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="1" MapNumber="130" NPCIndex="257" X="151" Y="187" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="130" NPCIndex="257" X="177" Y="157" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="130" NPCIndex="257" X="233" Y="203" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="4" MapNumber="130" NPCIndex="257" X="163" Y="116" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="5" MapNumber="130" NPCIndex="257" X="158" Y="86" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="6" MapNumber="130" NPCIndex="257" X="123" Y="69" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="7" MapNumber="130" NPCIndex="257" X="103" Y="33" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="8" MapNumber="130" NPCIndex="257" X="93" Y="119" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="9" MapNumber="130" NPCIndex="257" X="92" Y="184" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="10" MapNumber="130" NPCIndex="257" X="111" Y="218" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="11" MapNumber="130" NPCIndex="257" X="121" Y="175" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="12" MapNumber="130" NPCIndex="257" X="155" Y="156" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="13" MapNumber="130" NPCIndex="257" X="197" Y="131" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="14" MapNumber="130" NPCIndex="257" X="174" Y="101" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="15" MapNumber="130" NPCIndex="257" X="214" Y="73" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="16" MapNumber="130" NPCIndex="257" X="132" Y="85" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="17" MapNumber="130" NPCIndex="257" X="87" Y="75" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="18" MapNumber="130" NPCIndex="257" X="72" Y="121" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="19" MapNumber="130" NPCIndex="257" X="36" Y="138" DisplayType="1" SyncType="1" Name="Dark" />
+
+<Tag Id="20" MapNumber="130" NPCIndex="840" X="184" Y="212" DisplayType="1" SyncType="1" Name="Fire Elite Zone" />
+<Tag Id="21" MapNumber="130" NPCIndex="840" X="132" Y="24" DisplayType="1" SyncType="1" Name="Water Elite Zone" />
+<Tag Id="22" MapNumber="130" NPCIndex="840" X="78" Y="218" DisplayType="1" SyncType="1" Name="Earth Elite Zone" />
+<Tag Id="23" MapNumber="130" NPCIndex="840" X="217" Y="100" DisplayType="1" SyncType="1" Name="Wind Elite Zone" />
+<Tag Id="24" MapNumber="130" NPCIndex="840" X="36" Y="95" DisplayType="1" SyncType="1" Name="Dark Elite Zone" />
+
+<!-- Scorched Canyon -->
+<Tag Id="0" MapNumber="131" NPCIndex="840" X="227" Y="131" DisplayType="1" SyncType="1" Name="Earth Elite Zone" />
+<Tag Id="1" MapNumber="131" NPCIndex="840" X="205" Y="219" DisplayType="1" SyncType="1" Name="Fire Elite Zone" />
+<Tag Id="2" MapNumber="131" NPCIndex="840" X="38" Y="198" DisplayType="1" SyncType="1" Name="Dark Elite Zone" />
+<Tag Id="3" MapNumber="131" NPCIndex="840" X="42" Y="117" DisplayType="1" SyncType="1" Name="Wind Elite Zone" />
+<Tag Id="4" MapNumber="131" NPCIndex="840" X="62" Y="30" DisplayType="1" SyncType="1" Name="Water Elite Zone" />
+
+<Tag Id="5" MapNumber="131" NPCIndex="845" X="176" Y="22" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="6" MapNumber="131" NPCIndex="845" X="183" Y="51" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="7" MapNumber="131" NPCIndex="845" X="156" Y="34" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="8" MapNumber="131" NPCIndex="845" X="134" Y="49" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="9" MapNumber="131" NPCIndex="845" X="126" Y="12" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="14" MapNumber="131" NPCIndex="845" X="106" Y="11" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="15" MapNumber="131" NPCIndex="845" X="90" Y="38" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="16" MapNumber="131" NPCIndex="845" X="83" Y="14" DisplayType="1" SyncType="1" Name="Water" />	
+<Tag Id="17" MapNumber="131" NPCIndex="845" X="75" Y="45" DisplayType="1" SyncType="1" Name="Water" />	
+<Tag Id="18" MapNumber="131" NPCIndex="845" X="66" Y="13" DisplayType="1" SyncType="1" Name="Water" />	
+<Tag Id="19" MapNumber="131" NPCIndex="845" X="37" Y="17" DisplayType="1" SyncType="1" Name="Water" />	
+<Tag Id="20" MapNumber="131" NPCIndex="845" X="113" Y="56" DisplayType="1" SyncType="1" Name="Water" />	
+
+<Tag Id="10" MapNumber="131" NPCIndex="845" X="238" Y="68" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="11" MapNumber="131" NPCIndex="845" X="222" Y="59" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="12" MapNumber="131" NPCIndex="845" X="195" Y="74" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="13" MapNumber="131" NPCIndex="845" X="211" Y="95" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="28" MapNumber="131" NPCIndex="845" X="180" Y="81" DisplayType="1" SyncType="1" Name="Earth" />	
+<Tag Id="29" MapNumber="131" NPCIndex="845" X="170" Y="112" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="30" MapNumber="131" NPCIndex="845" X="202" Y="113" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="31" MapNumber="131" NPCIndex="845" X="201" Y="147" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="32" MapNumber="131" NPCIndex="845" X="169" Y="132" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="21" MapNumber="131" NPCIndex="845" X="69" Y="61" DisplayType="1" SyncType="1" Name="Wind" />	
+<Tag Id="22" MapNumber="131" NPCIndex="845" X="47" Y="77" DisplayType="1" SyncType="1" Name="Wind" />	
+<Tag Id="23" MapNumber="131" NPCIndex="845" X="23" Y="97" DisplayType="1" SyncType="1" Name="Wind" />	
+<Tag Id="24" MapNumber="131" NPCIndex="845" X="38" Y="133" DisplayType="1" SyncType="1" Name="Wind" />	
+<Tag Id="25" MapNumber="131" NPCIndex="845" X="76" Y="123" DisplayType="1" SyncType="1" Name="Wind" />	
+<Tag Id="26" MapNumber="131" NPCIndex="845" X="53" Y="153" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="27" MapNumber="131" NPCIndex="845" X="129" Y="134" DisplayType="1" SyncType="1" Name="Wind" />	
+
+<Tag Id="33" MapNumber="131" NPCIndex="845" X="216" Y="204" DisplayType="1" SyncType="1" Name="Fire" />	
+<Tag Id="34" MapNumber="131" NPCIndex="845" X="196" Y="226" DisplayType="1" SyncType="1" Name="Fire" />	
+<Tag Id="35" MapNumber="131" NPCIndex="845" X="174" Y="233" DisplayType="1" SyncType="1" Name="Fire" />	
+<Tag Id="36" MapNumber="131" NPCIndex="845" X="148" Y="228" DisplayType="1" SyncType="1" Name="Fire" />	
+
+<Tag Id="37" MapNumber="131" NPCIndex="845" X="124" Y="233" DisplayType="1" SyncType="1" Name="Dark" />	
+<Tag Id="38" MapNumber="131" NPCIndex="845" X="102" Y="230" DisplayType="1" SyncType="1" Name="Dark" />	
+<Tag Id="39" MapNumber="131" NPCIndex="845" X="79" Y="218" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="40" MapNumber="131" NPCIndex="845" X="62" Y="235" DisplayType="1" SyncType="1" Name="Dark" />
+    
+<!-- <Tag Id="41" MapNumber="131" NPCIndex="845" X="119" Y="37" DisplayType="1" SyncType="1" Name="Gens Goblin" /> -->
+   
+
+<!-- Red Smoke Icarus -->
+<Tag Id="0" MapNumber="132" NPCIndex="859" X="55" Y="117" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="1" MapNumber="132" NPCIndex="859" X="95" Y="75" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="132" NPCIndex="859" X="49" Y="87" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="21" MapNumber="132" NPCIndex="859" X="62" Y="47" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="3" MapNumber="132" NPCIndex="859" X="57" Y="153" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="4" MapNumber="132" NPCIndex="859" X="104" Y="152" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="5" MapNumber="132" NPCIndex="859" X="60" Y="187" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="6" MapNumber="132" NPCIndex="859" X="57" Y="227" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="7" MapNumber="132" NPCIndex="859" X="154" Y="100" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="8" MapNumber="132" NPCIndex="859" X="199" Y="35" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="22" MapNumber="132" NPCIndex="859" X="194" Y="78" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="23" MapNumber="132" NPCIndex="859" X="221" Y="53" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="9" MapNumber="132" NPCIndex="859" X="154" Y="166" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="10" MapNumber="132" NPCIndex="859" X="127" Y="190" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="11" MapNumber="132" NPCIndex="859" X="209" Y="186" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="24" MapNumber="132" NPCIndex="859" X="228" Y="205" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="12" MapNumber="132" NPCIndex="859" X="168" Y="147" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="13" MapNumber="132" NPCIndex="859" X="190" Y="170" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="14" MapNumber="132" NPCIndex="859" X="208" Y="156" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="15" MapNumber="132" NPCIndex="859" X="242" Y="142" DisplayType="1" SyncType="1" Name="Dark" />
+
+<Tag Id="16" MapNumber="132" NPCIndex="859" X="44" Y="22" DisplayType="1" SyncType="1" Name="Fire Elite Zone" />
+<Tag Id="17" MapNumber="132" NPCIndex="859" X="55" Y="208" DisplayType="1" SyncType="1" Name="Water Elite Zone" />
+<Tag Id="18" MapNumber="132" NPCIndex="859" X="162" Y="23" DisplayType="1" SyncType="1" Name="Earth Elite Zone" />
+<Tag Id="19" MapNumber="132" NPCIndex="859" X="155" Y="212" DisplayType="1" SyncType="1" Name="Wind Elite Zone" />
+<Tag Id="20" MapNumber="132" NPCIndex="859" X="190" Y="100" DisplayType="1" SyncType="1" Name="Dark Elite Zone" />
+
+<!--  Illusion Template League 1 -->
+<Tag Id="0" MapNumber="98" NPCIndex="658" X="169" Y="84" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="1" MapNumber="98" NPCIndex="659" X="136" Y="100" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="2" MapNumber="98" NPCIndex="660" X="150" Y="117" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="3" MapNumber="98" NPCIndex="661" X="149" Y="88" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="4" MapNumber="98" NPCIndex="662" X="165" Y="101" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="5" MapNumber="98" NPCIndex="663" X="173" Y="65" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="6" MapNumber="98" NPCIndex="664" X="186" Y="79" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="7" MapNumber="98" NPCIndex="665" X="186" Y="51" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="8" MapNumber="98" NPCIndex="666" X="202" Y="66" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="9" MapNumber="98" NPCIndex="667" X="134" Y="121" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="10" MapNumber="98" NPCIndex="668" X="207" Y="47" DisplayType="6" SyncType="0" Name=" " />
+<!-- Illusion Temple League 2 -->
+<Tag Id="0" MapNumber="99" NPCIndex="658" X="169" Y="84" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="1" MapNumber="99" NPCIndex="659" X="136" Y="100" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="2" MapNumber="99" NPCIndex="660" X="150" Y="117" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="3" MapNumber="99" NPCIndex="661" X="149" Y="88" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="4" MapNumber="99" NPCIndex="662" X="165" Y="101" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="5" MapNumber="99" NPCIndex="663" X="173" Y="65" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="6" MapNumber="99" NPCIndex="664" X="186" Y="79" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="7" MapNumber="99" NPCIndex="665" X="186" Y="51" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="8" MapNumber="99" NPCIndex="666" X="202" Y="66" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="9" MapNumber="99" NPCIndex="667" X="134" Y="121" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="10" MapNumber="99" NPCIndex="668" X="207" Y="47" DisplayType="6" SyncType="0" Name=" " />
+<!-- Illusion Temple 1 -->
+<Tag Id="0" MapNumber="45" NPCIndex="658" X="169" Y="84" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="1" MapNumber="45" NPCIndex="659" X="136" Y="100" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="2" MapNumber="45" NPCIndex="660" X="150" Y="117" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="3" MapNumber="45" NPCIndex="661" X="149" Y="88" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="4" MapNumber="45" NPCIndex="662" X="165" Y="101" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="5" MapNumber="45" NPCIndex="663" X="173" Y="65" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="6" MapNumber="45" NPCIndex="664" X="186" Y="79" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="7" MapNumber="45" NPCIndex="665" X="186" Y="51" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="8" MapNumber="45" NPCIndex="666" X="202" Y="66" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="9" MapNumber="45" NPCIndex="667" X="134" Y="121" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="10" MapNumber="45" NPCIndex="668" X="207" Y="47" DisplayType="6" SyncType="0" Name=" " />
+<!-- Illusion Temple 2 -->
+<Tag Id="0" MapNumber="46" NPCIndex="658" X="169" Y="84" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="1" MapNumber="46" NPCIndex="659" X="136" Y="100" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="2" MapNumber="46" NPCIndex="660" X="150" Y="117" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="3" MapNumber="46" NPCIndex="661" X="149" Y="88" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="4" MapNumber="46" NPCIndex="662" X="165" Y="101" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="5" MapNumber="46" NPCIndex="663" X="173" Y="65" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="6" MapNumber="46" NPCIndex="664" X="186" Y="79" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="7" MapNumber="46" NPCIndex="665" X="186" Y="51" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="8" MapNumber="46" NPCIndex="666" X="202" Y="66" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="9" MapNumber="46" NPCIndex="667" X="134" Y="121" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="10" MapNumber="46" NPCIndex="668" X="207" Y="47" DisplayType="6" SyncType="0" Name=" " />
+<!-- Illusion Temple 3 -->
+<Tag Id="0" MapNumber="47" NPCIndex="658" X="169" Y="84" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="1" MapNumber="47" NPCIndex="659" X="136" Y="100" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="2" MapNumber="47" NPCIndex="660" X="150" Y="117" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="3" MapNumber="47" NPCIndex="661" X="149" Y="88" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="4" MapNumber="47" NPCIndex="662" X="165" Y="101" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="5" MapNumber="47" NPCIndex="663" X="173" Y="65" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="6" MapNumber="47" NPCIndex="664" X="186" Y="79" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="7" MapNumber="47" NPCIndex="665" X="186" Y="51" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="8" MapNumber="47" NPCIndex="666" X="202" Y="66" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="9" MapNumber="47" NPCIndex="667" X="134" Y="121" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="10" MapNumber="47" NPCIndex="668" X="207" Y="47" DisplayType="6" SyncType="0" Name=" " />
+<!-- Illusion Temple 4 -->
+<Tag Id="0" MapNumber="48" NPCIndex="658" X="169" Y="84" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="1" MapNumber="48" NPCIndex="659" X="136" Y="100" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="2" MapNumber="48" NPCIndex="660" X="150" Y="117" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="3" MapNumber="48" NPCIndex="661" X="149" Y="88" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="4" MapNumber="48" NPCIndex="662" X="165" Y="101" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="5" MapNumber="48" NPCIndex="663" X="173" Y="65" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="6" MapNumber="48" NPCIndex="664" X="186" Y="79" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="7" MapNumber="48" NPCIndex="665" X="186" Y="51" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="8" MapNumber="48" NPCIndex="666" X="202" Y="66" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="9" MapNumber="48" NPCIndex="667" X="134" Y="121" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="10" MapNumber="48" NPCIndex="668" X="207" Y="47" DisplayType="6" SyncType="0" Name=" " />
+<!-- Illusion Temple 5 -->
+<Tag Id="0" MapNumber="49" NPCIndex="658" X="169" Y="84" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="1" MapNumber="49" NPCIndex="659" X="136" Y="100" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="2" MapNumber="49" NPCIndex="660" X="150" Y="117" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="3" MapNumber="49" NPCIndex="661" X="149" Y="88" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="4" MapNumber="49" NPCIndex="662" X="165" Y="101" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="5" MapNumber="49" NPCIndex="663" X="173" Y="65" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="6" MapNumber="49" NPCIndex="664" X="186" Y="79" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="7" MapNumber="49" NPCIndex="665" X="186" Y="51" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="8" MapNumber="49" NPCIndex="666" X="202" Y="66" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="9" MapNumber="49" NPCIndex="667" X="134" Y="121" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="10" MapNumber="49" NPCIndex="668" X="207" Y="47" DisplayType="6" SyncType="0" Name=" " />
+<!-- Illusion Temple 6 -->
+<Tag Id="0" MapNumber="50" NPCIndex="658" X="169" Y="84" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="1" MapNumber="50" NPCIndex="659" X="136" Y="100" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="2" MapNumber="50" NPCIndex="660" X="150" Y="117" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="3" MapNumber="50" NPCIndex="661" X="149" Y="88" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="4" MapNumber="50" NPCIndex="662" X="165" Y="101" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="5" MapNumber="50" NPCIndex="663" X="173" Y="65" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="6" MapNumber="50" NPCIndex="664" X="186" Y="79" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="7" MapNumber="50" NPCIndex="665" X="186" Y="51" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="8" MapNumber="50" NPCIndex="666" X="202" Y="66" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="9" MapNumber="50" NPCIndex="667" X="134" Y="121" DisplayType="6" SyncType="0" Name=" " />
+<Tag Id="10" MapNumber="50" NPCIndex="668" X="207" Y="47" DisplayType="6" SyncType="0" Name=" " />
+<!-- Kalima 1 -->
+<Tag Id="0" MapNumber="24" NPCIndex="259" X="7" Y="19" DisplayType="4" SyncType="1" Name="Oracle Layla" />
+<Tag Id="1" MapNumber="24" NPCIndex="147" X="34" Y="23" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="24" NPCIndex="147" X="48" Y="23" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="3" MapNumber="24" NPCIndex="147" X="63" Y="24" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="4" MapNumber="24" NPCIndex="147" X="79" Y="21" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="5" MapNumber="24" NPCIndex="147" X="98" Y="12" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="6" MapNumber="24" NPCIndex="147" X="116" Y="119" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="24" NPCIndex="147" X="118" Y="35" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="24" NPCIndex="147" X="114" Y="50" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="24" NPCIndex="147" X="114" Y="66" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="24" NPCIndex="147" X="118" Y="87" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="24" NPCIndex="147" X="101" Y="104" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="24" NPCIndex="147" X="89" Y="90" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="13" MapNumber="24" NPCIndex="147" X="37" Y="60" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="14" MapNumber="24" NPCIndex="147" X="41" Y="110" DisplayType="1" SyncType="1" Name="Spot" /> 
+<!-- Kalima 2 -->
+<Tag Id="0" MapNumber="25" NPCIndex="259" X="7" Y="19" DisplayType="4" SyncType="1" Name="Oracle Layla" />
+<Tag Id="1" MapNumber="25" NPCIndex="147" X="34" Y="23" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="25" NPCIndex="147" X="48" Y="23" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="3" MapNumber="25" NPCIndex="147" X="63" Y="24" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="4" MapNumber="25" NPCIndex="147" X="79" Y="21" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="5" MapNumber="25" NPCIndex="147" X="98" Y="12" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="6" MapNumber="25" NPCIndex="147" X="116" Y="119" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="25" NPCIndex="147" X="118" Y="35" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="25" NPCIndex="147" X="114" Y="50" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="25" NPCIndex="147" X="114" Y="66" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="25" NPCIndex="147" X="118" Y="87" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="25" NPCIndex="147" X="101" Y="104" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="25" NPCIndex="147" X="89" Y="90" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="13" MapNumber="25" NPCIndex="147" X="37" Y="60" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="14" MapNumber="25" NPCIndex="147" X="41" Y="110" DisplayType="1" SyncType="1" Name="Spot" /> 
+<!-- Kalima 3 -->
+<Tag Id="0" MapNumber="26" NPCIndex="259" X="7" Y="19" DisplayType="4" SyncType="1" Name="Oracle Layla" />
+<Tag Id="1" MapNumber="26" NPCIndex="147" X="34" Y="23" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="26" NPCIndex="147" X="48" Y="23" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="3" MapNumber="26" NPCIndex="147" X="63" Y="24" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="4" MapNumber="26" NPCIndex="147" X="79" Y="21" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="5" MapNumber="26" NPCIndex="147" X="98" Y="12" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="6" MapNumber="26" NPCIndex="147" X="116" Y="119" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="26" NPCIndex="147" X="118" Y="35" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="26" NPCIndex="147" X="114" Y="50" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="26" NPCIndex="147" X="114" Y="66" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="26" NPCIndex="147" X="118" Y="87" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="26" NPCIndex="147" X="101" Y="104" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="26" NPCIndex="147" X="89" Y="90" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="13" MapNumber="26" NPCIndex="147" X="37" Y="60" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="14" MapNumber="26" NPCIndex="147" X="41" Y="110" DisplayType="1" SyncType="1" Name="Spot" /> 
+<!-- Kalima 4 -->
+<Tag Id="0" MapNumber="27" NPCIndex="259" X="7" Y="19" DisplayType="4" SyncType="1" Name="Oracle Layla" />
+<Tag Id="1" MapNumber="27" NPCIndex="147" X="34" Y="23" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="27" NPCIndex="147" X="48" Y="23" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="3" MapNumber="27" NPCIndex="147" X="63" Y="24" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="4" MapNumber="27" NPCIndex="147" X="79" Y="21" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="5" MapNumber="27" NPCIndex="147" X="98" Y="12" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="6" MapNumber="27" NPCIndex="147" X="116" Y="119" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="27" NPCIndex="147" X="118" Y="35" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="27" NPCIndex="147" X="114" Y="50" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="27" NPCIndex="147" X="114" Y="66" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="27" NPCIndex="147" X="118" Y="87" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="27" NPCIndex="147" X="101" Y="104" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="27" NPCIndex="147" X="89" Y="90" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="13" MapNumber="27" NPCIndex="147" X="37" Y="60" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="14" MapNumber="27" NPCIndex="147" X="41" Y="110" DisplayType="1" SyncType="1" Name="Spot" /> 
+<!-- Kalima 5 -->
+<Tag Id="0" MapNumber="28" NPCIndex="259" X="7" Y="19" DisplayType="4" SyncType="1" Name="Oracle Layla" />
+<Tag Id="1" MapNumber="28" NPCIndex="147" X="34" Y="23" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="28" NPCIndex="147" X="48" Y="23" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="3" MapNumber="28" NPCIndex="147" X="63" Y="24" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="4" MapNumber="28" NPCIndex="147" X="79" Y="21" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="5" MapNumber="28" NPCIndex="147" X="98" Y="12" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="6" MapNumber="28" NPCIndex="147" X="116" Y="119" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="28" NPCIndex="147" X="118" Y="35" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="28" NPCIndex="147" X="114" Y="50" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="28" NPCIndex="147" X="114" Y="66" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="28" NPCIndex="147" X="118" Y="87" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="28" NPCIndex="147" X="101" Y="104" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="28" NPCIndex="147" X="89" Y="90" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="13" MapNumber="28" NPCIndex="147" X="37" Y="60" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="14" MapNumber="28" NPCIndex="147" X="41" Y="110" DisplayType="1" SyncType="1" Name="Spot" /> 
+<!-- Kalima 6 -->
+<Tag Id="0" MapNumber="29" NPCIndex="259" X="7" Y="19" DisplayType="4" SyncType="1" Name="Oracle Layla" />
+<Tag Id="1" MapNumber="29" NPCIndex="147" X="34" Y="23" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="29" NPCIndex="147" X="48" Y="23" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="3" MapNumber="29" NPCIndex="147" X="63" Y="24" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="4" MapNumber="29" NPCIndex="147" X="79" Y="21" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="5" MapNumber="29" NPCIndex="147" X="98" Y="12" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="6" MapNumber="29" NPCIndex="147" X="116" Y="119" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="29" NPCIndex="147" X="118" Y="35" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="29" NPCIndex="147" X="114" Y="50" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="29" NPCIndex="147" X="114" Y="66" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="29" NPCIndex="147" X="118" Y="87" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="29" NPCIndex="147" X="101" Y="104" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="29" NPCIndex="147" X="89" Y="90" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="13" MapNumber="29" NPCIndex="147" X="37" Y="60" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="14" MapNumber="29" NPCIndex="147" X="41" Y="110" DisplayType="1" SyncType="1" Name="Spot" /> 
+<Tag Id="15" MapNumber="29" NPCIndex="567" X="10" Y="28" DisplayType="2" SyncType="1" Name="Priestess Veina" />
+<!-- Kalima 7 -->
+<Tag Id="0" MapNumber="36" NPCIndex="259" X="7" Y="19" DisplayType="4" SyncType="1" Name="Oracle Layla" />
+<Tag Id="1" MapNumber="36" NPCIndex="147" X="34" Y="23" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="2" MapNumber="36" NPCIndex="147" X="48" Y="23" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="3" MapNumber="36" NPCIndex="147" X="63" Y="24" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="4" MapNumber="36" NPCIndex="147" X="79" Y="21" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="5" MapNumber="36" NPCIndex="147" X="98" Y="12" DisplayType="1" SyncType="1" Name="Spot" />	
+<Tag Id="6" MapNumber="36" NPCIndex="147" X="116" Y="119" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="36" NPCIndex="147" X="118" Y="35" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="36" NPCIndex="147" X="114" Y="50" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="36" NPCIndex="147" X="114" Y="66" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="36" NPCIndex="147" X="118" Y="87" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="36" NPCIndex="147" X="101" Y="104" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="36" NPCIndex="147" X="89" Y="90" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="13" MapNumber="36" NPCIndex="147" X="37" Y="60" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="14" MapNumber="36" NPCIndex="147" X="41" Y="110" DisplayType="1" SyncType="1" Name="Spot" /> 
+
+
+<!-- Ignis Volcano -->
+<Tag Id="1" MapNumber="138" NPCIndex="911" X="149" Y="83" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="138" NPCIndex="911" X="178" Y="98" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="138" NPCIndex="911" X="210" Y="100" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="138" NPCIndex="911" X="227" Y="68" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="5" MapNumber="138" NPCIndex="911" X="212" Y="41" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="6" MapNumber="138" NPCIndex="911" X="157" Y="62" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="7" MapNumber="138" NPCIndex="911" X="85" Y="107" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="8" MapNumber="138" NPCIndex="911" X="77" Y="148" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="9" MapNumber="138" NPCIndex="911" X="65" Y="101" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="10" MapNumber="138" NPCIndex="911" X="50" Y="158" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="11" MapNumber="138" NPCIndex="911" X="44" Y="91" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="12" MapNumber="138" NPCIndex="911" X="26" Y="107" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="13" MapNumber="138" NPCIndex="911" X="123" Y="65" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="14" MapNumber="138" NPCIndex="911" X="128" Y="35" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="15" MapNumber="138" NPCIndex="911" X="80" Y="76" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="16" MapNumber="138" NPCIndex="911" X="60" Y="70" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="17" MapNumber="138" NPCIndex="911" X="80" Y="26" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="18" MapNumber="138" NPCIndex="911" X="51" Y="31" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="19" MapNumber="138" NPCIndex="911" X="136" Y="191" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="20" MapNumber="138" NPCIndex="911" X="118" Y="222" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="21" MapNumber="138" NPCIndex="911" X="92" Y="180" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="22" MapNumber="138" NPCIndex="911" X="94" Y="232" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="23" MapNumber="138" NPCIndex="911" X="68" Y="204" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="24" MapNumber="138" NPCIndex="911" X="42" Y="201" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="25" MapNumber="138" NPCIndex="911" X="188" Y="126" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="26" MapNumber="138" NPCIndex="911" X="204" Y="141" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="27" MapNumber="138" NPCIndex="911" X="226" Y="170" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="28" MapNumber="138" NPCIndex="911" X="176" Y="195" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="29" MapNumber="138" NPCIndex="911" X="178" Y="167" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="30" MapNumber="138" NPCIndex="911" X="182" Y="227" DisplayType="1" SyncType="1" Name="Dark" />
+
+
+<!-- Bloody Tarkan -->
+<Tag Id="1" MapNumber="140" NPCIndex="926" X="107" Y="16" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="140" NPCIndex="926" X="114" Y="65" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="140" NPCIndex="926" X="88" Y="76" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="140" NPCIndex="926" X="59" Y="70" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="5" MapNumber="140" NPCIndex="926" X="31" Y="26" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="6" MapNumber="140" NPCIndex="926" X="69" Y="10" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="7" MapNumber="140" NPCIndex="926" X="206" Y="137" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="8" MapNumber="140" NPCIndex="926" X="238" Y="111" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="9" MapNumber="140" NPCIndex="926" X="240" Y="149" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="10" MapNumber="140" NPCIndex="926" X="239" Y="182" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="11" MapNumber="140" NPCIndex="926" X="172" Y="214" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="12" MapNumber="140" NPCIndex="926" X="172" Y="188" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="13" MapNumber="140" NPCIndex="926" X="171" Y="88" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="14" MapNumber="140" NPCIndex="926" X="180" Y="126" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="15" MapNumber="140" NPCIndex="926" X="208" Y="109" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="16" MapNumber="140" NPCIndex="926" X="121" Y="96" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="17" MapNumber="140" NPCIndex="926" X="137" Y="135" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="18" MapNumber="140" NPCIndex="926" X="112" Y="139" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="19" MapNumber="140" NPCIndex="926" X="126" Y="164" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="20" MapNumber="140" NPCIndex="926" X="119" Y="206" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="21" MapNumber="140" NPCIndex="926" X="77" Y="165" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="22" MapNumber="140" NPCIndex="926" X="27" Y="188" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="23" MapNumber="140" NPCIndex="926" X="57" Y="234" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="24" MapNumber="140" NPCIndex="926" X="101" Y="231" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="25" MapNumber="140" NPCIndex="926" X="151" Y="11" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="26" MapNumber="140" NPCIndex="926" X="180" Y="14" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="27" MapNumber="140" NPCIndex="926" X="207" Y="13" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="28" MapNumber="140" NPCIndex="926" X="233" Y="57" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="29" MapNumber="140" NPCIndex="926" X="207" Y="76" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="30" MapNumber="140" NPCIndex="926" X="167" Y="67" DisplayType="1" SyncType="1" Name="Dark" />
+    
+<!-- Tormenta Island -->
+<Tag Id="1" MapNumber="141" NPCIndex="942" X="179" Y="100" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="141" NPCIndex="942" X="180" Y="152" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="141" NPCIndex="942" X="205" Y="148" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="141" NPCIndex="942" X="243" Y="135" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="5" MapNumber="141" NPCIndex="942" X="218" Y="213" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="6" MapNumber="141" NPCIndex="942" X="213" Y="205" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="7" MapNumber="141" NPCIndex="942" X="166" Y="157" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="8" MapNumber="141" NPCIndex="942" X="130" Y="169" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="9" MapNumber="141" NPCIndex="942" X="46" Y="224" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="10" MapNumber="141" NPCIndex="942" X="70" Y="169" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="11" MapNumber="141" NPCIndex="942" X="113" Y="190" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="12" MapNumber="141" NPCIndex="942" X="84" Y="215" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="13" MapNumber="141" NPCIndex="942" X="100" Y="106" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="14" MapNumber="141" NPCIndex="942" X="104" Y="80" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="15" MapNumber="141" NPCIndex="942" X="120" Y="52" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="16" MapNumber="141" NPCIndex="942" X="109" Y="39" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="17" MapNumber="141" NPCIndex="942" X="101" Y="54" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="18" MapNumber="141" NPCIndex="942" X="87" Y="65" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="19" MapNumber="141" NPCIndex="942" X="140" Y="64" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="20" MapNumber="141" NPCIndex="942" X="171" Y="82" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="21" MapNumber="141" NPCIndex="942" X="135" Y="11" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="22" MapNumber="141" NPCIndex="942" X="161" Y="42" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="23" MapNumber="141" NPCIndex="942" X="220" Y="18" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="24" MapNumber="141" NPCIndex="942" X="184" Y="40" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="25" MapNumber="141" NPCIndex="942" X="105" Y="68" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="26" MapNumber="141" NPCIndex="942" X="56" Y="154" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="27" MapNumber="141" NPCIndex="942" X="12" Y="148" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="28" MapNumber="141" NPCIndex="942" X="19" Y="132" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="29" MapNumber="141" NPCIndex="942" X="37" Y="198" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="30" MapNumber="141" NPCIndex="942" X="9" Y="78" DisplayType="1" SyncType="1" Name="Dark" />
+
+    <!-- Twisted Karutan -->
+<Tag Id="1" MapNumber="142" NPCIndex="955" X="183" Y="109" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="142" NPCIndex="955" X="228" Y="117" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="142" NPCIndex="955" X="239" Y="93" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="142" NPCIndex="955" X="219" Y="80" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="5" MapNumber="142" NPCIndex="955" X="192" Y="71" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="6" MapNumber="142" NPCIndex="955" X="162" Y="161" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="7" MapNumber="142" NPCIndex="955" X="195" Y="161" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="8" MapNumber="142" NPCIndex="955" X="232" Y="162" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="9" MapNumber="142" NPCIndex="955" X="190" Y="206" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="10" MapNumber="142" NPCIndex="955" X="185" Y="234" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="11" MapNumber="142" NPCIndex="955" X="136" Y="75" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="12" MapNumber="142" NPCIndex="955" X="168" Y="68" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="13" MapNumber="142" NPCIndex="955" X="162" Y="23" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="14" MapNumber="142" NPCIndex="955" X="138" Y="48" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="15" MapNumber="142" NPCIndex="955" X="103" Y="56" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="16" MapNumber="142" NPCIndex="955" X="90" Y="102" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="17" MapNumber="142" NPCIndex="955" X="58" Y="72" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="18" MapNumber="142" NPCIndex="955" X="34" Y="58" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="19" MapNumber="142" NPCIndex="955" X="52" Y="100" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="20" MapNumber="142" NPCIndex="955" X="61" Y="136" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="21" MapNumber="142" NPCIndex="955" X="96" Y="159" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="22" MapNumber="142" NPCIndex="955" X="86" Y="194" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="23" MapNumber="142" NPCIndex="955" X="52" Y="182" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="24" MapNumber="142" NPCIndex="955" X="47" Y="216" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="25" MapNumber="142" NPCIndex="955" X="116" Y="194" DisplayType="1" SyncType="1" Name="Dark" />
+
+    <!-- Kardamahal Underground Temple -->
+<Tag Id="1" MapNumber="143" NPCIndex="965" X="88" Y="18" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="143" NPCIndex="965" X="81" Y="62" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="143" NPCIndex="965" X="71" Y="11" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="143" NPCIndex="965" X="46" Y="12" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="5" MapNumber="143" NPCIndex="965" X="49" Y="58" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="6" MapNumber="143" NPCIndex="965" X="152" Y="59" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="7" MapNumber="143" NPCIndex="965" X="159" Y="11" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="8" MapNumber="143" NPCIndex="965" X="198" Y="14" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="9" MapNumber="143" NPCIndex="965" X="241" Y="32" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="10" MapNumber="143" NPCIndex="965" X="230" Y="14" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="11" MapNumber="143" NPCIndex="965" X="84" Y="96" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="12" MapNumber="143" NPCIndex="965" X="34" Y="197" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="13" MapNumber="143" NPCIndex="965" X="89" Y="205" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="14" MapNumber="143" NPCIndex="965" X="50" Y="219" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="15" MapNumber="143" NPCIndex="965" X="156" Y="86" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="16" MapNumber="143" NPCIndex="965" X="165" Y="130" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="17" MapNumber="143" NPCIndex="965" X="191" Y="129" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="18" MapNumber="143" NPCIndex="965" X="217" Y="136" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="19" MapNumber="143" NPCIndex="965" X="241" Y="110" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="20" MapNumber="143" NPCIndex="965" X="124" Y="203" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="21" MapNumber="143" NPCIndex="965" X="175" Y="231" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="22" MapNumber="143" NPCIndex="965" X="170" Y="208" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="23" MapNumber="143" NPCIndex="965" X="210" Y="208" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="24" MapNumber="143" NPCIndex="965" X="232" Y="178" DisplayType="1" SyncType="1" Name="Dark" />
+    
+<Tag Id="25" MapNumber="143" NPCIndex="965" X="11" Y="10" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="26" MapNumber="143" NPCIndex="965" X="241" Y="53" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="27" MapNumber="143" NPCIndex="965" X="241" Y="88" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="28" MapNumber="143" NPCIndex="965" X="64" Y="87" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="29" MapNumber="143" NPCIndex="965" X="106" Y="80" DisplayType="1" SyncType="1" Name="Elites" />
+    
+
+    <!-- Swamp of Destruction -->
+<Tag Id="1" MapNumber="144" NPCIndex="969" X="105" Y="72" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="144" NPCIndex="969" X="160" Y="75" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="144" NPCIndex="969" X="130" Y="17" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="144" NPCIndex="969" X="167" Y="16" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="5" MapNumber="144" NPCIndex="969" X="160" Y="47" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="6" MapNumber="144" NPCIndex="969" X="145" Y="91" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="7" MapNumber="144" NPCIndex="969" X="177" Y="125" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="8" MapNumber="144" NPCIndex="969" X="201" Y="99" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="9" MapNumber="144" NPCIndex="969" X="180" Y="82" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="10" MapNumber="144" NPCIndex="969" X="211" Y="55" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="11" MapNumber="144" NPCIndex="969" X="136" Y="179" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="12" MapNumber="144" NPCIndex="969" X="195" Y="148" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="13" MapNumber="144" NPCIndex="969" X="166" Y="195" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="14" MapNumber="144" NPCIndex="969" X="194" Y="172" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="15" MapNumber="144" NPCIndex="969" X="234" Y="184" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="16" MapNumber="144" NPCIndex="969" X="61" Y="165" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="17" MapNumber="144" NPCIndex="969" X="89" Y="208" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="18" MapNumber="144" NPCIndex="969" X="62" Y="232" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="19" MapNumber="144" NPCIndex="969" X="18" Y="139" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="20" MapNumber="144" NPCIndex="969" X="22" Y="179" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="21" MapNumber="144" NPCIndex="969" X="48" Y="115" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="22" MapNumber="144" NPCIndex="969" X="67" Y="71" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="23" MapNumber="144" NPCIndex="969" X="18" Y="104" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="24" MapNumber="144" NPCIndex="969" X="25" Y="80" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="25" MapNumber="144" NPCIndex="969" X="33" Y="52" DisplayType="1" SyncType="1" Name="Dark" />
+    
+<Tag Id="26" MapNumber="144" NPCIndex="965" X="25" Y="19" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="27" MapNumber="144" NPCIndex="965" X="27" Y="232" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="28" MapNumber="144" NPCIndex="965" X="204" Y="233" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="29" MapNumber="144" NPCIndex="965" X="191" Y="15" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="30" MapNumber="144" NPCIndex="965" X="239" Y="80" DisplayType="1" SyncType="1" Name="Elites" />
+    
+
+    <!-- Aquila's Temple -->
+<Tag Id="1" MapNumber="145" NPCIndex="975" X="86" Y="94" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="145" NPCIndex="975" X="54" Y="70" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="145" NPCIndex="975" X="70" Y="56" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="145" NPCIndex="975" X="114" Y="45" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="5" MapNumber="145" NPCIndex="975" X="88" Y="14" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="6" MapNumber="145" NPCIndex="975" X="183" Y="91" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="7" MapNumber="145" NPCIndex="975" X="188" Y="54" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="8" MapNumber="145" NPCIndex="975" X="138" Y="39" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="9" MapNumber="145" NPCIndex="975" X="199" Y="73" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="10" MapNumber="145" NPCIndex="975" X="149" Y="16" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="11" MapNumber="145" NPCIndex="975" X="86" Y="125" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="12" MapNumber="145" NPCIndex="975" X="73" Y="174" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="13" MapNumber="145" NPCIndex="975" X="59" Y="139" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="14" MapNumber="145" NPCIndex="975" X="29" Y="127" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="15" MapNumber="145" NPCIndex="975" X="13" Y="145" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="16" MapNumber="145" NPCIndex="975" X="165" Y="170" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="17" MapNumber="145" NPCIndex="975" X="185" Y="136" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="18" MapNumber="145" NPCIndex="975" X="193" Y="178" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="19" MapNumber="145" NPCIndex="975" X="216" Y="121" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="20" MapNumber="145" NPCIndex="975" X="235" Y="158" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="21" MapNumber="145" NPCIndex="975" X="145" Y="233" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="22" MapNumber="145" NPCIndex="975" X="128" Y="194" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="23" MapNumber="145" NPCIndex="975" X="166" Y="192" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="24" MapNumber="145" NPCIndex="975" X="178" Y="232" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="25" MapNumber="145" NPCIndex="975" X="110" Y="236" DisplayType="1" SyncType="1" Name="Dark" />
+    
+<Tag Id="26" MapNumber="145" NPCIndex="975" X="61" Y="13" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="27" MapNumber="145" NPCIndex="975" X="182" Y="13" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="28" MapNumber="145" NPCIndex="975" X="12" Y="174" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="29" MapNumber="145" NPCIndex="975" X="232" Y="129" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="30" MapNumber="145" NPCIndex="975" X="84" Y="217" DisplayType="1" SyncType="1" Name="Elites" />
+    
+
+    <!-- Raklion of Oblivion -->
+<Tag Id="1" MapNumber="146" NPCIndex="983" X="171" Y="26" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="146" NPCIndex="983" X="161" Y="92" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="146" NPCIndex="983" X="190" Y="81" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="146" NPCIndex="983" X="200" Y="18" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="5" MapNumber="146" NPCIndex="983" X="234" Y="15" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="6" MapNumber="146" NPCIndex="983" X="104" Y="26" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="7" MapNumber="146" NPCIndex="983" X="71" Y="21" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="8" MapNumber="146" NPCIndex="983" X="59" Y="68" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="9" MapNumber="146" NPCIndex="983" X="38" Y="13" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="10" MapNumber="146" NPCIndex="983" X="25" Y="60" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="11" MapNumber="146" NPCIndex="983" X="97" Y="120" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="12" MapNumber="146" NPCIndex="983" X="95" Y="165" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="13" MapNumber="146" NPCIndex="983" X="67" Y="185" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="14" MapNumber="146" NPCIndex="983" X="72" Y="118" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="15" MapNumber="146" NPCIndex="983" X="22" Y="180" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="16" MapNumber="146" NPCIndex="983" X="159" Y="117" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="17" MapNumber="146" NPCIndex="983" X="172" Y="171" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="18" MapNumber="146" NPCIndex="983" X="185" Y="121" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="19" MapNumber="146" NPCIndex="983" X="195" Y="171" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="20" MapNumber="146" NPCIndex="983" X="223" Y="116" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="21" MapNumber="146" NPCIndex="983" X="146" Y="172" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="22" MapNumber="146" NPCIndex="983" X="97" Y="196" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="23" MapNumber="146" NPCIndex="983" X="92" Y="223" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="24" MapNumber="146" NPCIndex="983" X="141" Y="229" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="25" MapNumber="146" NPCIndex="983" X="183" Y="196" DisplayType="1" SyncType="1" Name="Dark" />
+    
+<Tag Id="26" MapNumber="146" NPCIndex="983" X="238" Y="43" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="27" MapNumber="146" NPCIndex="983" X="74" Y="93" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="28" MapNumber="146" NPCIndex="983" X="19" Y="138" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="29" MapNumber="146" NPCIndex="983" X="239" Y="146" DisplayType="1" SyncType="1" Name="Elites" />
+<Tag Id="30" MapNumber="146" NPCIndex="983" X="175" Y="232" DisplayType="1" SyncType="1" Name="Elites" />
+    
+<!-- Santa Village -->
+<Tag Id="0" MapNumber="62" NPCIndex="255" X="234" Y="38" DisplayType="4" SyncType="1" Name="Lumen the Barmaid" />
+<Tag Id="1" MapNumber="62" NPCIndex="240" X="216" Y="43" DisplayType="5" SyncType="1" Name="Safety Guardian" />
+<Tag Id="2" MapNumber="62" NPCIndex="466" X="109" Y="33" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="3" MapNumber="62" NPCIndex="466" X="61" Y="37" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="4" MapNumber="62" NPCIndex="466" X="23" Y="23" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="5" MapNumber="62" NPCIndex="466" X="18" Y="72" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="6" MapNumber="62" NPCIndex="466" X="53" Y="97" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="7" MapNumber="62" NPCIndex="466" X="15" Y="134" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="8" MapNumber="62" NPCIndex="466" X="38" Y="150" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="9" MapNumber="62" NPCIndex="466" X="17" Y="186" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="10" MapNumber="62" NPCIndex="466" X="36" Y="214" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="11" MapNumber="62" NPCIndex="466" X="62" Y="236" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="12" MapNumber="62" NPCIndex="466" X="123" Y="233" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="13" MapNumber="62" NPCIndex="466" X="120" Y="186" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="14" MapNumber="62" NPCIndex="466" X="127" Y="134" DisplayType="1" SyncType="1" Name="Spot" />
+<Tag Id="15" MapNumber="62" NPCIndex="466" X="202" Y="72" DisplayType="1" SyncType="1" Name="Spot" />
+    
+</TypeOne>
+<TypeTwo>
+<!-- Lorencia -->
+<Tag Id="0" MapNumber="0" X="121" Y="232" Name="Dungeon Entrance" />
+<Tag Id="1" MapNumber="0" X="177" Y="31" Name="Deep Dungeon Entrance" />
+<Tag Id="2" MapNumber="0" X="1" Y="38" Name="Devias Entrance" />
+<Tag Id="3" MapNumber="0" X="216" Y="248" Name="Noria Entrance" />
+<Tag Id="4" MapNumber="0" X="242" Y="15" Name="Valley of Loren Entrance" />
+<!-- Dungeon (1) -->
+<Tag Id="0" MapNumber="1" X="108" Y="249" Name="Lorencia Entrance" />
+<Tag Id="1" MapNumber="1" X="238" Y="150" Name="Dungeon Level 2 Entrance" />
+<Tag Id="2" MapNumber="1" X="118" Y="232" Name="Portal Field A" />
+<Tag Id="3" MapNumber="1" X="46" Y="148" Name="Portal Field B" />
+<!-- Dungeon (2) -->	
+<Tag Id="4" MapNumber="1" X="232" Y="128" Name="Dungeon Level 1 Entrance" />
+<Tag Id="5" MapNumber="1" X="1" Y="18" Name="Dungeon Level 3 West Entrance" />
+<Tag Id="6" MapNumber="1" X="5" Y="35" Name="Dungeon Level 3 East Entrance" />
+<Tag Id="7" MapNumber="1" X="236" Y="106" Name="Portal Field A" />
+<Tag Id="8" MapNumber="1" X="242" Y="88" Name="Portal Field B" />
+<!-- Dungeon (3) -->
+<Tag Id="9" MapNumber="1" X="1" Y="85" Name="Dungeon Level 2 West Entrance" />
+<Tag Id="10" MapNumber="1" X="29" Y="127" Name="Dungeon Level 2 East Entrance" />
+<!-- Devias -->                                       
+<Tag Id="0" MapNumber="2" X="244" Y="34" Name="Lorencia Entrance" />
+<Tag Id="1" MapNumber="2" X="162" Y="248" Name="Elveland Entrance" />
+<Tag Id="2" MapNumber="2" X="0" Y="250" Name="Lost Tower Entrance" />
+<Tag Id="3" MapNumber="2" X="51" Y="92" Name="La Cleon Entrance" />
+<!-- Noria -->                                        
+<Tag Id="0" MapNumber="3" X="151" Y="2" Name="Lorencia Entrance" />
+<Tag Id="1" MapNumber="3" X="222" Y="29" Name="Aida Entrance" />
+<Tag Id="2" MapNumber="3" X="242" Y="241" Name="Atlans Entrance" />
+<!-- Lost Tower (1 ~ 7) -->                           
+<Tag Id="0" MapNumber="4" X="164" Y="0" Name="Devias Entrance" />
+<Tag Id="1" MapNumber="4" X="190" Y="5" Name="Lost Tower Level 2 Entrance" />
+<Tag Id="2" MapNumber="4" X="165" Y="165" Name="Lost Tower Level 3 Entrance" />
+<Tag Id="3" MapNumber="4" X="133" Y="246" Name="Lost Tower Level 4 Entrance" />
+<Tag Id="4" MapNumber="4" X="133" Y="136" Name="Lost Tower Level 5 Entrance" />
+<Tag Id="5" MapNumber="4" X="129" Y="14" Name="Lost Tower Level 6 Entrance" />
+<Tag Id="6" MapNumber="4" X="4" Y="7" Name="Lost Tower Level 7 Entrance" />
+<Tag Id="7" MapNumber="4" X="16" Y="250" Name="Icarus Entrance" />
+<!-- Atlans (1 ~ 3) -->
+<Tag Id="0" MapNumber="7" X="8" Y="8" Name="Noria Entrance" />
+<Tag Id="1" MapNumber="7" X="9" Y="18" Name="Elveland Entrance" />
+<Tag Id="2" MapNumber="7" X="10" Y="228" Name="Tarkan Entrance" />
+<!-- Tarkan (1 ~ 2) -->
+<Tag Id="0" MapNumber="8" X="250" Y="40" Name="Atlans Entrance" />
+<Tag Id="1" MapNumber="8" X="3" Y="199" Name="Kanturu Ruins Entrance" />
+<Tag Id="2" MapNumber="8" X="177" Y="39" Name="Ferea Entrance" />
+<Tag Id="3" MapNumber="8" X="109" Y="237" Name="Bloody Tarkan Entrance" />
+<!-- Icarus -->
+<Tag Id="0"	MapNumber="10" X="13" Y="8" Name="Lost Tower Entrance" />
+<Tag Id="1"	MapNumber="10" X="15" Y="36" Name="Spot" />
+<Tag Id="2"	MapNumber="10" X="30" Y="35" Name="Spot" />
+<Tag Id="3"	MapNumber="10" X="44" Y="33" Name="Spot" />
+<Tag Id="4"	MapNumber="10" X="60" Y="33" Name="Spot" />
+<Tag Id="5"	MapNumber="10" X="79" Y="38" Name="Spot" />
+<Tag Id="6"	MapNumber="10" X="82" Y="82" Name="Spot" />
+<Tag Id="7"	MapNumber="10" X="63" Y="80" Name="Spot" />
+<Tag Id="8"	MapNumber="10" X="30" Y="71" Name="Spot" />
+<Tag Id="9"	MapNumber="10" X="35" Y="96" Name="Spot" />
+<Tag Id="10" MapNumber="10" X="38" Y="115" Name="Spot" />
+<Tag Id="11" MapNumber="10" X="48" Y="130" Name="Spot" />
+<Tag Id="12" MapNumber="10" X="48" Y="149" Name="Spot" />
+<Tag Id="13" MapNumber="10" X="49" Y="167" Name="Spot" />
+<Tag Id="14" MapNumber="10" X="50" Y="188" Name="Spot" />
+<!-- Land of Trials -->
+<Tag Id="0" MapNumber="31" X="60" Y="8" Name="Valley of Loren Entrance" />
+<Tag Id="1" MapNumber="31" X="51" Y="57" Name="Spot" />
+<Tag Id="2" MapNumber="31" X="37" Y="36" Name="Spot" />
+<Tag Id="3" MapNumber="31" X="75" Y="45" Name="Spot" />
+<Tag Id="4" MapNumber="31" X="99" Y="34" Name="Spot" />
+<Tag Id="5" MapNumber="31" X="169" Y="40" Name="Spot" />
+<Tag Id="6" MapNumber="31" X="158" Y="88" Name="Spot" />
+<Tag Id="7" MapNumber="31" X="219" Y="210" Name="Spot" />
+<Tag Id="8" MapNumber="31" X="198" Y="204" Name="Spot" />
+<Tag Id="9" MapNumber="31" X="195" Y="164" Name="Spot" />
+<Tag Id="10" MapNumber="31" X="183" Y="127" Name="Spot" />
+<Tag Id="11" MapNumber="31" X="154" Y="120" Name="Spot" />
+<Tag Id="12" MapNumber="31" X="134" Y="144" Name="Spot" />
+<Tag Id="13" MapNumber="31" X="139" Y="178" Name="Spot" />
+<Tag Id="14" MapNumber="31" X="141" Y="214" Name="Spot" />
+<Tag Id="15" MapNumber="31" X="91" Y="221" Name="Spot" />
+<Tag Id="16" MapNumber="31" X="62" Y="222" Name="Spot" />
+<Tag Id="17" MapNumber="31" X="37" Y="227" Name="Spot" />
+<Tag Id="18" MapNumber="31" X="50" Y="196" Name="Spot" />
+<Tag Id="19" MapNumber="31" X="39" Y="182" Name="Spot" />
+<Tag Id="20" MapNumber="31" X="21" Y="181" Name="Spot" />
+<Tag Id="21" MapNumber="31" X="73" Y="69" Name="Spot" />
+<Tag Id="22" MapNumber="31" X="94" Y="96" Name="Spot" />
+<Tag Id="23" MapNumber="31" X="66" Y="120" Name="Spot" />
+<Tag Id="24" MapNumber="31" X="71" Y="147" Name="Spot" />
+<Tag Id="25" MapNumber="31" X="94" Y="137" Name="Spot" />
+<Tag Id="26" MapNumber="31" X="141" Y="66" Name="Spot" />
+<Tag Id="27" MapNumber="31" X="197" Y="20" Name="Spot" />
+<Tag Id="28" MapNumber="31" X="226" Y="37" Name="Spot" />
+<Tag Id="29" MapNumber="31" X="229" Y="65" Name="Spot" />
+<Tag Id="30" MapNumber="31" X="226" Y="98" Name="Spot" />
+<!-- Aida (1 ~ 2) -->
+<Tag Id="0" MapNumber="33" X="72" Y="10" Name="Noria Entrance" />
+<Tag Id="1" MapNumber="33" X="238" Y="165" Name="Karutan Entrance" />
+<Tag Id="2" MapNumber="33" X="218" Y="237" Name="Blaze Kethotum Entrance" />
+<Tag Id="3" MapNumber="33" X="210" Y="18" Name="Kardamahal Underground Temple Entrance" />
+<!-- Crywolf Fortress (First Zone) -->
+<Tag Id="0" MapNumber="34" X="238" Y="42" Name="Valley of Loren Entrance" />
+<!-- Kanturu Ruins -->
+<Tag Id="0" MapNumber="37" X="16" Y="222" Name="Tarkan Entrance" />
+<Tag Id="1" MapNumber="37" X="89" Y="91" Name="Kanturu Relics Entrance" />
+<Tag Id="2" MapNumber="37" X="6" Y="159" Name="Kanturu Undergrounds Entrance" />
+<Tag Id="3" MapNumber="37" X="125" Y="176" Name="Aquila's Temple Entrance" />
+<!-- Kanturu 1 (Remain) -->
+<Tag Id="0" MapNumber="38" X="66" Y="105" Name="Kanturu Ruins Entrance" />
+<Tag Id="1" MapNumber="38" X="141" Y="186" Name="Gateway Machine" />
+<!-- Elbeland -->
+<Tag Id="0" MapNumber="51" X="248" Y="149" Name="Atlans Entrance" />
+<Tag Id="1" MapNumber="51" X="19" Y="27" Name="Devias Entrance" />
+<Tag Id="2" MapNumber="51" X="219" Y="120" Name="Temple of Arenil Entrance" />
+<Tag Id="3" MapNumber="51" X="182" Y="195" Name="Tormenta Island Entrance" />
+<!-- Swamp of Calmness -->
+<Tag Id="0" MapNumber="56" X="139" Y="125" Name="Hunting Entrance (1)" />
+<Tag Id="1" MapNumber="56" X="124" Y="109" Name="Hunting Entrance (2)" />
+<Tag Id="2" MapNumber="56" X="140" Y="95" Name="Hunting Entrance (3)" />
+<Tag Id="3" MapNumber="56" X="150" Y="109" Name="Hunting Entrance (4)" />
+<Tag Id="4" MapNumber="56" X="185" Y="188" Name="Safe Zone Entrance" />
+<Tag Id="5" MapNumber="56" X="56" Y="177" Name="Safe Zone Entrance" />
+<Tag Id="6" MapNumber="56" X="68" Y="52" Name="Safe Zone Entrance" />
+<Tag Id="7" MapNumber="56" X="197" Y="13" Name="Safe Zone Entrance" />
+<Tag Id="8" MapNumber="56" X="131" Y="117" Name="Swamp of Destruction" />
+<!-- Raklion -->
+<Tag Id="9" MapNumber="57" X="224" Y="214" Name="Devias Entrance" />
+<Tag Id="10" MapNumber="57" X="169" Y="22" Name="Hatchery Entrance" />
+<Tag Id="11" MapNumber="57" X="210" Y="226" Name="Nixie Lake Entrance" />
+<!-- Vulcanus -->
+<Tag Id="0" MapNumber="63" X="33" Y="15" Name="Volcano Ignis Entrance" />
+<!-- Karutan 1 -->
+<Tag Id="0" MapNumber="80" X="115" Y="45" Name="Aida Entrance" />
+<Tag Id="1" MapNumber="80" X="187" Y="212" Name="Karutan North Entrance" />
+<Tag Id="2" MapNumber="80" X="215" Y="18" Name="Kardamahal Underground Temple Entrance" />
+<!-- Karutan 2 -->
+<Tag Id="0" MapNumber="81" X="162" Y="9" Name="Karutan South Entrance" />
+<Tag Id="1" MapNumber="81" X="76" Y="65" Name="Twisted Karutan Entrance" />
+<!-- Acheron -->
+<Tag Id="0" MapNumber="91" X="28" Y="169" Name="Alkmar Entrance" />
+<Tag Id="1" MapNumber="91" X="80" Y="205" Name="Ubaid Entrance" />
+<Tag Id="2" MapNumber="91" X="52" Y="162" Name="Debenter Entrance" />
+<Tag Id="3" MapNumber="91" X="64" Y="220" Name="Uruk Mountain Entrance" />
+<Tag Id="4" MapNumber="91" X="115" Y="168" Name="Acheron Village Entrance" />
+<Tag Id="5" MapNumber="91" X="146" Y="206" Name="Acheron Village Entrance" />
+<Tag Id="6" MapNumber="91" X="90" Y="182" Name="Nars Entrance" />
+<!-- Debenter -->
+<Tag Id="0" MapNumber="95" X="17" Y="107" Name="Acheron Village Entrance" />
+<!-- Uruk Mountain -->
+<Tag Id="0" MapNumber="100" X="24" Y="90" Name="Acheron Village Entrance" />
+<Tag Id="1" MapNumber="100" X="40" Y="82" Name="Blue Portal (A)" />
+<Tag Id="2" MapNumber="100" X="212" Y="32" Name="Blue Portal (B)" />
+<Tag Id="3" MapNumber="100" X="41" Y="98" Name="Red Portal (A)" />
+<Tag Id="4" MapNumber="100" X="109" Y="230" Name="Red Portal (B)" />
+<!-- Nars -->
+<Tag Id="0" MapNumber="110" X="210" Y="190" Name="Acheron Village Entrance" />
+<Tag Id="1" MapNumber="110" X="178" Y="148" Name="Core Magriffy Nest Entrance" />
+<Tag Id="2" MapNumber="110" X="131" Y="172" Name="Core Magriffy Nest Entrance" />
+<Tag Id="3" MapNumber="110" X="179" Y="185" Name="Red Gate (A)" />
+<Tag Id="4" MapNumber="110" X="127" Y="34" Name="Red Gate (B)" />
+<Tag Id="5" MapNumber="110" X="179" Y="211" Name="Blue Gate (A)" />
+<Tag Id="6" MapNumber="110" X="37" Y="195" Name="Blue Gate (B)" />
+<!-- Ferea -->
+<Tag Id="0" MapNumber="112" X="60" Y="112" Name="Boss Zone Entrance" />
+<Tag Id="1" MapNumber="112" X="232" Y="175" Name="Tarkan Entrance" />
+<Tag Id="2" MapNumber="112" X="196" Y="179" Name="Red Portal (A)" />
+<Tag Id="3" MapNumber="112" X="99" Y="71" Name="Red Portal (B)" />
+<Tag Id="4" MapNumber="112" X="80" Y="236" Name="Blue Portal (A)" />
+<Tag Id="5" MapNumber="112" X="196" Y="142" Name="Blue Portal (B)" />
+<!-- Nixie Lake -->
+<Tag Id="1" MapNumber="113" NPCIndex="845" X="16" Y="23" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="113" NPCIndex="845" X="34" Y="14" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="113" NPCIndex="845" X="56" Y="15" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="113" NPCIndex="845" X="80" Y="14" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="5" MapNumber="113" NPCIndex="845" X="46" Y="51" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="6" MapNumber="113" NPCIndex="845" X="62" Y="71" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="7" MapNumber="113" NPCIndex="845" X="20" Y="63" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="8" MapNumber="113" NPCIndex="845" X="20" Y="88" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="9" MapNumber="113" NPCIndex="845" X="145" Y="11" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="10" MapNumber="113" NPCIndex="845" X="120" Y="13" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="30" MapNumber="113" NPCIndex="845" X="177" Y="13" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="11" MapNumber="113" NPCIndex="845" X="104" Y="44" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="31" MapNumber="113" NPCIndex="845" X="147" Y="44" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="32" MapNumber="113" NPCIndex="845" X="97" Y="19" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="33" MapNumber="113" NPCIndex="845" X="118" Y="53" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="34" MapNumber="113" NPCIndex="845" X="157" Y="27" DisplayType="1" SyncType="1" Name="Dark" />
+
+<Tag Id="12" MapNumber="113" NPCIndex="845" X="228" Y="15" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="13" MapNumber="113" NPCIndex="845" X="240" Y="26" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="14" MapNumber="113" NPCIndex="845" X="201" Y="102" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="35" MapNumber="113" NPCIndex="845" X="208" Y="32" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="36" MapNumber="113" NPCIndex="845" X="207" Y="64" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="37" MapNumber="113" NPCIndex="845" X="240" Y="87" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="38" MapNumber="113" NPCIndex="845" X="216" Y="110" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="39" MapNumber="113" NPCIndex="845" X="236" Y="108" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="15" MapNumber="113" NPCIndex="845" X="153" Y="132" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="16" MapNumber="113" NPCIndex="845" X="185" Y="114" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="17" MapNumber="113" NPCIndex="845" X="162" Y="155" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="18" MapNumber="113" NPCIndex="845" X="185" Y="165" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="19" MapNumber="113" NPCIndex="845" X="233" Y="126" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="20" MapNumber="113" NPCIndex="845" X="237" Y="182" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="21" MapNumber="113" NPCIndex="845" X="237" Y="217" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="22" MapNumber="113" NPCIndex="845" X="176" Y="185" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="23" MapNumber="113" NPCIndex="845" X="177" Y="216" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="24" MapNumber="113" NPCIndex="845" X="137" Y="154" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="25" MapNumber="113" NPCIndex="845" X="153" Y="179" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="26" MapNumber="113" NPCIndex="845" X="159" Y="208" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="27" MapNumber="113" NPCIndex="845" X="143" Y="226" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="28" MapNumber="113" NPCIndex="845" X="126" Y="235" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="29" MapNumber="113" NPCIndex="845" X="83" Y="236" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="40" MapNumber="113" NPCIndex="845" X="87" Y="161" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="41" MapNumber="113" NPCIndex="845" X="98" Y="174" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="0" MapNumber="113" X="16" Y="124" Name="Raklion Entrance" />
+<Tag Id="42" MapNumber="113" X="66" Y="114" Name="Portal 1" />
+<Tag Id="43" MapNumber="113" X="145" Y="95" Name="Portal 2" />
+<Tag Id="44" MapNumber="113" X="113" Y="109" Name="Boss Zone Entrance" />
+<!-- Swamp of Darkness -->
+<Tag Id="0" MapNumber="122" X="133" Y="104" Name="Darkness Gate (Safe Zone)" />
+<Tag Id="1" MapNumber="122" X="134" Y="73" Name="Darkness Gate" />
+<Tag Id="2" MapNumber="122" X="118" Y="114" Name="Earth Gate (Safe Zone)" />
+<Tag Id="3" MapNumber="122" X="93" Y="106" Name="Earth Gate" />
+<Tag Id="4" MapNumber="122" X="127" Y="127" Name="Fire Gate (Safe Zone)" />
+<Tag Id="5" MapNumber="122" X="108" Y="156" Name="Fire Gate" />
+<Tag Id="6" MapNumber="122" X="143" Y="129" Name="Wind Gate (Safe Zone)" />
+<Tag Id="7" MapNumber="122" X="158" Y="150" Name="Wind Gate" />
+<Tag Id="8" MapNumber="122" X="148" Y="113" Name="Water Gate (Safe Zone)" />
+<Tag Id="8" MapNumber="122" X="178" Y="102" Name="Water Gate" />
+<Tag Id="10" MapNumber="122" X="242" Y="89" Name="Boss Zone Entrance" />
+
+
+<!-- Kubera Mine -->
+<Tag Id="0" MapNumber="123" X="233" Y="87" Name="Devias Fire Entrance" />
+<Tag Id="1" MapNumber="124" X="233" Y="87" Name="Devias Water Entrance" />
+<Tag Id="2" MapNumber="125" X="233" Y="87" Name="Devias Earth Entrance" />
+<Tag Id="3" MapNumber="126" X="233" Y="87" Name="Devias Wind Entrance" />
+<Tag Id="4" MapNumber="127" X="233" Y="87" Name="Devias Dark Entrance" />
+<Tag Id="5" MapNumber="123" X="209" Y="69" Name="Elemental Gate (B)" /> <!-- Fire -->
+<Tag Id="6" MapNumber="123" X="214" Y="110" Name="Fire Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="7" MapNumber="124" X="214" Y="110" Name="Fire Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="8" MapNumber="125" X="214" Y="110" Name="Fire Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="9" MapNumber="126" X="214" Y="110" Name="Fire Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="10" MapNumber="127" X="214" Y="110" Name="Fire Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="11" MapNumber="124" X="209" Y="69" Name="Elemental Gate (B)" /> <!-- Water -->
+<Tag Id="12" MapNumber="123" X="217" Y="129" Name="Water Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="13" MapNumber="124" X="217" Y="129" Name="Water Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="14" MapNumber="125" X="217" Y="129" Name="Water Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="15" MapNumber="126" X="217" Y="129" Name="Water Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="16" MapNumber="127" X="217" Y="129" Name="Water Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="17" MapNumber="125" X="209" Y="69" Name="Elemental Gate (B)" /> <!-- Earth -->
+<Tag Id="18" MapNumber="123" X="236" Y="132" Name="Earth Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="19" MapNumber="124" X="236" Y="132" Name="Earth Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="20" MapNumber="125" X="236" Y="132" Name="Earth Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="21" MapNumber="126" X="236" Y="132" Name="Earth Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="22" MapNumber="127" X="236" Y="132" Name="Earth Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="23" MapNumber="126" X="209" Y="69" Name="Elemental Gate (B)" /> <!-- Wind -->
+<Tag Id="24" MapNumber="123" X="216" Y="119" Name="Wind Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="25" MapNumber="124" X="216" Y="119" Name="Wind Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="26" MapNumber="125" X="216" Y="119" Name="Wind Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="27" MapNumber="126" X="216" Y="119" Name="Wind Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="28" MapNumber="127" X="216" Y="119" Name="Wind Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="29" MapNumber="127" X="209" Y="69" Name="Elemental Gate (B)" /> <!-- Dark -->
+<Tag Id="30" MapNumber="123" X="227" Y="130" Name="Dark Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="31" MapNumber="124" X="227" Y="130" Name="Dark Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="32" MapNumber="125" X="227" Y="130" Name="Dark Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="33" MapNumber="126" X="227" Y="130" Name="Dark Gate (A)" /> <!-- (Safe Zone) -->
+<Tag Id="34" MapNumber="127" X="227" Y="130" Name="Dark Gate (A)" /> <!-- (Safe Zone) -->
+
+<!-- Scorched Canyon -->
+<Tag Id="0" MapNumber="131" X="209" Y="41" Name="Red Portal (A)" />
+<Tag Id="1" MapNumber="131" X="197" Y="28" Name="Blue Portal (A)" />
+<Tag Id="2" MapNumber="131" X="144" Y="206" Name="Red Portal (B)" />
+<Tag Id="3" MapNumber="131" X="78" Y="75" Name="Blue Portal (B)" />
+<!-- Red Smoke Icarus -->
+<Tag Id="0" MapNumber="132" X="120" Y="117" Name="Fire - Entrance" />
+<Tag Id="1" MapNumber="132" X="120" Y="132" Name="Water - Entrance" />
+<Tag Id="2" MapNumber="132" X="127" Y="110" Name="Earth - Entrance" />
+<Tag Id="3" MapNumber="132" X="129" Y="135" Name="Wind - Entrance" />
+<Tag Id="4" MapNumber="132" X="134" Y="127" Name="Darkness - Entrance" />
+<!-- Temple of Arenil -->
+<Tag Id="1" MapNumber="133" NPCIndex="867" X="93" Y="175" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="133" NPCIndex="867" X="89" Y="229" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="3" MapNumber="133" NPCIndex="867" X="56" Y="229" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="4" MapNumber="133" NPCIndex="867" X="34" Y="211" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="5" MapNumber="133" NPCIndex="867" X="33" Y="228" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="6" MapNumber="133" NPCIndex="867" X="125" Y="120" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="7" MapNumber="133" NPCIndex="867" X="91" Y="118" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="8" MapNumber="133" NPCIndex="867" X="146" Y="118" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="9" MapNumber="133" NPCIndex="867" X="195" Y="113" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="10" MapNumber="133" NPCIndex="867" X="167" Y="154" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="11" MapNumber="133" NPCIndex="867" X="175" Y="14" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="12" MapNumber="133" NPCIndex="867" X="194" Y="44" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="13" MapNumber="133" NPCIndex="867" X="161" Y="71" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="14" MapNumber="133" NPCIndex="867" X="232" Y="92" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="15" MapNumber="133" NPCIndex="867" X="239" Y="46" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="16" MapNumber="133" NPCIndex="867" X="160" Y="174" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="17" MapNumber="133" NPCIndex="867" X="235" Y="187" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="18" MapNumber="133" NPCIndex="867" X="140" Y="241" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="19" MapNumber="133" NPCIndex="867" X="170" Y="198" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="20" MapNumber="133" NPCIndex="867" X="196" Y="231" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="21" MapNumber="133" NPCIndex="867" X="98" Y="60" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="22" MapNumber="133" NPCIndex="867" X="98" Y="18" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="23" MapNumber="133" NPCIndex="867" X="65" Y="16" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="24" MapNumber="133" NPCIndex="867" X="41" Y="98" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="25" MapNumber="133" NPCIndex="867" X="56" Y="77" DisplayType="1" SyncType="1" Name="Dark" />
+
+<Tag Id="26" MapNumber="133" X="128" Y="020" Name="Portal [A]" />
+<Tag Id="27" MapNumber="133" X="125" Y="195" Name="Portal [B]" />
+
+<Tag Id="28" MapNumber="133" X="26" Y="187" Name="Fire Elite Zone"  />
+<Tag Id="29" MapNumber="133" X="212" Y="134" Name="Water Elite Zone" />
+<Tag Id="30" MapNumber="133" X="162" Y="93" Name="Earth Elite Zone" />
+<Tag Id="31" MapNumber="133" X="128" Y="220" Name="Wind Elite Zone"  />
+<Tag Id="32" MapNumber="133" X="25" Y="69" Name="Dark Elite Zone" />   
+<!-- Ashy Aida -->        
+<Tag Id="1" MapNumber="134" NPCIndex="770" X="69" Y="58" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="2" MapNumber="134" NPCIndex="770" X="50" Y="70" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="12" MapNumber="134" NPCIndex="770" X="47" Y="41" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="13" MapNumber="134" NPCIndex="770" X="80" Y="42" DisplayType="1" SyncType="1" Name="Fire" />
+<Tag Id="14" MapNumber="134" NPCIndex="770" X="75" Y="18" DisplayType="1" SyncType="1" Name="Fire" />
+
+<Tag Id="3" MapNumber="134" NPCIndex="770" X="112" Y="92" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="4" MapNumber="134" NPCIndex="770" X="90" Y="118" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="15" MapNumber="134" NPCIndex="770" X="71" Y="88" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="16" MapNumber="134" NPCIndex="770" X="88" Y="71" DisplayType="1" SyncType="1" Name="Water" />
+<Tag Id="17" MapNumber="134" NPCIndex="770" X="118" Y="63" DisplayType="1" SyncType="1" Name="Water" />
+
+<Tag Id="5" MapNumber="134" NPCIndex="770" X="188" Y="86" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="6" MapNumber="134" NPCIndex="770" X="200" Y="132" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="18" MapNumber="134" NPCIndex="770" X="169" Y="168" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="19" MapNumber="134" NPCIndex="770" X="166" Y="108" DisplayType="1" SyncType="1" Name="Earth" />
+<Tag Id="20" MapNumber="134" NPCIndex="770" X="171" Y="55" DisplayType="1" SyncType="1" Name="Earth" />
+
+<Tag Id="7" MapNumber="134" NPCIndex="770" X="150" Y="104" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="8" MapNumber="134" NPCIndex="770" X="145" Y="133" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="9" MapNumber="134" NPCIndex="770" X="119" Y="113" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="21" MapNumber="134" NPCIndex="770" X="127" Y="84" DisplayType="1" SyncType="1" Name="Wind" />
+<Tag Id="22" MapNumber="134" NPCIndex="770" X="146" Y="76" DisplayType="1" SyncType="1" Name="Wind" />
+
+<Tag Id="10" MapNumber="134" NPCIndex="770" X="215" Y="25" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="11" MapNumber="134" NPCIndex="770" X="243" Y="105" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="23" MapNumber="134" NPCIndex="770" X="178" Y="118" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="24" MapNumber="134" NPCIndex="770" X="241" Y="53" DisplayType="1" SyncType="1" Name="Dark" />
+<Tag Id="25" MapNumber="134" NPCIndex="770" X="191" Y="53" DisplayType="1" SyncType="1" Name="Dark" />
+
+<Tag Id="0" MapNumber="134" X="20" Y="59" Name="Fire Elite Zone" />
+<Tag Id="26" MapNumber="134" X="47" Y="108" Name="Water Elite Zone" />
+<Tag Id="27" MapNumber="134" X="168" Y="169" Name="Earth Elite Zone" />
+<Tag Id="28" MapNumber="134" X="97" Y="161" Name="Wind Elite Zone" />
+<Tag Id="29" MapNumber="134" X="226" Y="130" Name="Dark Elite Zone" />
+
+<!-- Volcano Ignis Elite Zones -->
+<Tag Id="0" MapNumber="138" X="171" Y="40" Name="Fire Elite Zone" />
+<Tag Id="1" MapNumber="138" X="30" Y="135" Name="Water Elite Zone"/>
+<Tag Id="2" MapNumber="138" X="105" Y="37" Name="Earth Elite Zone"/>
+<Tag Id="3" MapNumber="138" X="47" Y="223" Name="Wind Elite Zone" />
+<Tag Id="4" MapNumber="138" X="214" Y="196" Name="Dark Elite Zone" />
+<Tag Id="5" MapNumber="138" X="119" Y="116" Name="Vulcanus Entrance" />
+
+<!-- Bloody Tarkan -->
+<Tag Id="0" MapNumber="140" X="29" Y="48" Name="Fire Elite Zone" />
+<Tag Id="1" MapNumber="140" X="234" Y="221" Name="Water Elite Zone" />
+<Tag Id="2" MapNumber="140" X="86" Y="109" Name="Earth Elite Zone" />
+<Tag Id="3" MapNumber="140" X="30" Y="217" Name="Wind Elite Zone" />
+<Tag Id="4" MapNumber="140" X="228" Y="27" Name="Dark Elite Zone" />
+<Tag Id="5" MapNumber="140" X="139" Y="59" Name="Portal (A)" />
+<Tag Id="6" MapNumber="140" X="163" Y="165" Name="Portal (B)" />
+<Tag Id="7" MapNumber="140" X="134" Y="21" Name="Tarkan Entrance" />
+
+<!-- Tormenta Island -->
+<Tag Id="0" MapNumber="141" X="148" Y="233" Name="Fire Elite Zone" />
+<Tag Id="1" MapNumber="141" X="25" Y="198" Name="Water Elite Zone" />
+<Tag Id="2" MapNumber="141" X="188" Y="11" Name="Earth Elite Zone" />
+<Tag Id="3" MapNumber="141" X="242" Y="158" Name="Wind Elite Zone" />
+<Tag Id="4" MapNumber="141" X="55" Y="15" Name="Darkness Elite Zone" />
+    
+<!-- Twisted Karutan -->
+<Tag Id="0" MapNumber="142" X="226" Y="54" Name="Fire Elite Zone" />
+<Tag Id="1" MapNumber="142" X="224" Y="197" Name="Water Elite Zone" />
+<Tag Id="2" MapNumber="142" X="122" Y="23" Name="Earth Elite Zone" />
+<Tag Id="3" MapNumber="142" X="25" Y="116" Name="Wind Elite Zone" />
+<Tag Id="4" MapNumber="142" X="88" Y="231" Name="Darkness Elite Zone" />
+<Tag Id="5" MapNumber="142" X="110" Y="115" Name="Karutan Entrance" />
+
+<!-- Kardamahal Underground Temple -->
+<Tag Id="0" MapNumber="143" X="107" Y="12" Name="Karutan Entrance" />
+
+<!-- Swamp of Destruction -->
+<Tag Id="0" MapNumber="144" X="101" Y="125" Name="Swamp of Calmness Entrance" />
+
+<!-- Aquila's Temple -->
+<Tag Id="0" MapNumber="145" X="112" Y="66" Name="Kanturu Ruins Entrance" />
+
+<!-- Raklion of Oblivion -->
+<Tag Id="0" MapNumber="146" X="130" Y="20" Name="Raklion Entrance" />
+<Tag Id="5" MapNumber="146" X="143" Y="34" Name="Portal (A)" />
+<Tag Id="6" MapNumber="146" X="123" Y="106" Name="Portal (B)" />
+    
+<!-- Santa Village -->
+<Tag Id="0" MapNumber="62" X="202" Y="162" Name="Boss Zone Entrance" />
+    
+</TypeTwo>
+</MiniMapObjects>

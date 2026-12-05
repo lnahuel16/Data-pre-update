@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2018 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == Modify if you know what you do only!
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### MapServer::ServerInfo ### - each server added in this server must be referenced in MapServer::ServerMapping section
+//
+// ### MapServer::ServerList ###
+//	Code: Unique code of server used to identity specific server. Values must match among IGC_ServerList.xml and every GameServer.ini
+//	Group: Group of servers, allowing to define a bunch of servers belonging to specified group. Moving between servers of different groups is not allowed, start value is 0
+//	Initiation: 1 ~ allows to move to any map which is located outside specified server, 0 ~ limits moves among maps defined within ServerMapping for the server
+//	IP: Address of the Server, WAN (External) address type for usual configuration type, allowed values: IP (version 4) or DNS Names - (maximum 15 characters)
+//	Port: Port of the server, value must match configuration of the server in IGC_ServerList.xml and GameServer.ini of the server
+//	MinEntryReset: Minimum reset required to join the server, -1 if not applies
+//	MaxEntryReset: Maximum reset required to join the server, -1 if not applies
+//	Name: Name of the Server, used for in-file description purpose helping easier recognition of server
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Server Code for Battle Core server is unmodifiable and must be set to 120). Group should stay configured at 6
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// ### MapServer::ServerMapping::Server ###
+//	Code: defines a Server of a specified code for which Mapping will be configured
+//	MoveAble: 1 ~ reserves a map for the server it is configured for, 0 ~ defines that the map does not exist on specific server
+//	MapNumber: Map number to configure mapping rules for
+//	DestServerCode: Tells to which Server code character should be moved to in case of a move request to configured map number, value -1 is used for server code the map exist on
+//					In other meaning server cannot move character to itself, DestServerCode -1 value goes in pair with MoveAble value 1
+//	Name: Name of the Server, used for in-file description purpose helping easier recognition of server
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+
+<!-- Gunbi Test S20 -->
+	
+
+<!-- Gunbi Test S20 -->
+<MapServer>
+	<ServerList>
+		<!-- Servers Regulares -->
+		<Server Code="20" Initiation="1" IP="149.56.106.103" Port="57900" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="Mu Gunbi Test S20 P1-3" />
+		<Server Code="21" Initiation="1" IP="149.56.106.103" Port="57901" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="GunbiTestS20P1-3_2" />
+		<Server Code="22" Initiation="1" IP="149.56.106.103" Port="57902" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="SubServer2" />
+		<Server Code="23" Initiation="1" IP="149.56.106.103" Port="57903" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="SubServer3" />
+		<Server Code="24" Initiation="1" IP="149.56.106.103" Port="57904" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="SubServer4" />
+		<Server Code="25" Initiation="1" IP="149.56.106.103" Port="57905" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="SubServer5" /> 
+		<!-- Puerto 57906 usado por ExDB DataServer --> <!-- Puerto 57906 usado por ExDB DataServer --> <!-- Puerto 57906 usado por ExDB DataServer --> <!-- Puerto 57906 usado por ExDB DataServer -->
+		<Server Code="26" Initiation="1" IP="149.56.106.103" Port="57907" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="SubServerVIP1" />
+		<Server Code="27" Initiation="1" IP="149.56.106.103" Port="57908" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="SubServerVIP2" />
+		<Server Code="28" Initiation="1" IP="149.56.106.103" Port="57909" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="SubServerVIP3" />
+		<Server Code="29" Initiation="1" IP="149.56.106.103" Port="57910" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="SubServerVIP4" />
+		<Server Code="30" Initiation="1" IP="149.56.106.103" Port="57911" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="SubServerVIP5" />
+		<!-- Servers Especiales -->	
+		<Server Code="32" Group="1" Initiation="0" IP="149.56.106.103" Port="57912" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="Market" />
+		<Server Code="33" Group="1" Initiation="0" IP="149.56.106.103" Port="57913" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="Arca" />
+		<Server Code="34" Group="1" Initiation="0" IP="149.56.106.103" Port="57914" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="Siege" />
+		<Server Code="35" Group="1" Initiation="0" IP="149.56.106.103" Port="57915" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="Instance" />
+		<Server Code="36" Group="1" Initiation="0" IP="149.56.106.103" Port="57916" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="MarketVIP" />	
+		
+		<!-- EMINENCE NETWORK BATTLECORE GAME SERVER -->
+		<!-- Battle Core -->
+		<Server Code="480" Group="24" Initiation="0" IP="149.56.106.103" Port="56120" MinEntryGrandReset="-1" MaxEntryGrandReset="-1" MinEntryReset="-1" MaxEntryReset="-1" Name="BattleCore" />
+		</ServerList>
+	
+	<ServerMapping>
+		<!-- EMINENCE  GAME SERVERS 0 to 20 -->
+	
+		<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+		<!--  Gunbi Test S20 GAME SERVERS -->
+		<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+		<Server Code="20"  MoveAble="0" MapNumber="30" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="20"  MoveAble="0" MapNumber="31" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="20"  MoveAble="0" MapNumber="34" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="20"  MoveAble="0" MapNumber="41" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="20"  MoveAble="0" MapNumber="42" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="20"  MoveAble="0" MapNumber="79" DestServerCode="32" Name="Regular to Market"/>
+		<Server Code="20"  MoveAble="0" MapNumber="92" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="20"  MoveAble="0" MapNumber="96" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="20"  MoveAble="0" MapNumber="114"	DestServerCode="35" Name="Regular to Instance" />
+		<!-- Separador -->
+		<Server Code="21"  MoveAble="0" MapNumber="30" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="21"  MoveAble="0" MapNumber="31" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="21"  MoveAble="0" MapNumber="34" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="21"  MoveAble="0" MapNumber="41" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="21"  MoveAble="0" MapNumber="42" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="21"  MoveAble="0" MapNumber="79" DestServerCode="32" Name="Regular to Market"/>
+		<Server Code="21"  MoveAble="0" MapNumber="92" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="21"  MoveAble="0" MapNumber="96" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="21"  MoveAble="0" MapNumber="114"	DestServerCode="35" Name="Regular to Instance" />
+		<!-- Separador -->		
+		<Server Code="22"  MoveAble="0" MapNumber="30" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="22"  MoveAble="0" MapNumber="31" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="22"  MoveAble="0" MapNumber="34" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="22"  MoveAble="0" MapNumber="41" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="22"  MoveAble="0" MapNumber="42" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="22"  MoveAble="0" MapNumber="79" DestServerCode="32" Name="Regular to Market"/>
+		<Server Code="22"  MoveAble="0" MapNumber="92" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="22"  MoveAble="0" MapNumber="96" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="22"  MoveAble="0" MapNumber="114"	DestServerCode="35" Name="Regular to Instance" />
+		<!-- Separador -->
+		<Server Code="23"  MoveAble="0" MapNumber="30" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="23"  MoveAble="0" MapNumber="31" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="23"  MoveAble="0" MapNumber="34" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="23"  MoveAble="0" MapNumber="41" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="23"  MoveAble="0" MapNumber="42" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="23"  MoveAble="0" MapNumber="79" DestServerCode="32" Name="Regular to Market"/>
+		<Server Code="23"  MoveAble="0" MapNumber="92" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="23"  MoveAble="0" MapNumber="96" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="23"  MoveAble="0" MapNumber="114"	DestServerCode="35" Name="Regular to Instance" />
+		<!-- Separador -->
+		<Server Code="24"  MoveAble="0" MapNumber="30" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="24"  MoveAble="0" MapNumber="31" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="24"  MoveAble="0" MapNumber="34" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="24"  MoveAble="0" MapNumber="41" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="24"  MoveAble="0" MapNumber="42" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="24"  MoveAble="0" MapNumber="79" DestServerCode="32" Name="Regular to Market"/>
+		<Server Code="24"  MoveAble="0" MapNumber="92" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="24"  MoveAble="0" MapNumber="96" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="24"  MoveAble="0" MapNumber="114"	DestServerCode="35" Name="Regular to Instance" />
+		<!-- Separador -->
+		<Server Code="25"  MoveAble="0" MapNumber="30" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="25"  MoveAble="0" MapNumber="31" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="25"  MoveAble="0" MapNumber="34" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="25"  MoveAble="0" MapNumber="41" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="25"  MoveAble="0" MapNumber="42" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="25"  MoveAble="0" MapNumber="79" DestServerCode="32" Name="Regular to Market"/>
+		<Server Code="25"  MoveAble="0" MapNumber="92" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="25"  MoveAble="0" MapNumber="96" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="25"  MoveAble="0" MapNumber="114"	DestServerCode="35" Name="Regular to Instance" />
+		<!-- Separador -->
+		<Server Code="26"  MoveAble="0" MapNumber="30" DestServerCode="34" Name="VIP to Siege"/>
+		<Server Code="26"  MoveAble="0" MapNumber="31" DestServerCode="34" Name="VIP to Siege"/>
+		<Server Code="26"  MoveAble="0" MapNumber="34" DestServerCode="34" Name="VIP to Siege"/>
+		<Server Code="26"  MoveAble="0" MapNumber="41" DestServerCode="34" Name="VIP to Siege"/>
+		<Server Code="26"  MoveAble="0" MapNumber="42" DestServerCode="34" Name="VIP to Siege"/>
+		<Server Code="26"  MoveAble="0" MapNumber="79" DestServerCode="36" Name="VIP to MarketVIP"/>
+		<Server Code="26"  MoveAble="0" MapNumber="92" DestServerCode="33" Name="VIP to Arca"/>
+		<Server Code="26"  MoveAble="0" MapNumber="96" DestServerCode="33" Name="VIP to Arca"/>
+		<Server Code="26"  MoveAble="0" MapNumber="114"	DestServerCode="35" Name="VIP to Instance" />
+		<!-- Separador -->
+		<Server Code="27"  MoveAble="0" MapNumber="30" DestServerCode="34" Name="VIP to Siege"/>
+		<Server Code="27"  MoveAble="0" MapNumber="31" DestServerCode="34" Name="VIP to Siege"/>
+		<Server Code="27"  MoveAble="0" MapNumber="34" DestServerCode="34" Name="VIP to Siege"/>
+		<Server Code="27"  MoveAble="0" MapNumber="41" DestServerCode="34" Name="VIP to Siege"/>
+		<Server Code="27"  MoveAble="0" MapNumber="42" DestServerCode="34" Name="VIP to Siege"/>
+		<Server Code="27"  MoveAble="0" MapNumber="79" DestServerCode="36" Name="VIP to MarketVIP"/>
+		<Server Code="27"  MoveAble="0" MapNumber="92" DestServerCode="33" Name="VIP to Arca"/>
+		<Server Code="27"  MoveAble="0" MapNumber="96" DestServerCode="33" Name="VIP to Arca"/>
+		<Server Code="27"  MoveAble="0" MapNumber="114"	DestServerCode="35" Name="VIP to Instance" />
+		<!-- Separador -->
+		<Server Code="28"  MoveAble="0" MapNumber="30" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="28"  MoveAble="0" MapNumber="31" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="28"  MoveAble="0" MapNumber="34" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="28"  MoveAble="0" MapNumber="41" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="28"  MoveAble="0" MapNumber="42" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="28"  MoveAble="0" MapNumber="79" DestServerCode="32" Name="Regular to Market"/>
+		<Server Code="28"  MoveAble="0" MapNumber="92" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="28"  MoveAble="0" MapNumber="96" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="28"  MoveAble="0" MapNumber="114"	DestServerCode="35" Name="Regular to Instance" />
+		<!-- Separador -->
+		<Server Code="29"  MoveAble="0" MapNumber="30" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="29"  MoveAble="0" MapNumber="31" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="29"  MoveAble="0" MapNumber="34" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="29"  MoveAble="0" MapNumber="41" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="29"  MoveAble="0" MapNumber="42" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="29"  MoveAble="0" MapNumber="79" DestServerCode="32" Name="Regular to Market"/>
+		<Server Code="29"  MoveAble="0" MapNumber="92" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="29"  MoveAble="0" MapNumber="96" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="29"  MoveAble="0" MapNumber="114"	DestServerCode="35" Name="Regular to Instance" />
+		<!-- Separador -->
+		<Server Code="30"  MoveAble="0" MapNumber="30" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="30"  MoveAble="0" MapNumber="31" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="30"  MoveAble="0" MapNumber="34" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="30"  MoveAble="0" MapNumber="41" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="30"  MoveAble="0" MapNumber="42" DestServerCode="34" Name="Regular to Siege"/>
+		<Server Code="30"  MoveAble="0" MapNumber="79" DestServerCode="32" Name="Regular to Market"/>
+		<Server Code="30"  MoveAble="0" MapNumber="92" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="30"  MoveAble="0" MapNumber="96" DestServerCode="33" Name="Regular to Arca"/>
+		<Server Code="30"  MoveAble="0" MapNumber="114"	DestServerCode="35" Name="Regular to Instance" />
+		
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->	
+		<Server Code="32" MoveAble="0" MapNumber="30" DestServerCode="34" Name="Market to Siege"/>
+		<Server Code="32" MoveAble="0" MapNumber="34" DestServerCode="34" Name="Market to Siege"/>
+		<Server Code="32" MoveAble="0" MapNumber="31" DestServerCode="34" Name="Market to Siege"/>
+		<Server Code="32" MoveAble="0" MapNumber="41" DestServerCode="34" Name="Market to Siege"/>
+		<Server Code="32" MoveAble="0" MapNumber="42" DestServerCode="34" Name="Market to Siege"/>
+		<Server Code="32" MoveAble="1" MapNumber="79" DestServerCode="-1" Name="Stay on Market"/>
+		<Server Code="32" MoveAble="0" MapNumber="92" DestServerCode="33" Name="Market to Arca"/>
+		<Server Code="32" MoveAble="0" MapNumber="96" DestServerCode="33" Name="Market to Arca"/>
+		<Server Code="32" MoveAble="0" MapNumber="114" DestServerCode="35" Name="Market to Instance"/>
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+		<Server Code="33" MoveAble="0" MapNumber="30" DestServerCode="34" Name="Arca to Siege"/>
+		<Server Code="33" MoveAble="0" MapNumber="31" DestServerCode="34" Name="Arca to Siege"/>
+		<Server Code="33" MoveAble="0" MapNumber="34" DestServerCode="34" Name="Arca to Siege"/>
+		<Server Code="33" MoveAble="0" MapNumber="41" DestServerCode="34" Name="Arca to Siege"/>
+		<Server Code="33" MoveAble="0" MapNumber="42" DestServerCode="34" Name="Arca to Siege"/>
+		<Server Code="33" MoveAble="0" MapNumber="79" DestServerCode="32" Name="Arca to Market"/>
+		<Server Code="33" MoveAble="1" MapNumber="92" DestServerCode="-1" Name="Stay on Arca"/>
+		<Server Code="33" MoveAble="1" MapNumber="96" DestServerCode="-1" Name="Stay on Arca"/>
+		<Server Code="33" MoveAble="0" MapNumber="114" DestServerCode="35" Name="Arca to Instance"/>
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+		<Server Code="34" MoveAble="1" MapNumber="30" DestServerCode="-1" Name="Stay on Siege"/>
+		<Server Code="34" MoveAble="1" MapNumber="34" DestServerCode="-1" Name="Stay on Siege"/>
+		<Server Code="34" MoveAble="1" MapNumber="31" DestServerCode="-1" Name="Stay on Siege"/>
+		<Server Code="34" MoveAble="1" MapNumber="41" DestServerCode="-1" Name="Stay on Siege"/>
+		<Server Code="34" MoveAble="1" MapNumber="42" DestServerCode="-1" Name="Stay on Siege"/>
+		<Server Code="34" MoveAble="0" MapNumber="79" DestServerCode="32" Name="Siege to Market"/>
+		<Server Code="34" MoveAble="0" MapNumber="92" DestServerCode="33" Name="Siege to Arca"/>
+		<Server Code="34" MoveAble="0" MapNumber="96" DestServerCode="33" Name="Siege to Arca"/>
+		<Server Code="34" MoveAble="0" MapNumber="114" DestServerCode="35" Name="Siege to Instance"/>
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+		<Server Code="35" MoveAble="0" MapNumber="30" DestServerCode="-1" Name="Instance to Siege"/>
+		<Server Code="35" MoveAble="0" MapNumber="34" DestServerCode="-1" Name="Instance to Siege"/>
+		<Server Code="35" MoveAble="0" MapNumber="31" DestServerCode="-1" Name="Instance to Siege"/>
+		<Server Code="35" MoveAble="0" MapNumber="41" DestServerCode="-1" Name="Instance to Siege"/>
+		<Server Code="35" MoveAble="0" MapNumber="42" DestServerCode="-1" Name="Instance to Siege"/>
+		<Server Code="35" MoveAble="0" MapNumber="79" DestServerCode="32" Name="Instance to Market"/>
+		<Server Code="35" MoveAble="0" MapNumber="92" DestServerCode="33" Name="Instance to Arca"/>
+		<Server Code="35" MoveAble="0" MapNumber="96" DestServerCode="33" Name="Instance to Arca"/>
+		<Server Code="35" MoveAble="1" MapNumber="114" DestServerCode="35" Name="Stay on Instance"/>
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+		<Server Code="36" MoveAble="0" MapNumber="30" DestServerCode="34" Name="Market to Siege"/>
+		<Server Code="36" MoveAble="0" MapNumber="34" DestServerCode="34" Name="Market to Siege"/>
+		<Server Code="36" MoveAble="0" MapNumber="31" DestServerCode="34" Name="Market to Siege"/>
+		<Server Code="36" MoveAble="0" MapNumber="41" DestServerCode="34" Name="Market to Siege"/>
+		<Server Code="36" MoveAble="0" MapNumber="42" DestServerCode="34" Name="Market to Siege"/>
+		<Server Code="36" MoveAble="1" MapNumber="79" DestServerCode="-1" Name="Stay on Market"/>
+		<Server Code="36" MoveAble="0" MapNumber="92" DestServerCode="33" Name="Market to Arca"/>
+		<Server Code="36" MoveAble="0" MapNumber="96" DestServerCode="33" Name="Market to Arca"/>
+		<Server Code="36" MoveAble="0" MapNumber="114" DestServerCode="35" Name="Market to Instance"/>	
+
+
+
+		
+		<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+		<!-- Gunbi Test S20  GAME SERVERS 20 to 40 -->
+		<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+		
+
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+		<Server Code="480" MoveAble="0" MapNumber="30" DestServerCode="-1" Name="Stay on BattleCore (Move Disabled)"/>
+		<Server Code="480" MoveAble="0" MapNumber="34" DestServerCode="-1" Name="Stay on BattleCore (Move Disabled)"/>
+		<Server Code="480" MoveAble="0" MapNumber="31" DestServerCode="-1" Name="Stay on BattleCore (Move Disabled)"/>
+		<Server Code="480" MoveAble="0" MapNumber="41" DestServerCode="-1" Name="Stay on BattleCore (Move Disabled)"/>
+		<Server Code="480" MoveAble="0" MapNumber="42" DestServerCode="-1" Name="Stay on BattleCore (Move Disabled)"/>
+		<Server Code="480" MoveAble="1" MapNumber="79" DestServerCode="-1" Name="Stay on BattleCore (Move Enabled)"/>
+		<Server Code="480" MoveAble="0" MapNumber="92" DestServerCode="-1" Name="Stay on BattleCore (Move Disabled)"/>
+		<Server Code="480" MoveAble="0" MapNumber="96" DestServerCode="-1" Name="Stay on BattleCore (Move Disabled)"/>
+		<Server Code="480" MoveAble="0" MapNumber="114" DestServerCode="-1" Name="Stay on BattleCore (Move Disabled)"/>
+	</ServerMapping>
+</MapServer>

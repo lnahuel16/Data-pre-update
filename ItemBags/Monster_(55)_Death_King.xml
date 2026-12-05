@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2018 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+//~~ For detailed explanation of the bags system refer to ### Item Bags System Description ###.txt included in \Data\ItemBags\
+-->
+
+<ItemBag>
+<BagConfig Name="Monster_(55)_Death_King" ItemRate="10000" SetItemRate="0" MoneyDrop="1000" IsPentagramForBeginnersDrop="0"  PartyDropRate="0" PartyOneDropOnly="0" PartyShareType="0" BagUseEffect="-1" BagUseRate="10000" />
+    <SummonBook Enable="0" DropRate="0" ItemCat="0" ItemIndex="0" />
+    <AddCoin PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  Enable="1" CoinType="1" CoinValue="50" />
+    <Ruud PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  GainRate="0" MinValue="1" MaxValue="10" />
+
+    <DropSection UseMode="-1" DisplayName="Section 1"> <DropAllow DW="1" DK="1" ELF="1" MG="1" DL="1" SU="1" RF="1" GL="1" RW="1" SLA="1" GC="1" LW="1" LM="1" IK="1" AC="1" CR="1" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+	<Drop Rate="10000" Type="1" Count="3"> 
+        <Item Cat="13" Index="8" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Ring of Ice -->
+        <Item Cat="13" Index="9" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Ring of Poison -->
+        <Item Cat="13" Index="21" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Ring of Fire -->
+        <Item Cat="13" Index="22" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Ring of Earth -->
+        <Item Cat="13" Index="23" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Ring of Wind -->
+        <Item Cat="13" Index="24" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Ring of Magic -->
+        <Item Cat="13" Index="12" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Pendant of Lightning -->
+        <Item Cat="13" Index="13" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Pendant of Fire -->
+        <Item Cat="13" Index="25" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Pendant of Ice -->
+        <Item Cat="13" Index="26" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Pendant of Wind -->
+        <Item Cat="13" Index="27" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Pendant of Water -->
+        <Item Cat="13" Index="28" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Pendant of Ability -->      
+    </Drop>
+</DropAllow> </DropSection>
+</ItemBag>

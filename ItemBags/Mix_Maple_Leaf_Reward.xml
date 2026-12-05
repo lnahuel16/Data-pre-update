@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2019 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+//~~ For detailed explanation of the bags system refer to ### Item Bags System Description ###.txt included in \Data\ItemBags\
+-->
+
+<ItemBag>
+<BagConfig Name="Mix_Maple_Leaf_Reward" ItemRate="10000" SetItemRate="0" SetItemCount="1" MasterySetItemInclude="0"  MoneyDrop="100000" IsPentagramForBeginnersDrop="0"  PartyDropRate="0" PartyOneDropOnly="0" PartyShareType="0" BagUseEffect="-1" BagUseType="0" GCStorageType="0" GCRewardType="0" BagUseRate="10000" />
+<SummonBook Enable="0" DropRate="0" ItemCat="0" ItemIndex="0" />
+<AddCoin PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  Enable="0" CoinType="0" CoinValue="0" />
+<Ruud PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  GainRate="0" MinValue="1" MaxValue="10" />
+
+<DropSection UseMode="-1" DisplayName="Section 1"> <DropAllow DW="1" DK="1" ELF="1" MG="1" DL="1" SU="1" RF="1" GL="1" RW="1" SLA="1" GC="1" LW="1" LM="1" IK="1" AC="1" CR="1" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+	<Drop Rate="1700" Type="0" Count="1">
+            <!-- Guardian Enhanced Stone -->
+			<Item Cat="14" Index="467" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            <!-- Artifact Enchantment Stone -->
+            <Item Cat="20" Index="94" Durability="30" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            <!-- Lapidary Stone -->
+            <Item Cat="13" Index="510" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />            
+            <!-- Ability Enhancement Stone -->
+            <Item Cat="20" Index="239" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            <!-- Wing Core Reinforcement Stone -->
+            <Item Cat="20" Index="161" Durability="30" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+	</Drop>
+    <Drop Rate="400" Type="0" Count="1">
+            <!-- Elite Guardian Enhanced Stone -->
+            <Item Cat="14" Index="468" Durability="25" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+	</Drop>
+    <Drop Rate="1400" Type="0" Count="1">
+            <!-- Spider Artifact Fragment -->
+            <Item Cat="20" Index="95" Durability="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+	</Drop>
+    <Drop Rate="2900" Type="0" Count="1">
+            <!--Mastery Box(Greater)-->
+			<Item Cat="14" Index="284" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="0" SocketCount="3" ElementalItem="0" />
+	</Drop>
+    <Drop Rate="2000" Type="0" Count="1">
+            <!--Uriel's Feather-->					
+            <Item Cat="20" Index="158" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+	</Drop>
+    <Drop Rate="1600" Type="0" Count="1">
+            <!--Ability Crystal-->					
+            <Item Cat="20" Index="164" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+	</Drop>
+</DropAllow> </DropSection>
+</ItemBag>

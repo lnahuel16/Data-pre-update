@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2021 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+<HarmonySystem>
+	<Type ID="0" Description="Physical">
+		<Option Index="1" RandomWeight="40" RangeVal1="60" RangeVal2="60" RangeVal3="290" MaxVal="300" DisplayType="1" Name="Strength Stat Increase" />
+		<Option Index="2" RandomWeight="40" RangeVal1="60" RangeVal2="60" RangeVal3="290" MaxVal="300" DisplayType="1" Name="Agility Stat Increase" />
+		<Option Index="3" RandomWeight="40" RangeVal1="60" RangeVal2="60" RangeVal3="290" MaxVal="300" DisplayType="1" Name="Energy Stat Increase" />
+		<!-- <Option Index="4" RandomWeight="30" RangeVal1="179" RangeVal2="179" RangeVal3="499" MaxVal="500" DisplayType="1" Name="Attack Success Rate Increase" /> -->
+		<Option Index="5" RandomWeight="30" RangeVal1="80" RangeVal2="80" RangeVal3="390" MaxVal="400" DisplayType="1" Name="Attack Power Increase" />
+		<Option Index="6" RandomWeight="20" RangeVal1="80" RangeVal2="80" RangeVal3="390" MaxVal="400" DisplayType="1" Name="Critical Damage Increase" />
+		<Option Index="7" RandomWeight="20" RangeVal1="80" RangeVal2="80" RangeVal3="390" MaxVal="400" DisplayType="1" Name="Excellent Damage Increase" />
+		<Option Index="8" RandomWeight="20" RangeVal1="70" RangeVal2="70" RangeVal3="340" MaxVal="350" DisplayType="1" Name="Skill Attack Power Increase" />
+		<!-- <Option Index="9" RandomWeight="10" RangeVal1="60" RangeVal2="60" RangeVal3="290" MaxVal="300" DisplayType="1" Name="Item Durability Increase" /> -->
+		<!-- <Option Index="10" RandomWeight="10" RangeVal1="2" RangeVal2="2" RangeVal3="9" MaxVal="10" DisplayType="2" Name="SD Reduction Rate Increase" /> -->
+		<Option Index="11" RandomWeight="10" RangeVal1="90" RangeVal2="90" RangeVal3="440" MaxVal="450" DisplayType="1" Name="5% of Mana Converted to Attack" />
+	</Type>
+	<Type ID="1" Description="Magical">
+		<Option Index="1" RandomWeight="40" RangeVal1="60" RangeVal2="60" RangeVal3="290" MaxVal="300" DisplayType="1" Name="Strength Stat Increase" />
+		<Option Index="2" RandomWeight="40" RangeVal1="60" RangeVal2="60" RangeVal3="290" MaxVal="300" DisplayType="1" Name="Agility Stat Increase" />
+		<Option Index="3" RandomWeight="40" RangeVal1="60" RangeVal2="60" RangeVal3="290" MaxVal="300" DisplayType="1" Name="Energy Stat Increase" />
+		<!-- <Option Index="4" RandomWeight="30" RangeVal1="179" RangeVal2="179" RangeVal3="499" MaxVal="500" DisplayType="1" Name="Attack Success Rate Increase" /> -->
+		<Option Index="5" RandomWeight="30" RangeVal1="190" RangeVal2="190" RangeVal3="790" MaxVal="800" DisplayType="1" Name="Wizardry Attack Power Increase" />
+		<Option Index="6" RandomWeight="20" RangeVal1="80" RangeVal2="80" RangeVal3="390" MaxVal="400" DisplayType="1" Name="Critical Damage Increase" />
+		<Option Index="7" RandomWeight="20" RangeVal1="80" RangeVal2="80" RangeVal3="390" MaxVal="400" DisplayType="1" Name="Excellent Damage Increase" />
+		<Option Index="8" RandomWeight="20" RangeVal1="70" RangeVal2="70" RangeVal3="340" MaxVal="350" DisplayType="1" Name="Skill Attack Power Increase" />
+		<!-- <Option Index="9" RandomWeight="10" RangeVal1="60" RangeVal2="60" RangeVal3="290" MaxVal="300" DisplayType="1" Name="Item Durability Increase" /> -->
+		<!-- <Option Index="10" RandomWeight="10" RangeVal1="2" RangeVal2="2" RangeVal3="9" MaxVal="10" DisplayType="2" Name="SD Reduction Rate Increase" /> -->
+		<Option Index="11" RandomWeight="10" RangeVal1="200" RangeVal2="200" RangeVal3="840" MaxVal="850" DisplayType="1" Name="5% of Mana Converted to Magic Attack Power" />
+	</Type>
+	<Type ID="2" Description="Defensive">
+		<Option Index="1" RandomWeight="40" RangeVal1="20" RangeVal2="20" RangeVal3="90" MaxVal="100" DisplayType="1" Name="Vitality Stat Increase" />
+		<Option Index="2" RandomWeight="40" RangeVal1="100" RangeVal2="100" RangeVal3="490" MaxVal="500" DisplayType="1" Name="Defense Increase" />
+		<!-- <Option Index="4" RandomWeight="40" RangeVal1="270" RangeVal2="270" RangeVal3="990" MaxVal="1000" DisplayType="1" Name="Maximum AG Increase" /> -->
+		<Option Index="5" RandomWeight="30" RangeVal1="270" RangeVal2="270" RangeVal3="990" MaxVal="1000" DisplayType="1" Name="Maximum HP Increase" />
+		<!-- <Option Index="6" RandomWeight="30" RangeVal1="270" RangeVal2="270" RangeVal3="990" MaxVal="1000" DisplayType="1" Name="Maximum MP Increase" /> -->
+		<Option Index="7" RandomWeight="20" RangeVal1="2" RangeVal2="2" RangeVal3="9" MaxVal="10" DisplayType="1" Name="Automatic Life Recovery Increase" />
+		<!-- <Option Index="8" RandomWeight="20" RangeVal1="2" RangeVal2="2" RangeVal3="9" MaxVal="10" DisplayType="1" Name="Automatic Mana Increase" /> -->
+		<Option Index="9" RandomWeight="20" RangeVal1="100" RangeVal2="100" RangeVal3="490" MaxVal="500" DisplayType="1" Name="Damage Reduction Increase" />
+		<!-- <Option Index="10" RandomWeight="10" RangeVal1="60" RangeVal2="60" RangeVal3="290" MaxVal="300" DisplayType="1" Name="Item Durability Increase" /> -->
+		<!-- <Option Index="11" RandomWeight="10" RangeVal1="1" RangeVal2="1" RangeVal3="4" MaxVal="5" DisplayType="2" Name="SD Ratio Increase" /> -->
+		<Option Index="13" RandomWeight="10" RangeVal1="310" RangeVal2="310" RangeVal3="1190" MaxVal="1200" DisplayType="1" Name="Convert 10% of Mana to Life" />
+	</Type>
+	<Type ID="3" Description="Books">	
+		<Option Index="1" RandomWeight="40" RangeVal1="60" RangeVal2="60" RangeVal3="290" MaxVal="300" DisplayType="1" Name="Strength Stat Increase" />
+		<Option Index="2" RandomWeight="40" RangeVal1="60" RangeVal2="60" RangeVal3="290" MaxVal="300" DisplayType="1" Name="Agility Stat Increase" />
+		<Option Index="3" RandomWeight="40" RangeVal1="60" RangeVal2="60" RangeVal3="290" MaxVal="300" DisplayType="1" Name="Energy Stat Increase" />
+		<!-- <Option Index="4" RandomWeight="30" RangeVal1="179" RangeVal2="299" RangeVal3="499" MaxVal="500" DisplayType="1" Name="Attack Success Rate Increase" /> -->
+		<Option Index="5" RandomWeight="30" RangeVal1="80" RangeVal2="200" RangeVal3="390" MaxVal="400" DisplayType="1" Name="Curse Damage Increase" />
+		<Option Index="6" RandomWeight="20" RangeVal1="80" RangeVal2="80" RangeVal3="390" MaxVal="400" DisplayType="1" Name="Critical Damage Increase" />
+		<Option Index="7" RandomWeight="20" RangeVal1="80" RangeVal2="80" RangeVal3="390" MaxVal="400" DisplayType="1" Name="Excellent Damage Increase" />
+		<Option Index="8" RandomWeight="20" RangeVal1="70" RangeVal2="70" RangeVal3="340" MaxVal="350" DisplayType="1" Name="Skill Attack Power Increase" />
+		<!-- <Option Index="9" RandomWeight="10" RangeVal1="60" RangeVal2="60" RangeVal3="290" MaxVal="300" DisplayType="1" Name="Item Durability Increase" /> -->
+		<!-- <Option Index="10" RandomWeight="10" RangeVal1="2" RangeVal2="2" RangeVal3="9" MaxVal="10" DisplayType="2" Name="SD Reduction Rate Increase" /> -->
+		<Option Index="11" RandomWeight="10" RangeVal1="90" RangeVal2="220" RangeVal3="440" MaxVal="450" DisplayType="1" Name="Convert 5% of Mana to Curse Damage" />
+	</Type>
+	
+	<Bonus>
+		<Option Level="1" LowerStoneRate="10" HigherStoneRate="50" /> <!-- +10 -->
+		<Option Level="2" LowerStoneRate="10" HigherStoneRate="50" /> <!-- +20 -->
+		<Option Level="3" LowerStoneRate="10" HigherStoneRate="50" /> <!-- +30 -->
+		<Option Level="4" LowerStoneRate="10" HigherStoneRate="50" /> <!-- +40 -->
+		<Option Level="5" LowerStoneRate="10" HigherStoneRate="50" /> <!-- +50 -->
+	</Bonus>
+</HarmonySystem>

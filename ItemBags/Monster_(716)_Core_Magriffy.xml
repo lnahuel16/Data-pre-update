@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010 - 2018 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// STRICTLY NO COMMENTS INSIDE TAGS 
+-->
+<ItemBag>
+	<BagConfig Name="Monster_Core_Magriffy" ItemRate="10000" SetItemRate="0" MoneyDrop="10" BagUseRate="10000"  PartyDropRate="0" PartyOneDropOnly="0" PartyShareType="0" BagUseType="0" GCStorageType="0" GCRewardType="0" BagUseEffect="0" IsPentagramForBeginnersDrop="0" />
+	<AddCoin PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  Enable="1" CoinType="1" CoinValue="175" />
+	<Ruud PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  GainRate="0" MinValue="1500" MaxValue="2500" />
+	<SummonBook Enable="0" DropRate="0" ItemCat="14" ItemIndex="217" />
+	<DropSection UseMode="-1" DisplayName="Section 1"> <DropAllow DW="1" DK="1" ELF="1" MG="1" DL="1" SU="1" RF="1" GL="1" RW="1" SLA="1" GC="1" LW="1" LM="1" IK="1" AC="1" CR="1" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+        
+		<Drop Rate="5000" Type="0" Count="4">			
+			<!--Mastery Reward Chest(2000)-->
+			<Item Cat="14" Index="287" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!--Norrwen's Bloodstring Lyra-->
+			<Item Cat="12" Index="308" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="4" ElementalItem="-1" />
+            
+            <!-- Repen -->
+            <Item Cat="13" Index="327" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+			<!--Pentagram Emblem-->
+			<Item Cat="12" Index="509" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+			<!--Errtel Emblem-->
+			<Item Cat="12" Index="510" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Ice Dragon's Seal -->
+            <Item Cat="14" Index="498" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Ice Dragon's Seal -->
+            <Item Cat="14" Index="498" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+            <!-- Pierce Lion's Seal -->
+            <Item Cat="14" Index="510" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+ 			
+            <!-- Pierce Lion's Seal -->
+            <Item Cat="14" Index="510" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+            <!-- Shining Tail's Seal -->
+            <Item Cat="20" Index="84" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+			<!--Errtel of Radiance-->
+			<Item Cat="12" Index="261" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" />
+            
+			<!--Errtel of Radiance-->
+			<Item Cat="12" Index="261" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" />
+            
+            <!-- Antonia's Sword -->
+            <Item Cat="12" Index="213" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="4" ElementalItem="-1" />
+			
+            <!-- Sealed Stone Shard -->
+            <Item Cat="14" Index="341" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Sealed Stone Shard -->
+            <Item Cat="14" Index="341" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Holyangel Spirit -->
+            <Item Cat="14" Index="389" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Holyangel Spirit -->
+            <Item Cat="14" Index="389" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Darkangel Anvil -->
+            <Item Cat="14" Index="386" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Darkangel Anvil -->
+            <Item Cat="14" Index="386" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Holyangel Anvil -->
+            <Item Cat="14" Index="416" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Holyangel Anvil -->
+            <Item Cat="14" Index="416" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!--Seed Sphere (Water) lvl 7-->
+			<Item Cat="12" Index="318" ItemMinLevel="0" ItemMaxLevel="4" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!--Seed Sphere (Wind) lvl 7-->
+			<Item Cat="12" Index="320" ItemMinLevel="0" ItemMaxLevel="5" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!--Seed Sphere (Earth) lvl 7-->
+			<Item Cat="12" Index="322" ItemMinLevel="0" ItemMaxLevel="3" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+		</Drop>
+		
+		<Drop Rate="5000" Type="0" Count="4">			
+			<!--Mastery Reward Chest(2000)-->
+			<Item Cat="14" Index="287" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Antonia's Sword -->
+            <Item Cat="12" Index="213" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="4" ElementalItem="" />
+            
+            <!-- Griff -->
+            <Item Cat="16" Index="331" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+            
+            <!-- Pawn -->
+            <Item Cat="16" Index="329" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+			<!--Pentagram Emblem-->
+			<Item Cat="12" Index="509" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+			<!--Errtel Emblem-->
+			<Item Cat="12" Index="510" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+			<!--Errtel of Radiance-->
+			<Item Cat="12" Index="261" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" /> 
+            
+			<!--Errtel of Radiance-->
+			<Item Cat="12" Index="261" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" /> 
+            
+            <!-- Ancestral Frame -->
+            <Item Cat="14" Index="458" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Ancestral Frame -->
+            <Item Cat="14" Index="458" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Glory of Honor -->
+            <Item Cat="14" Index="497" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Glory of Honor -->
+            <Item Cat="14" Index="497" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Blood Crafting Frame -->
+            <Item Cat="20" Index="77" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Sealed Stone Shard -->
+            <Item Cat="14" Index="341" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Sealed Stone Shard -->
+            <Item Cat="14" Index="341" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Holyangel Spirit -->
+            <Item Cat="14" Index="389" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Holyangel Spirit -->
+            <Item Cat="14" Index="389" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Darkangel Anvil -->
+            <Item Cat="14" Index="386" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Darkangel Anvil -->
+            <Item Cat="14" Index="386" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Holyangel Anvil -->
+            <Item Cat="14" Index="416" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Holyangel Anvil -->
+            <Item Cat="14" Index="416" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!--Seed Sphere (Water) lvl 7-->
+			<Item Cat="12" Index="318" ItemMinLevel="0" ItemMaxLevel="4" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!--Seed Sphere (Wind) lvl 7-->
+			<Item Cat="12" Index="320" ItemMinLevel="0" ItemMaxLevel="5" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!--Seed Sphere (Earth) lvl 7-->
+			<Item Cat="12" Index="322" ItemMinLevel="0" ItemMaxLevel="3" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />  
+			
+            <!--Norrwen's Bloodstring Lyra-->
+			<Item Cat="12" Index="308" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="4" ElementalItem="-1" />			
+		</Drop>
+		
+		
+	</DropAllow> </DropSection>
+</ItemBag>

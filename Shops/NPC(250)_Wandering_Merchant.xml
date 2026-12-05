@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010 - 2018 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+<Shop> <Tab Id="1">
+</Tab> 	<Tab Id="2"> 		<!-- Insert shop data here --> 	</Tab> 	<Tab Id="3"> 		<!-- Insert shop data here --> 	</Tab> 	<Tab Id="4"> 		<!-- Insert shop data here --> 	</Tab> 	<Tab Id="5"> 		<!-- Insert shop data here --> 	</Tab> </Shop>

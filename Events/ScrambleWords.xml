@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2019 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### ScrambleWords::Event ###
+//	Enable: Activate or deactivates the event, 0/1
+//	MaxRounds: Maximum number of round per level
+//	TimeToStartMinutes: Notify time befoe event starts, minutes
+//	MaxEventTimeMinutes: Maximum event time in case of inactivity, minutes
+//	DifficultyLevelUp: Number of rounds to advance to next level
+//	NotifyWinner: Displays a message about round winner
+//
+// ### ScrambleWords::ChatMessage ###
+//	Enable: If enabled the words typed by the player participating the event will be visible in general chat by all players
+//	Red: Color Code (R)
+//	Green: Color Code (G)
+//	Blue: Color Code (B)
+//
+// ### ScrambleWords::DifficultyLevelReward::Difficulty ###
+//	Level: Difficulty level:
+//		~ 1: Backward spelling
+//		~ 2: Mixed letters
+//
+//	ItemCat: Reward item category
+//	ItemIndex: Reward item index
+//	Itemlevel: Reward item level
+//	ItemDurability: Reward item durability
+//
+// ### ScrambleWords::Schedule::Start ###
+//	Hour: Event start hour, 0-23
+//	Minute: Event start minute, 0-59
+//
+// ### ScrambleWords::WordsList::Difficulty ###
+//	Level: Difficulty level reference
+//
+// ### ScrambleWords::WordsList::Difficulty::Word ###
+//	Data: A word to guess, no spaces or special characters for now
+//	Hint: A hint that will be displayed for linked word
+//
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ For answer command check Commands.ini: /scramble <word>
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+<ScrambleWords>
+	<Event Enable="1" TimeToStartMinutes="1" MaxEventTimeMinutes="15" NotifyWinner="1" />
+	<ChatMessage Enable="1" Red="102" Green="255" Blue="102" />
+	
+	<Schedule>
+		<Start Hour="03" Minute="0" />
+		<Start Hour="07" Minute="0" />
+		<Start Hour="11" Minute="0" />
+		<Start Hour="15" Minute="0" />
+		<Start Hour="19" Minute="0" />
+		<Start Hour="23" Minute="0" />
+	</Schedule>
+
+	<WordsList>
+	<Difficulty RoundsCount="4" ScrambleType="0" ItemBagID="400">
+			<Word Data="Montana" Hint="Esta escrita al reves" />
+			<Word Data="Oceano" Hint="Esta escrita al reves" />
+			<Word Data="Planeta" Hint="Esta escrita al reves" />
+			<Word Data="Cometa" Hint="Esta escrita al reves" />
+			<Word Data="Asteroide" Hint="Esta escrita al reves" />
+			<Word Data="Selva" Hint="Esta escrita al reves" />
+			<Word Data="Desierto" Hint="Esta escrita al reves" />
+			<Word Data="Volcan" Hint="Esta escrita al reves" />
+			<Word Data="Islote" Hint="Esta escrita al reves" />
+			<Word Data="Rio" Hint="Esta escrita al reves" />
+			<Word Data="Delta" Hint="Esta escrita al reves" />
+			<Word Data="Bosque" Hint="Esta escrita al reves" />
+			<Word Data="Nube" Hint="Esta escrita al reves" />
+			<Word Data="Lluvia" Hint="Esta escrita al reves" />
+			<Word Data="Granizo" Hint="Esta escrita al reves" />
+			<Word Data="Tormenta" Hint="Esta escrita al reves" />
+			<Word Data="Viento" Hint="Esta escrita al reves" />
+			<Word Data="Eclipse" Hint="Esta escrita al reves" />
+			<Word Data="Aurora" Hint="Esta escrita al reves" />
+			<Word Data="Bruma" Hint="Esta escrita al reves" />
+			<Word Data="Roca" Hint="Esta escrita al reves" />
+			<Word Data="Arena" Hint="Esta escrita al reves" />
+			<Word Data="Coral" Hint="Esta escrita al reves" />
+			<Word Data="Perla" Hint="Esta escrita al reves" />
+			<Word Data="Fosil" Hint="Esta escrita al reves" />
+			<Word Data="Atomo" Hint="Esta escrita al reves" />
+			<Word Data="Celula" Hint="Esta escrita al reves" />
+			<Word Data="Tejido" Hint="Esta escrita al reves" />
+			<Word Data="Organo" Hint="Esta escrita al reves" />
+			<Word Data="Sistema" Hint="Esta escrita al reves" />
+			<Word Data="Energia" Hint="Esta escrita al reves" />
+			<Word Data="Materia" Hint="Esta escrita al reves" />
+			<Word Data="Gravedad" Hint="Esta escrita al reves" />
+			<Word Data="Tiempo" Hint="Esta escrita al reves" />
+			<Word Data="Espacio" Hint="Esta escrita al reves" />
+			<Word Data="Historia" Hint="Esta escrita al reves" />
+			<Word Data="Imperio" Hint="Esta escrita al reves" />
+			<Word Data="Republica" Hint="Esta escrita al reves" />
+			<Word Data="Civilizacion" Hint="Esta escrita al reves" />
+			<Word Data="Revolucion" Hint="Esta escrita al reves" />
+			<Word Data="Mapa" Hint="Esta escrita al reves" />
+			<Word Data="Brujula" Hint="Esta escrita al reves" />
+			<Word Data="Camara" Hint="Esta escrita al reves" />
+			<Word Data="Lente" Hint="Esta escrita al reves" />
+			<Word Data="Sonido" Hint="Esta escrita al reves" />
+			<Word Data="Eco" Hint="Esta escrita al reves" />
+			<Word Data="Ritmo" Hint="Esta escrita al reves" />
+			<Word Data="Melodia" Hint="Esta escrita al reves" />
+			<Word Data="Armonia" Hint="Esta escrita al reves" />
+			<Word Data="Colina" Hint="Esta escrita al reves" />
+			<Word Data="Pradera" Hint="Esta escrita al reves" />
+			<Word Data="Cascada" Hint="Esta escrita al reves" />
+			<Word Data="Arroyo" Hint="Esta escrita al reves" />
+			<Word Data="Estanque" Hint="Esta escrita al reves" />
+			<Word Data="Pantalla" Hint="Esta escrita al reves" />
+			<Word Data="Teclado" Hint="Esta escrita al reves" />
+			<Word Data="Raton" Hint="Esta escrita al reves" />
+			<Word Data="Cuadro" Hint="Esta escrita al reves" />
+			<Word Data="Espejo" Hint="Esta escrita al reves" />
+			<Word Data="Cortina" Hint="Esta escrita al reves" />
+			<Word Data="Balcon" Hint="Esta escrita al reves" />
+			<Word Data="Tejado" Hint="Esta escrita al reves" />
+			<Word Data="Jardin" Hint="Esta escrita al reves" />
+			<Word Data="Huerta" Hint="Esta escrita al reves" />
+			<Word Data="Tren" Hint="Esta escrita al reves" />
+			<Word Data="Avion" Hint="Esta escrita al reves" />
+			<Word Data="Barco" Hint="Esta escrita al reves" />
+			<Word Data="Puerto" Hint="Esta escrita al reves" />
+			<Word Data="Faro" Hint="Esta escrita al reves" />
+			<Word Data="Isla" Hint="Esta escrita al reves" />
+			<Word Data="Valle" Hint="Esta escrita al reves" />
+			<Word Data="Trueno" Hint="Esta escrita al reves" />
+			<Word Data="Relieve" Hint="Esta escrita al reves" />
+			<Word Data="Hoguera" Hint="Esta escrita al reves" />
+			<Word Data="Ceniza" Hint="Esta escrita al reves" />
+			<Word Data="Humo" Hint="Esta escrita al reves" />
+			<Word Data="Cristal" Hint="Esta escrita al reves" />
+			<Word Data="Madera" Hint="Esta escrita al reves" />
+			<Word Data="Hierro" Hint="Esta escrita al reves" />
+			<Word Data="Cobre" Hint="Esta escrita al reves" />
+			<Word Data="Plata" Hint="Esta escrita al reves" />
+			<Word Data="Oro" Hint="Esta escrita al reves" />
+			<Word Data="Bronce" Hint="Esta escrita al reves" />
+			<Word Data="Cuero" Hint="Esta escrita al reves" />
+			<Word Data="Lana" Hint="Esta escrita al reves" />
+			<Word Data="Seda" Hint="Esta escrita al reves" />
+			<Word Data="Algodon" Hint="Esta escrita al reves" />
+			<Word Data="Papel" Hint="Esta escrita al reves" />
+			<Word Data="Tiza" Hint="Esta escrita al reves" />
+			<Word Data="Pincel" Hint="Esta escrita al reves" />
+			<Word Data="Lienzo" Hint="Esta escrita al reves" />
+			<Word Data="Poema" Hint="Esta escrita al reves" />
+			<Word Data="Cuento" Hint="Esta escrita al reves" />
+			<Word Data="Fabula" Hint="Esta escrita al reves" />
+			<Word Data="Teatro" Hint="Esta escrita al reves" />
+			<Word Data="Circo" Hint="Esta escrita al reves" />
+			<Word Data="Juego" Hint="Esta escrita al reves" />
+			<Word Data="Premio" Hint="Esta escrita al reves" />
+			<Word Data="Reto" Hint="Esta escrita al reves" />
+		</Difficulty>
+		<Difficulty RoundsCount="5" ScrambleType="1" ItemBagID="401">
+			<Word Data="Perro" Hint="Animal que ladra" />
+			<Word Data="Gallo" Hint="Canta al amanecer" />
+			<Word Data="Mesa" Hint="Mueble para comer" />
+			<Word Data="Silla" Hint="Sirve para sentarse" />
+			<Word Data="Puerta" Hint="Se abre y se cierra" />
+			<Word Data="Ventana" Hint="Deja pasar la luz" />
+			<Word Data="Llave" Hint="Abre cerraduras" />
+			<Word Data="Martillo" Hint="Herramienta para clavar" />
+			<Word Data="Clavo" Hint="Se golpea con martillo" />
+			<Word Data="Escoba" Hint="Sirve para barrer" />
+			<Word Data="Reloj" Hint="Marca la hora" />
+			<Word Data="Camisa" Hint="Prenda superior" />
+			<Word Data="Zapato" Hint="Se usa en los pies" />
+			<Word Data="Sombrero" Hint="Se usa en la cabeza" />
+			<Word Data="Cuchara" Hint="Sirve para comer sopa" />
+			<Word Data="Plato" Hint="Contiene comida" />
+			<Word Data="Vaso" Hint="Sirve para beber" />
+			<Word Data="Botella" Hint="Guarda liquidos" />
+			<Word Data="Pan" Hint="Alimento basico" />
+			<Word Data="Queso" Hint="Derivado de la leche" />
+			<Word Data="Manzana" Hint="Fruta roja o verde" />
+			<Word Data="Banana" Hint="Fruta amarilla" />
+			<Word Data="Naranja" Hint="Fruta citrica" />
+			<Word Data="Libro" Hint="Tiene paginas" />
+			<Word Data="Lapiz" Hint="Sirve para escribir" />
+			<Word Data="Borrador" Hint="Borra lapiz" />
+			<Word Data="Cuaderno" Hint="Hojas para escribir" />
+			<Word Data="Mochila" Hint="Se lleva en la espalda" />
+			<Word Data="Cama" Hint="Sirve para dormir" />
+			<Word Data="Almohada" Hint="Va bajo la cabeza" />
+			<Word Data="Lampara" Hint="Da luz artificial" />
+			<Word Data="Televisor" Hint="Muestra imagenes" />
+			<Word Data="Radio" Hint="Emite sonido" />
+			<Word Data="Telefono" Hint="Sirve para llamar" />
+			<Word Data="Auto" Hint="Vehiculo comun" />
+			<Word Data="Bicicleta" Hint="Vehiculo con pedales" />
+			<Word Data="Semaforo" Hint="Controla el trafico" />
+			<Word Data="Calle" Hint="Por donde pasan autos" />
+			<Word Data="Puente" Hint="Cruza un rio" />
+			<Word Data="Escalera" Hint="Sirve para subir" />
+			<Word Data="Llanto" Hint="Expresa tristeza" />
+			<Word Data="Risa" Hint="Expresa alegria" />
+			<Word Data="Fuego" Hint="Quema y da calor" />
+			<Word Data="Hielo" Hint="Agua congelada" />
+			<Word Data="Lluvia" Hint="Cae del cielo" />
+			<Word Data="Nube" Hint="Flota en el cielo" />
+			<Word Data="Sol" Hint="Da luz y calor" />
+			<Word Data="Luna" Hint="Se ve de noche" />
+			<Word Data="Estrella" Hint="Brilla en el cielo" />
+			<Word Data="Gallina" Hint="Ave que pone huevos" />
+			<Word Data="Caballo" Hint="Animal que se monta" />
+			<Word Data="Oveja" Hint="Da lana" />
+			<Word Data="Cerdo" Hint="Animal de granja" />
+			<Word Data="Pato" Hint="Nada y camina" />
+			<Word Data="Conejo" Hint="Salta y tiene orejas largas" />
+			<Word Data="Tigre" Hint="Felino con rayas" />
+			<Word Data="Leon" Hint="Rey de la selva" />
+			<Word Data="Mono" Hint="Animal que trepa" />
+			<Word Data="Zorro" Hint="Animal astuto" />
+			<Word Data="Helado" Hint="Postre frio" />
+			<Word Data="Sopa" Hint="Comida liquida caliente" />
+			<Word Data="Arroz" Hint="Grano blanco cocido" />
+			<Word Data="Carne" Hint="Proviene de animales" />
+			<Word Data="Leche" Hint="Liquido blanco nutritivo" />
+			<Word Data="Manteca" Hint="Grasa para cocinar" />
+			<Word Data="Azucar" Hint="Endulza alimentos" />
+			<Word Data="Sal" Hint="Da sabor salado" />
+			<Word Data="Horno" Hint="Sirve para cocinar" />
+			<Word Data="Sarten" Hint="Se usa en la cocina" />
+			<Word Data="Pelota" Hint="Se usa en deportes" />
+			<Word Data="Arco" Hint="Porteria en futbol" />
+			<Word Data="Red" Hint="Atrapa la pelota" />
+			<Word Data="Guante" Hint="Cubre la mano" />
+			<Word Data="Bufanda" Hint="Abriga el cuello" />
+			<Word Data="Abrigo" Hint="Ropa para el frio" />
+			<Word Data="Traje" Hint="Ropa formal" />
+			<Word Data="Anillo" Hint="Va en el dedo" />
+			<Word Data="Collar" Hint="Se usa en el cuello" />
+			<Word Data="Banco" Hint="Sirve para sentarse" />
+			<Word Data="Esponja" Hint="Absorbe agua" />
+			<Word Data="Jabon" Hint="Sirve para lavar" />
+			<Word Data="Toalla" Hint="Seca el cuerpo" />
+			<Word Data="Peine" Hint="Ordena el cabello" />
+			<Word Data="Escritorio" Hint="Mesa para trabajar" />
+			<Word Data="Carpeta" Hint="Guarda hojas" />
+			<Word Data="Sobre" Hint="Guarda cartas" />
+			<Word Data="Sello" Hint="Marca documentos" />
+			<Word Data="Parque" Hint="Lugar con juegos y arboles" />
+			<Word Data="Plaza" Hint="Espacio publico abierto" />
+			<Word Data="Fuente" Hint="Lanza agua decorativa" />
+			<Word Data="Estadio" Hint="Lugar para deportes" />
+			<Word Data="Hospital" Hint="Atienden enfermos" />
+			<Word Data="Escuela" Hint="Lugar para estudiar" />
+			<Word Data="Iglesia" Hint="Lugar religioso" />
+			<Word Data="Museo" Hint="Exhibe objetos antiguos" />
+			<Word Data="Biblioteca" Hint="Lugar con muchos libros" />
+			<Word Data="Mercado" Hint="Se compran alimentos" />
+		</Difficulty>
+	</WordsList>
+</ScrambleWords>

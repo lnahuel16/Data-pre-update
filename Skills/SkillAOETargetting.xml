@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2023 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### SkillAOETargetting::Skill ###
+//	Index: Skill index, only defined by default indexes will work with the system
+//	CastleSiegeDisable: When set to 1 attacking with the skill will not require player targeting during Castle Siege Event, 0/1
+//	ArcaBattleDisable: When set to 1 attacking with the skill will not require player targeting during Arca Battle Event, 0/1
+//
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Only skills defines in the file can work with the system
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+<SkillAOETargetting>
+	<Skill Index="270" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Phoenix Shot" />
+	<Skill Index="739" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dark Phoenix Shot" />
+	<Skill Index="744" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Enhance Phoenix Shot" />
+	<Skill Index="745" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Phoenix Shot Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="43" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Stab" />
+	<Skill Index="336" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Stab Strengthener" />
+	<Skill Index="339" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Stab Proficiency" />
+	<Skill Index="342" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Stab Mastery" />
+	<Skill Index="1071" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Stab Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="237" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Gigantic Storm" />
+	<Skill Index="496" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Gigantic Storm Proficiency" />
+	<Skill Index="1087" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Gigantic Storm Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="288" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Scythe" />
+	<Skill Index="1155" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Scythe Enhancement Skill" />
+	<Skill Index="2060" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Scythe of Fury" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="223" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Explosion" />
+	<Skill Index="774" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Explosion Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="224" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Requiem" />
+	<Skill Index="775" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Requiem Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="225" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Pollution" />
+	<Skill Index="776" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Pollution Strengthener" />
+	<Skill Index="777" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Pollution Strengthener" />
+	<Skill Index="778" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Pollution Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="230" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Lightning Shock" />
+	<Skill Index="456" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Lightning Shock Strengthener" />
+	<Skill Index="1103" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Lightning Shock Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="282" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Spirit Hook" />
+	<Skill Index="1147" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Spirit Hook Enhancement Skill" />
+	<Skill Index="2063" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Spirit Hook of Saturation" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="1127" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Bloodying Hit" />
+	<Skill Index="1131" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Bloodying Hit Damage Enhancement" />
+	<Skill Index="1135" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Bloodying Hit Explosion Infection Effect" />
+	<Skill Index="1198" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Bloodying Hit Damage Enhancement" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="232" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Strike of Destruction" />
+	<Skill Index="807" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Strike of Destruction Strengthener" />
+	<Skill Index="340" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Strike of Destruction Proficiency" />
+	<Skill Index="343" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Strike of Destruction Mastery" />
+	<Skill Index="809" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Strike of Destruction Mastery" />
+	<Skill Index="1202" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Strike of Destruction Enhancement Skill" />
+	<Skill Index="2043" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Destruction of Gale" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="225" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Pollution" />
+	<Skill Index="776" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Pollution Strengthener" />
+	<Skill Index="777" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Pollution Strengthener" />
+	<Skill Index="778" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Pollution Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="260" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Killing Blow" />
+	<Skill Index="551" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Killing Blow Strengthener" />
+	<Skill Index="554" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Killing Blow Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="261" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Beast Uppercut" />
+	<Skill Index="552" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Beast Uppercut Strengthener" />
+	<Skill Index="555" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Beast Uppercut Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="262" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Chain Drive" />
+	<Skill Index="558" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Chain Drive Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="264" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dragon Roar" />
+	<Skill Index="560" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dragon Roar Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="265" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dragon Slayer" />
+	<Skill Index="564" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dragon Slayer Strengthener" />
+	<Skill Index="566" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dragon Slayer Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="38" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Decay" />
+	<Skill Index="387" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Decay Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="215" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Chain Lightning" />
+	<Skill Index="455" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Chain Lightning Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="214" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Drain Life" />
+	<Skill Index="458" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Drain Life Strengthener" />/>
+	<Skill Index="462" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Drain Life Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="223" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Explosion" />
+	<Skill Index="774" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Explosion Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="224" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Requiem" />
+	<Skill Index="775" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Requiem Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="235" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Multi-Shot" />
+	<Skill Index="411" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Multi-Shot Strengthener" />
+	<Skill Index="431" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Multi-Shot Mastery" />
+	<Skill Index="1083" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Multi-Shot Enhancement" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="24" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Triple-Shot" />
+	<Skill Index="414" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Triple-Shot Strengthener" />
+	<Skill Index="418" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Triple-Shot Mastery" />
+	<Skill Index="1081" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Triple-Shot Enhancement" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="52" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Penetration" />
+	<Skill Index="416" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Penetration Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="283" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Magic Arrow" />
+	<Skill Index="748" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Magic Arrow Strengthener" />
+	<Skill Index="749" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Magic Arrow Mastery" />
+	<Skill Index="1148" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Magic Arrow Enhancement" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="284" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Plasma Ball" />
+	<Skill Index="750" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Plasma Ball Strengthener" />
+	<Skill Index="751" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Plasma Ball Mastery" />
+	<Skill Index="1149" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Plasma Ball Enhancement" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="285" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Lightning Storm" />
+	<Skill Index="1150" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Lightning Storm Enhancement" />
+	<Skill Index="2068" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Lightning Storm of Gale" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="5" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Flame" />
+	<Skill Index="378" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Flame Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="10" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Hellfire" />
+	<Skill Index="388" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Hellfire Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="39" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ice Storm" />
+	<Skill Index="391" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ice Storm Strengthener" />
+	<Skill Index="393" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ice Storm Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="40" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Nova" />
+	<Skill Index="392" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Nova Strengthener" />
+	<Skill Index="395" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Nova Cast Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="8" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Twister" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="12" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Aqua Beam" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="9" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Evil Spirit" />
+	<Skill Index="385" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Evil Spirit Strengthener" />
+	<Skill Index="487" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Evil Spirit Strengthener" />
+	<Skill Index="1078" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Evil Spirit Enhancement Skill" />
+	<Skill Index="1088" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Evil Spirit Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="14" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Inferno" />
+	<Skill Index="381" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Inferno Strengthener" />
+	<Skill Index="486" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Inferno Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="725" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Meteor Storm" />
+	<Skill Index="1076" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Meteor Storm Enhancement Skill" />
+	<Skill Index="2037" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Meteor Storm of Gale" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="724" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Meteor Strike" />
+	<Skill Index="734" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Meteor Strike" />
+	<Skill Index="1075" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Meteor Strike Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="41" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Twisting Slash" />
+	<Skill Index="330" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Twisting Slash Strengthener" />
+	<Skill Index="481" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Twisting Slash Strengthener" />
+	<Skill Index="811" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Tornado Strengthener" />
+	<Skill Index="332" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Twisting Slash Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="42" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Anger Blow Strike" />
+	<Skill Index="331" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Anger Blow Strengthener" />
+	<Skill Index="812" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Anger Blow Strengthener" />
+	<Skill Index="333" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Anger Blow Mastery" />
+	<Skill Index="1069" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Anger Blow Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="238" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Chaotic Diseier" />
+	<Skill Index="523" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Chaotic Diseier Strengthener" />
+	<Skill Index="1098" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Chaotic Diseier Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2095" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Spirit Blast" />
+	<Skill Index="911" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Spirit Blast Strengthener" />
+	<Skill Index="1240" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Spirit Blast Enhancement Skill" />
+	<Skill Index="2096" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Spirit Blast of Anger" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="78" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Scream" />
+	<Skill Index="518" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Scream Strengthener" />
+	<Skill Index="520" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Scream Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2012" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Chaos Blade" />
+	<Skill Index="2017" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Chaos Blade Magic Explosion" />
+	<Skill Index="1214" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Chaos Blade Enhancement Skill" />
+	<Skill Index="2049" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Chaos Blade of Saturation" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="732" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Blood" />
+	<Skill Index="2018" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Blood Magic Explosion" />
+	<Skill Index="1094" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Blood Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="731" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ice Blood" />
+	<Skill Index="2019" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ice Blood Magic Explosion" />
+	<Skill Index="1095" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ice Blood Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="55" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Slash" />
+	<Skill Index="490" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Slash Strengthener" />
+	<Skill Index="493" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Slash Mastery" />
+	<Skill Index="1092" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Slash Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="236" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Flame Strike" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="279" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Breche" />
+	<Skill Index="696" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Breche Strengthener" />
+	<Skill Index="698" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Breche Mastery" />
+	<Skill Index="1118" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Breche Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2085" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Wild Breath" />
+	<Skill Index="896" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Wild Breath Strengthener" />
+	<Skill Index="1236" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Wild Breath Enhancement Skill" />
+	<Skill Index="2089" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Wild Breath of Gale" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2036" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Oversting" />
+	<Skill Index="894" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Oversting Strengthener" />
+	<Skill Index="1235" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Oversting Enhancement Skill" />
+	<Skill Index="2065" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Oversting of Gale" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="274" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Magic Pin" />
+	<Skill Index="281" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Magic Pin Explosion" />
+	<Skill Index="692" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Magic Pin Strengthener" />
+	<Skill Index="695" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Magic Pin Mastery" />
+	<Skill Index="1117" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Magic Pin Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="277" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Shining Peak" />
+	<Skill Index="699" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Shining Peak Strengthener" />
+	<Skill Index="1119" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Shining Peak Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="271" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Spin Step" />
+	<Skill Index="687" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Spin Step Strengthener" />
+	<Skill Index="690" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Spin Step Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="276" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Harsh Strike" />
+	<Skill Index="688" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Harsh Strike Strengthener" />
+	<Skill Index="691" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Harsh Strike Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="263" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dark Side" />
+	<Skill Index="559" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dark Side Strengthener" />
+	<Skill Index="563" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dark Side Mastery" />
+	<Skill Index="1113" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dark Side Skill Enhancement" />
+	<Skill Index="2061" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dark Side of Saturation" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2013" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Havok Spear" />
+	<Skill Index="1215" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Havok Spear Enhancement Skill" />
+	<Skill Index="2051" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Havok Spear of Wrath" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="241" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Shining Bird" />
+	<Skill Index="843" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Shining Bird Strengthener" />
+	<Skill Index="844" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Shining Bird Mastery" />
+	<Skill Index="1220" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Shining Bird Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="242" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dragon Violent" />
+	<Skill Index="846" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dragon Violent Strengthener" />
+	<Skill Index="847" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dragon Violent Mastery" />
+	<Skill Index="1221" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dragon Violent Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="243" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Spear Storm" />
+	<Skill Index="1216" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Spear Storm Enhancement Skill" />
+	<Skill Index="2080" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Spear Storm of Saturation" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="245" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Marvel Burst" />
+	<Skill Index="848" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Marvel Burst Strengthener" />
+	<Skill Index="849" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Marvel Burst Mastery" />
+	<Skill Index="1217" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Marvel Burst Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="246" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Unleash Marvel" />
+	<Skill Index="855" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Unleash Marvel Strengthener" />
+	<Skill Index="856" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Unleash Marvel Mastery" />
+	<Skill Index="1218" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Unleash Marvel Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="247" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ultimate Force" />
+	<Skill Index="1219" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ultimate Force Enhancement Skill" />
+	<Skill Index="2076" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ultimate Storm of Saturation" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2023" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Raining Arrow" />
+	<Skill Index="1222" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Raining Arrow Enhancement Skill" />
+	<Skill Index="2044" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Raining Arrow of Saturation" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="727" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Focus Shot" />
+	<Skill Index="1085" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Focus Shot Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="292" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Sword Inertia" />
+	<Skill Index="779" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Sword Inertia Strengthener" />
+	<Skill Index="780" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Sword Inertia Mastery" />
+	<Skill Index="1158" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Sword Inertia Enhancement" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="293" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Bat Flock" />
+	<Skill Index="781" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Bat Flock Strengthener" />
+	<Skill Index="782" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Bat Flock Mastery" />
+	<Skill Index="1159" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Bat Flock Skill Enhancement" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="294" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Pierce Attack" />
+	<Skill Index="1160" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Pierce Attack Enhancement Skill" />
+	<Skill Index="2071" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Pierce Attack of Saturation" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2002" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ice Break" />
+	<Skill Index="823" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ice Break Strengthener" />
+	<Skill Index="824" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ice Break Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2004" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Fire" />
+	<Skill Index="825" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Fire Strengthener" />
+	<Skill Index="826" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Fire Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2006" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Ice" />
+	<Skill Index="835" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Ice Strengthener" />
+	<Skill Index="836" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Death Ice Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2003" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ice Blast" />
+	<Skill Index="1212" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Ice Blast Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2005" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Bursting Flare" />
+	<Skill Index="1213" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Busting Flare Enhancement Skill" />
+	<Skill Index="2073" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Busting Flare of Gale" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="344" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Blood Storm" />
+	<Skill Index="346" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Blood Storm Strengthener"  />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="65" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Electric Spark" />
+	<Skill Index="519" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Electric Spark Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="820" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dark Plasma Strengthener" />
+	<Skill Index="821" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dark Plasma Proficiency" />
+    <Skill Index="822" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dark Plasma Mastery" />
+    <Skill Index="1211" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dark Plasma Enhancement Skill" />
+    <Skill Index="2001" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dark Plasma" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2030" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Blade Storm" />
+	<Skill Index="881" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Blade Storm Strengthener" />
+	<Skill Index="882" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Blade Storm Mastery" />
+	<Skill Index="1233" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Blade Storm Enhancement Skill" />
+	<Skill Index="2082" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Blade Storm of Saturation" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2030" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Wind Glaive" />
+	<Skill Index="879" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Wind Glaive Strengthener" />
+	<Skill Index="880" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Wind Glaive Mastery" />
+	<Skill Index="1232" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Wind Glaive Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2030" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Charge Slash" />
+	<Skill Index="877" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Charge Slash Strengthener" />
+	<Skill Index="878" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Charge Slash Mastery" />
+	<Skill Index="1231" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Charge Slash Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="723" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Blow" />
+	<Skill Index="1072" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Blow Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="1501" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Sword Blow" />
+	<Skill Index="2040" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Sword Blow of Saturation" />
+	<Skill Index="1203" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Sword Blow Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="737" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Wind Soul" />
+	<Skill Index="2054" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Wind Soul of Saturation" />
+	<Skill Index="1099" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Wind Soul Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="61" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Burst" />
+	<Skill Index="508" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Burst Strengthener" />
+	<Skill Index="514" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Burst Mastery" />
+	<Skill Index="1096" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Burst Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2025" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Holy Bolt" />
+	<Skill Index="876" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Holy Bolt Strengthener" />
+	<Skill Index="1223" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Holy Bolt Enhancement Skill" />
+	<Skill Index="2047" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Holy Bolt of Gale" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="733" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dark Blast" />
+	<Skill Index="1089" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Dark Blast Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="730" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Aqua Beast" />
+	<Skill Index="1105" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Aqua Beast Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="729" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Beast" />
+	<Skill Index="1102" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Beast Enhancement Skill" />
+	<Skill Index="2058" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Fire Beast of Saturation" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="726" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Soul Seeker" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2091" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Alchemy: Angel Homunculus " />
+	<Skill Index="900" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Alchemy: Angel Homunculus  Strengthener" />
+	<Skill Index="901" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Alchemy: Angel Homunculus  Mastery" />
+	<Skill Index="1237" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Alchemy: Angel Homunculus Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2092" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Alchemy: Ignition Bomber" />
+	<Skill Index="903" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Alchemy: Ignition Bomber Strengthener" />
+	<Skill Index="904" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Alchemy: Ignition Bomber Mastery" />
+	<Skill Index="1238" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Alchemy: Ignition Bomber Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2093" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Alchemy: Countess Weapon" />
+	<Skill Index="879" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Alchemy: Countess Weapon Strengthener" />
+	<Skill Index="880" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Alchemy: Countess Weapon Mastery" />
+	<Skill Index="1239" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Alchemy: Countess Weapon Enhancement Skill" />
+	<Skill Index="2094" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Alchemy: Fiery Countess Weapon" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2101" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Runic Spear" />
+	<Skill Index="916" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Runic Spear Strengthener" />
+	<Skill Index="1504" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Runic Spear Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2102" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Rune Phrase" />
+	<Skill Index="2103" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Rune Phrase of Saturation" />
+	<Skill Index="1505" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Rune Phrase Enhancement Skill" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2105" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Divine Fall" />
+	<Skill Index="1506" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Divine Fall Enhancement Skill" />
+	<Skill Index="919" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Divine Fall Strengthener" />
+	<Skill Index="920" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Divine Fall Mastery" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2106" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Holly Sweep" />
+	<Skill Index="1507" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Holly Sweep Enhancement Skill" />
+	<Skill Index="921" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Holly Sweep Strengthener" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<Skill Index="2107" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Secred Impact" />
+	<Skill Index="1508" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Secred Impact Enhancement Skill" />
+	<Skill Index="923" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Secred Impact Strengthener" />
+	<Skill Index="2109" CastleSiegeDisable="1" ArcaBattleDisable="1" Name="Sacred Impact of Gale" />	
+</SkillAOETargetting>

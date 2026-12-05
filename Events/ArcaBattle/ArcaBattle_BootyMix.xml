@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2018 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// Arca Battle Combination Rewards Settings
+// If changing RewardSettings section it is necessary to apply changes to \Data\Local\ArcaBattleBootyMix.bmd on Game Client side
+//
+// ### ArcaBattle::RewardSettings::Reward ###
+//	Index: Reward Index, starting from 1, (unique)
+//	MinCount: Minimum reward count
+//	MaxCount: Maximum reward count
+//	BaseRate: Base Success Rate for the Mix
+//	AddRate:  Add Success Rate for the mix
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Changing RewardSettings values requires values update in of Game Client -> ArcaBattleBootyMix.bmd
+//~~ Success Rate formula: BaseRate + (( TrophyOfbattleCount * AddRate ) - RewardItemsCountForCombinationLevel )
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// ### ArcaBattle:::TrophyOfBattleMix::Combination ###
+//	Level (1-10): Defines level of combination
+//
+// ### ArcaBattle:::TrophyOfBattleMix::Combination (1-10)::Item ###
+//	Cat: Category if the reward item, ItemList.xml
+//	Index: Index of the reward item, ItemList.xml
+//	Level: Level of the reward item, 0-15
+//	Durability: Durability of the reward item
+//	Probability: Chance rate for the item
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Probability is n/1000000 but sum of all Probabilities per Combination level must be equal to 1000000
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+<ArcaBattle>
+	<RewardSettings>
+		<Reward Index="1"  MinCount="1"  MaxCount="2"  BaseRate="95" AddRate="5" />
+		<Reward Index="2"  MinCount="3" MaxCount="4"  BaseRate="95" AddRate="5" />
+		<Reward Index="3"  MinCount="5" MaxCount="6"  BaseRate="95" AddRate="5" />
+		<Reward Index="4"  MinCount="7" MaxCount="8"  BaseRate="95" AddRate="5" />
+		<Reward Index="5"  MinCount="9" MaxCount="10"  BaseRate="95" AddRate="5" />
+		<Reward Index="6"  MinCount="11" MaxCount="12"  BaseRate="95" AddRate="5" />
+		<Reward Index="7"  MinCount="13" MaxCount="14"  BaseRate="95" AddRate="5" />
+		<Reward Index="8"  MinCount="15" MaxCount="16"  BaseRate="95" AddRate="5" />
+		<Reward Index="9"  MinCount="17" MaxCount="18"  BaseRate="95" AddRate="5" />
+		<Reward Index="10" MinCount="19" MaxCount="99" BaseRate="95" AddRate="5" />
+	</RewardSettings>
+
+	<TrophyOfBattleMix>
+        <Combination Level="1"> <!-- Seeds lvl 2 -->
+			<Item Cat="12" Index="106" Level="0" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - Increases DMG and Wizardry DMG for every 20 levels -->
+			<Item Cat="12" Index="106" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - Attack speed increase -->
+			<Item Cat="12" Index="106" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - Maximum attack/Wizardry Increase -->
+			<Item Cat="12" Index="106" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - Minimum attack/Wizardry Increase -->
+			<Item Cat="12" Index="106" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - Attack/Wizardry Increase -->
+			<Item Cat="12" Index="106" Level="5" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - AG cost decrease -->
+            
+			<Item Cat="12" Index="107" Level="0" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Block rating increase -->
+			<Item Cat="12" Index="107" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Defense increase -->
+			<Item Cat="12" Index="107" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Shield protection -->
+			<Item Cat="12" Index="107" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reduction -->
+			<Item Cat="12" Index="107" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reflection -->
+            
+			<Item Cat="12" Index="108" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Ice) - Monster destruction for the Life increase  -->
+			<Item Cat="12" Index="108" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Ice) - Monster destruction for the Mana increase  -->
+			<Item Cat="12" Index="108" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Ice) - Skill Attack Increase  -->
+			<Item Cat="12" Index="108" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Ice) - Attack rating increase  -->
+			<Item Cat="12" Index="108" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Ice) - Item durability increase  -->
+            
+			<Item Cat="12" Index="109" Level="1" Durability="0"  Probability="200000" /> <!-- Seed (Wind) - Maximum Life Increase --> 
+			<Item Cat="12" Index="109" Level="1" Durability="0"  Probability="200000" /> <!-- Seed (Wind) - Maximum Life Increase --> 
+			<Item Cat="12" Index="109" Level="1" Durability="0"  Probability="200000" /> <!-- Seed (Wind) - Maximum Life Increase --> 
+			<Item Cat="12" Index="109" Level="1" Durability="0"  Probability="200000" /> <!-- Seed (Wind) - Maximum Life Increase --> 
+			<Item Cat="12" Index="109" Level="1" Durability="0"  Probability="200000" /> <!-- Seed (Wind) - Maximum Life Increase --> 
+			<Item Cat="12" Index="109" Level="1" Durability="0"  Probability="200000" /> <!-- Seed (Wind) - Maximum Life Increase -->
+            
+			<Item Cat="12" Index="110" Level="0" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage Increase -->
+			<Item Cat="12" Index="110" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage rate Increase -->
+			<Item Cat="12" Index="110" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage Increase -->
+			<Item Cat="12" Index="110" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage rate Increase -->
+            
+			<Item Cat="12" Index="111" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Earth) - Critical damage rate Increase -->
+			<Item Cat="12" Index="111" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Earth) - Critical damage rate Increase -->
+			<Item Cat="12" Index="111" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Earth) - Critical damage rate Increase -->
+			<Item Cat="12" Index="111" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Earth) - Critical damage rate Increase -->
+		</Combination>
+
+		<Combination Level="2"> <!-- Seeds lvl 3 -->
+			<Item Cat="12" Index="113" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reduction -->
+			<Item Cat="12" Index="113" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reflection -->
+			<Item Cat="12" Index="115" Level="1" Durability="0"  Probability="200000" /> <!-- Seed (Wind) - Maximum Life Increase -->
+			<Item Cat="12" Index="114" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Ice) - Skill Attack Increase  -->
+			<Item Cat="12" Index="112" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - Attack/Wizardry Increase -->
+			<Item Cat="12" Index="116" Level="0" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage Increase -->
+			<Item Cat="12" Index="116" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage rate Increase -->
+			<Item Cat="12" Index="116" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage Increase -->
+			<Item Cat="12" Index="116" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage rate Increase -->	
+		</Combination>
+
+		<Combination Level="3"> <!-- Seeds lvl 4 -->
+			<Item Cat="12" Index="119" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reduction -->
+			<Item Cat="12" Index="119" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reflection -->
+			<Item Cat="12" Index="121" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Wind) - Maximum Life Increase -->
+			<Item Cat="12" Index="120" Level="2" Durability="0"  Probability="200000" /> <!-- Seed (Ice) - Skill Attack Increase  -->
+			<Item Cat="12" Index="118" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - Attack/Wizardry Increase -->
+			<Item Cat="12" Index="122" Level="0" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage Increase -->
+			<Item Cat="12" Index="122" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage rate Increase -->
+			<Item Cat="12" Index="122" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage Increase -->
+			<Item Cat="12" Index="122" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage rate Increase -->
+	
+		</Combination>
+
+		<Combination Level="4"> <!-- Seeds lvl 5 -->
+			<Item Cat="12" Index="125" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reduction -->
+			<Item Cat="12" Index="125" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reflection -->
+			<Item Cat="12" Index="127" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Wind) - Maximum Life Increase -->
+			<Item Cat="12" Index="126" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Ice) - Skill Attack Increase  -->
+			<Item Cat="12" Index="124" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - Attack/Wizardry Increase -->
+			<Item Cat="12" Index="128" Level="0" Durability="0"  Probability="200000" /> <!-- Seed (Lightning) - Excellent damage Increase -->
+			<Item Cat="12" Index="128" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage rate Increase -->
+			<Item Cat="12" Index="128" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage Increase -->
+			<Item Cat="12" Index="128" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage rate Increase -->
+		</Combination>
+
+		<Combination Level="5"> <!-- Seeds lvl 6 -->
+			<Item Cat="12" Index="312" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reduction -->
+			<Item Cat="12" Index="312" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reflection -->
+			<Item Cat="12" Index="314" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Wind) - Maximum Life Increase -->
+			<Item Cat="12" Index="313" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Ice) - Skill Attack Increase  -->
+			<Item Cat="12" Index="311" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - Attack/Wizardry Increase -->
+			<Item Cat="12" Index="315" Level="0" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage Increase -->
+			<Item Cat="12" Index="315" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage rate Increase -->
+			<Item Cat="12" Index="315" Level="2" Durability="0"  Probability="200000" /> <!-- Seed (Lightning) - Critical damage Increase -->
+			<Item Cat="12" Index="315" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage rate Increase -->
+		</Combination>
+
+		<Combination Level="6"> <!-- Seeds lvl 6 -->
+			<Item Cat="12" Index="312" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reduction -->
+			<Item Cat="12" Index="312" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reflection -->
+			<Item Cat="12" Index="314" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Wind) - Maximum Life Increase -->
+			<Item Cat="12" Index="313" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Ice) - Skill Attack Increase  -->
+			<Item Cat="12" Index="311" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - Attack/Wizardry Increase -->
+			<Item Cat="12" Index="315" Level="0" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage Increase -->
+			<Item Cat="12" Index="315" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage rate Increase -->
+			<Item Cat="12" Index="315" Level="2" Durability="0"  Probability="200000" /> <!-- Seed (Lightning) - Critical damage Increase -->
+			<Item Cat="12" Index="315" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage rate Increase -->
+        </Combination>
+
+		<Combination Level="7"> <!-- Seeds lvl 7 -->
+			<Item Cat="12" Index="336" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reduction -->
+			<Item Cat="12" Index="336" Level="4" Durability="0"  Probability="200000" /> <!-- Seed (Water) - Damage reflection -->
+			<Item Cat="12" Index="338" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Wind) - Maximum Life Increase -->
+			<Item Cat="12" Index="337" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Ice) - Skill Attack Increase  -->
+			<Item Cat="12" Index="335" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - Attack/Wizardry Increase -->
+			<Item Cat="12" Index="339" Level="0" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage Increase -->
+			<Item Cat="12" Index="339" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage rate Increase -->
+			<Item Cat="12" Index="339" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage Increase -->
+			<Item Cat="12" Index="339" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage rate Increase -->
+		</Combination>
+
+		<Combination Level="8"> <!-- Seeds lvl 7 -->
+			<Item Cat="12" Index="336" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reduction -->
+			<Item Cat="12" Index="336" Level="4" Durability="0"  Probability="200000" /> <!-- Seed (Water) - Damage reflection -->
+			<Item Cat="12" Index="338" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Wind) - Maximum Life Increase -->
+			<Item Cat="12" Index="337" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Ice) - Skill Attack Increase  -->
+			<Item Cat="12" Index="335" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - Attack/Wizardry Increase -->
+			<Item Cat="12" Index="339" Level="0" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage Increase -->
+			<Item Cat="12" Index="339" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage rate Increase -->
+			<Item Cat="12" Index="339" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage Increase -->
+			<Item Cat="12" Index="339" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage rate Increase -->
+        </Combination>
+
+		<Combination Level="9"> <!-- Seeds lvl 7 -->
+			<Item Cat="12" Index="336" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Water) - Damage reduction -->
+			<Item Cat="12" Index="336" Level="4" Durability="0"  Probability="200000" /> <!-- Seed (Water) - Damage reflection -->
+			<Item Cat="12" Index="338" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Wind) - Maximum Life Increase -->
+			<Item Cat="12" Index="337" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Ice) - Skill Attack Increase  -->
+			<Item Cat="12" Index="335" Level="4" Durability="0"  Probability="100000" /> <!-- Seed (Fire) - Attack/Wizardry Increase -->
+			<Item Cat="12" Index="339" Level="0" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage Increase -->
+			<Item Cat="12" Index="339" Level="1" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Excellent damage rate Increase -->
+			<Item Cat="12" Index="339" Level="2" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage Increase -->
+			<Item Cat="12" Index="339" Level="3" Durability="0"  Probability="100000" /> <!-- Seed (Lightning) - Critical damage rate Increase -->
+        </Combination>
+
+		<Combination Level="10">
+			<Item Cat="14" Index="378" Level="0" Durability="0"  Probability="1000000" /> <!-- Fire Capsule -->
+			
+			</Combination>
+	</TrophyOfBattleMix>
+</ArcaBattle>

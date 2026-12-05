@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2018 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+//~~ For detailed explanation of the bags system refer to ### Item Bags System Description ###.txt included in \Data\ItemBags\
+-->
+
+<ItemBag>
+<BagConfig Name="Event_ChaosCastle_2" ItemRate="10000" SetItemRate="7000" MoneyDrop="0" IsPentagramForBeginnersDrop="0"  PartyDropRate="0" PartyOneDropOnly="0" PartyShareType="0" BagUseEffect="-1" BagUseType="2" GCStorageType="2" GCRewardType="1" BagUseRate="10000" />
+<SummonBook Enable="0" DropRate="0" ItemCat="0" ItemIndex="0" />
+<AddCoin PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  Enable="0" CoinType="0" CoinValue="0" />
+<Ruud PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  GainRate="0" MinValue="1" MaxValue="10" />
+
+<DropSection UseMode="-1" DisplayName="Section 1"> <DropAllow DW="1" DK="1" ELF="1" MG="1" DL="1" SU="1" RF="1" GL="1" RW="1" SLA="1" GC="1" LW="1" LM="1" IK="1" AC="1" CR="1" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+	<Drop Rate="10000" Count="1">
+		<!--KNIGHT//SET WARRIOR LEATHER ACC ===================================-->
+<!--Warrior Morning--> 	<Item Cat="2" Index="1" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Warrior Helm--> 	<Item Cat="7" Index="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Warrior Armor--> 	<Item Cat="8" Index="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Warrior Pants--> 	<Item Cat="9" Index="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Warrior Gloves--> 	<Item Cat="10" Index="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Warrior Boots--> 	<Item Cat="11" Index="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Ice--> 		<Item Cat="13" Index="8" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		
+		
+<!--KNIGHT//SET Hyperion Bronze ACC ===================================-->
+<!--Hyperion Armor--> 	<Item Cat="8" Index="0" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Hyperion Pants--> 	<Item Cat="9" Index="0" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Hyperion Boots--> 	<Item Cat="11" Index="0" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		
+<!--KNIGHT//SET Eplete Scale ACC ======================================-->
+<!--Eplete Shield--> 	<Item Cat="6" Index="9" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Eplete Helm--> 		<Item Cat="7" Index="6" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Eplete Armor--> 	<Item Cat="8" Index="6" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Eplete Pants--> 	<Item Cat="9" Index="6" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Pendant of Lighting--> <Item Cat="13" Index="28" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		
+<!--KNIGHT//SET GARUDA BRASS ACC ===================================-->
+<!--Garuda Armor--> 	<Item Cat="8" Index="8" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Garuda Pants--> 	<Item Cat="9" Index="8" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Garuda Gloves--> 	<Item Cat="10" Index="8" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Garuda Boots--> 	<Item Cat="11" Index="8" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Pendant of Fire-->  <Item Cat="13" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		
+<!--KNIGHT//SET Kantata Plate ACC ===================================-->
+<!--Kantata Armor--> 	<Item Cat="8" Index="9" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Kantata Gloves--> 	<Item Cat="10" Index="9" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Kantata Boots--> 	<Item Cat="11" Index="9" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Ice--> 		<Item Cat="13" Index="8" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Poison--> 	<Item Cat="13" Index="9" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+				
+<!-- WIZARD//SET APOLLO PAD ACC ===================================-->
+<!--Apollo Staffs--> 	<Item Cat="5" Index="0" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Apollo Helm--> 		<Item Cat="7" Index="2" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Apollo Armor--> 	<Item Cat="8" Index="2" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Apollo Pants--> 	<Item Cat="9" Index="2" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Apollo Gloves--> 	<Item Cat="10" Index="2" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Pendant of Ice--> 	<Item Cat="13" Index="25" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Magic--> 	<Item Cat="13" Index="24" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		
+<!--WIZARD//SET HERAS SPHINIX ACC ======================================-->
+<!--Heras Shield--> 	<Item Cat="6" Index="6" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Heras Helm--> 		<Item Cat="7" Index="7" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Heras Armor--> 		<Item Cat="8" Index="7" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Heras Pants--> 		<Item Cat="9" Index="7" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Heras Gloves--> 	<Item Cat="10" Index="7" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Heras Boots--> 		<Item Cat="11" Index="7" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+			
+<!-- ELF//SET CETO VINE ACC ======================================-->
+<!--Ceto Rapier--> 		<Item Cat="0" Index="2" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ceto Helm--> 		<Item Cat="7" Index="10" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ceto Pants--> 		<Item Cat="9" Index="10" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ceto Gloves--> 		<Item Cat="10" Index="10" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ceto Boots--> 		<Item Cat="11" Index="10" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Earth--> 	<Item Cat="13" Index="22" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- ELF//SET GAIA SILK ACC ======================================-->
+<!--Gaia Bow--> 	<Item Cat="4" Index="9" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Gaia Helm--> 	<Item Cat="7" Index="11" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Gaia Armor--> 	<Item Cat="8" Index="11" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Gaia Gloves-->	<Item Cat="10" Index="11" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Gaia Boots--> 	<Item Cat="11" Index="11" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- ELF//SET Odin Wind ACC ======================================-->
+<!--Odin Helm--> 		<Item Cat="7" Index="12" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Odin Armor--> 		<Item Cat="8" Index="12" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Odin Pants--> 		<Item Cat="9" Index="12" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Odin Gloves--> 		<Item Cat="10" Index="12" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Odin Boots--> 		<Item Cat="11" Index="12" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- ELF//SET Argo Spirit ACC ======================================-->
+<!--Argo Armor--> 		<Item Cat="8" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Argo Pants--> 		<Item Cat="9" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Argo Gloves--> 		<Item Cat="10" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			
+<!--KNIGHT//SET Anonymous Leather ACC ===================================-->
+<!--Anonymous Shield--> 	<Item Cat="6" Index="0" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Anonymous Helm--> 		<Item Cat="7" Index="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Anonymous Pants--> 		<Item Cat="9" Index="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Anonymous Boots--> 		<Item Cat="11" Index="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--KNIGHT//SET MIST BRONZE ACC ===================================-->
+<!--Mist Helm--> 		<Item Cat="7" Index="0" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Mist Pants--> 		<Item Cat="9" Index="0" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Mist Gloves--> 		<Item Cat="10" Index="0" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+	
+<!--KNIGHT//SET BERSERKER SCALE ACC ===================================-->
+<!--Berserker Helm--> 	<Item Cat="7" Index="6" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Berserker Armor--> 	<Item Cat="8" Index="6" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Berserker Pants--> 	<Item Cat="9" Index="6" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Berserker Gloves--> <Item Cat="10" Index="6" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Berserker Boots--> 	<Item Cat="11" Index="6" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		
+<!--KNIGHT//SET CLOUD BRASS ACC ===================================-->
+<!--Cloud Helm--> 	<Item Cat="7" Index="8" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Cloud Pants--> 	<Item Cat="9" Index="8" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--KNIGHT//SET RAVE PLATE ACC ===================================-->
+<!--Rave Helm--> 	<Item Cat="7" Index="9" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Rave Armor--> 	<Item Cat="8" Index="9" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Rave Pants--> 	<Item Cat="9" Index="9" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- WIZARD//SET BARNAKE PAD ACC ===================================-->
+<!--Barnake Helm--> 	<Item Cat="7" Index="2" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Barnake Pants--> 	<Item Cat="9" Index="2" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Barnake Boots--> 	<Item Cat="11" Index="2" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--WIZARD//SET SYLION BONE ACC ===================================-->
+<!--Sylion  Helm--> 	<Item Cat="7" Index="4" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Sylion  Armor--> 	<Item Cat="8" Index="4" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Sylion  Gloves-->	<Item Cat="10" Index="4" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Sylion  Boots--> 	<Item Cat="11" Index="4" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+	
+<!--WIZARD//SET EVIS BONE ACC ===================================-->
+<!--Evis Armor--> 		<Item Cat="8" Index="4" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Evis Pants--> 		<Item Cat="9" Index="4" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Evis Boots--> 		<Item Cat="11" Index="4" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Pendant of Wind-->  <Item Cat="13" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		
+<!--WIZARD//SET MINET SPHINX ACC ======================================-->
+<!--Minet Armor--> 		<Item Cat="8" Index="7" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Minet Pants--> 		<Item Cat="9" Index="7" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Minet Boots--> 		<Item Cat="11" Index="7" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+	
+<!-- ELF//SET DRAKE VINE ACC ======================================-->
+<!--Drake Helm--> 		<Item Cat="7" Index="10" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Drake Armor--> 		<Item Cat="8" Index="10" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Drake Pants--> 		<Item Cat="9" Index="10" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Drake Boots--> 		<Item Cat="11" Index="10" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- ELF//SET FASE SILK ACC ======================================-->
+<!--Fase Pants--> 		<Item Cat="9" Index="11" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Fase Gloves-->		<Item Cat="10" Index="11" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Fase Boots--> 		<Item Cat="11" Index="11" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- ELF//SET ELVIAN WIND ACC ======================================-->
+<!--Elvian Pants--> 	<Item Cat="9" Index="12" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Elvian Boots--> 	<Item Cat="11" Index="12" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- ELF//SET KARIS SPIRIT ACC ======================================-->
+<!--Karis Helm--> 		<Item Cat="7" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Karis Pants--> 		<Item Cat="9" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Karis Gloves--> 	<Item Cat="10" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			
+<!--KNIGHT//SET MAHES BLACK DRAGON ACC ===================================-->
+<!--Mahes Shield--> 	<Item Cat="6" Index="12" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Mahes Pants--> 		<Item Cat="9" Index="16" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- WIZARD//SET BES ECLIPSE ACC ===================================-->
+<!--Bes Staffs--> 		<Item Cat="5" Index="8" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Bes Pants--> 		<Item Cat="9" Index="35" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- ELF//SET Serket Iris ACC ======================================-->
+<!--Serket Helm--> 		<Item Cat="7" Index="36" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Serket Pants--> 	<Item Cat="9" Index="36" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			
+<!--MAGIC//Set Apis Valiant ACC =======================================-->
+<!--Apis Boots--> 	<Item Cat="11" Index="37" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Fire--> <Item Cat="13" Index="21" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--SUMMONER//SET HAPY ANCIENT ACC ================================-->
+<!--Hapy  Armor--> <Item Cat="8" Index="41" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Hapy  Boots--> <Item Cat="11" Index="41" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--LORD//SET Khons Dark Steel ACC =====================================-->
+<!--Khons Gloves--> <Item Cat="10" Index="27" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Khons Boots-->  <Item Cat="11" Index="27" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--FIGHTER//SET Horus Holy Storm ACC ================================-->
+<!--Horus Glove--> 			<Item Cat="0" Index="33" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Pendant of Ability-->   <Item Cat="13" Index="28" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+
+<!-- WIZARD//SET LEGENDARY ENIS ACC ===================================-->
+<!--Enis Helm--> <Item Cat="7" Index="3" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Enis Armor--> <Item Cat="8" Index="3" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Enis Pants--> <Item Cat="9" Index="3" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Enis Boots--> <Item Cat="11" Index="3" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- WIZARD//SET LEGENDARY ANUBI ACC ==================================-->
+<!--Anubi Helm--> <Item Cat="7" Index="3" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Anubi Armor--> <Item Cat="8" Index="3" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Anubi Gloves--> <Item Cat="10" Index="3" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Fire--> <Item Cat="13" Index="21" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- KNIGHT/SET RED DRAGON VICIOUS ACC ================================-->
+<!--Vicious Helm--> <Item Cat="7" Index="1" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Vicious Armor--> <Item Cat="8" Index="1" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Vicious Pants--> <Item Cat="9" Index="1" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Earth--> <Item Cat="13" Index="22" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- KNIGHT/SET RED DRAGON HYON ACC ===================================-->
+<!--Lighting Sword--> <Item Cat="0" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Hyon Helm--> <Item Cat="7" Index="1" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Hyon Gloves--> <Item Cat="10" Index="1" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Hyon Boots--> <Item Cat="11" Index="1" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- ELF//SET GUARDIAN GYWEN ACC ======================================-->
+<!--Silver Bow--> <Item Cat="4" Index="5" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Gywen Armor--> <Item Cat="8" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Gywen Gloves--> <Item Cat="10" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Gywen Boots--> <Item Cat="11" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Pendant of Ability--> <Item Cat="13" Index="28" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--ELF//Set Guardian Aruan ACC =======================================-->
+<!--Aruans Helm--> <Item Cat="7" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Aruans Armor--> <Item Cat="8" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Aruans Pants--> <Item Cat="9" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Aruans Boots--> <Item Cat="11" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--MAGIC//Set Storm Crow Muren ACC ===================================-->
+<!--Aruans Armor--> <Item Cat="8" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Aruans Pants--> <Item Cat="9" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Gywen Gloves--> <Item Cat="10" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Fire--> <Item Cat="13" Index="21" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--MAGIC//SET GAION ATLANS ACC =======================================-->
+<!--Gaion Armor--> <Item Cat="8" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Gaion Pants--> <Item Cat="9" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Gaion Boots --> <Item Cat="11" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Pendant of Water--> <Item Cat="13" Index="21" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--LORD//SET ADAMANTINE  AGNIS ACC ===================================-->
+<!--Agnis Helm--> <Item Cat="7" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Agnis Armor--> <Item Cat="8" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Agnis Pants--> <Item Cat="9" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Poison--> <Item Cat="13" Index="9" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--LORD//SET ADAMANTINE BROY ACC =====================================-->
+<!--Broy Armor--> <Item Cat="9" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Broy Gloves--> <Item Cat="10" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Broy Boots--> <Item Cat="11" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Pendant of Ice--> <Item Cat="13" Index="25" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--SUMMONER//RED WING CHRONO ACC =====================================-->
+<!--Chrono Helm--> <Item Cat="7" Index="40" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Chrono Gloves--> <Item Cat="9" Index="40" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Chrono Pants--> <Item Cat="10" Index="40" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Magic--> <Item Cat="13" Index="24" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--SUMMONER//SET RED WING SEMEDEN ACC ================================-->
+<!--Semeden Helm--> <Item Cat="7" Index="40" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Semeden Armor--> <Item Cat="8" Index="40" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Semeden Gloves--> <Item Cat="10" Index="40" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Semeden Boots--> <Item Cat="11" Index="40" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--FIGHTER//SET VEGA SACRED FIRE ACC =================================-->
+<!--Vega Glove--> <Item Cat="0" Index="32" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Vega Helm--> <Item Cat="7" Index="59" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Vega Armor--> <Item Cat="8" Index="59" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Vega Pants--> <Item Cat="9" Index="59" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--FIGHTER//SET Chamer SACRED FIRE ACC ================================-->
+<!--Chamer Glove--> <Item Cat="0" Index="32" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Chamer Armor--> <Item Cat="8" Index="59" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Chamer Pants--> <Item Cat="9" Index="59" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Chamer Boots--> <Item Cat="11" Index="59" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--LANCER//SET ANAS HIRAT ACC ========================================-->
+<!--Anas Helm--> <Item Cat="7" Index="94" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Anas Armor--> <Item Cat="8" Index="94" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Anas Pants--> <Item Cat="9" Index="94" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Vis Shield--> <Item Cat="6" Index="32" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--LANCER//SET AKHIR HIRAT ACC =======================================-->
+<!--Akhir Pants--> <Item Cat="9" Index="94" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Akhir Gloves--> <Item Cat="10" Index="94" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Akhir Boots--> <Item Cat="11" Index="94" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Ice--> <Item Cat="13" Index="8" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--LANCER//SET CAMILL SATE ACC ==========================================-->
+<!--Camill Helm--> <Item Cat="7" Index="95" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Camill Armor--> <Item Cat="8" Index="95" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Camill Pants--> <Item Cat="9" Index="95" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Vis Shield--> <Item Cat="6" Index="30" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--LANCER//SET CARTHY SATE ACC ==========================================-->
+<!--Carthy Pants--> <Item Cat="9" Index="94" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Carthy Gloves--> <Item Cat="10" Index="94" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Carthy Boots--> <Item Cat="11" Index="94" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Poison--> <Item Cat="13" Index="9" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--RUNEWIZARD//SET KENAZ ARKA ACC ====================================-->
+<!--Arka Armor--> <Item Cat="8" Index="119" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Arka Pants--> <Item Cat="9" Index="119" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Arka Gloves--> <Item Cat="10" Index="119" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Arka Boots--> <Item Cat="11" Index="119" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--RUNEWIZARD//SET Kenaz Iria ACC ====================================-->
+<!--Iria Helm--> <Item Cat="7" Index="119" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Iria Armor--> <Item Cat="8" Index="119" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Iria Pants--> <Item Cat="9" Index="119" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--El Hazard Shield--> <Item Cat="6" Index="42" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--KNIGHT/BRAGI DARK PHOENIX ACC =====================================-->
+<!--Bragi Sword--> <Item Cat="0" Index="17" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Bragi Helm--> <Item Cat="7" Index="17" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Bragi Armor--> <Item Cat="8" Index="17" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Bragi Pants--> <Item Cat="9" Index="17" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Bragi Boots--> <Item Cat="11" Index="17" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--WIZARD//SET ALVIS GRAND SOUL ACC ==================================-->
+<!--Alvis Staff--> <Item Cat="5" Index="9" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Alvis Armor--> <Item Cat="8" Index="18" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Alvis Gloves--> <Item Cat="10" Index="18" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Alvis Boots--> <Item Cat="11" Index="18" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Pendant of Water--> <Item Cat="13" Index="27" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--ELF//SET FRIGG HOLY SPIRIT ACC ====================================-->
+<!--Frigg Bow--> <Item Cat="4" Index="17" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Frigg Armor--> <Item Cat="8" Index="19" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Frigg Pants--> <Item Cat="9" Index="19" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Frigg Boots--> <Item Cat="11" Index="19" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Pendant of Wind--> <Item Cat="13" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--MAGIC//SET TYR THUNDER HAWK ACC ===================================-->
+<!--Tyr Rune--> <Item Cat="0" Index="31" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Tyr Pants--> <Item Cat="9" Index="20" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Tyr Gloves--> <Item Cat="10" Index="20" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Tyr Boots--> <Item Cat="11" Index="20" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Pendant of Lighting--> <Item Cat="13" Index="12" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--LORD//SET SURT GLORIOUS ACC =======================================-->
+<!--Surt Scepter--> <Item Cat="2" Index="11" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Surt Helm--> <Item Cat="7" Index="38" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Surt Armor--> <Item Cat="8" Index="38" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Surt Gloves--> <Item Cat="10" Index="38" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Surt Boots--> <Item Cat="11" Index="38" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--SUMMONER//RED ELUNE DEMONIC ACC ===================================-->
+<!--Elune Stick--> <Item Cat="5" Index="18" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Elune Armor--> <Item Cat="8" Index="42" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Elune Pants--> <Item Cat="9" Index="42" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Elune Gloves--> <Item Cat="10" Index="42" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Poison--> <Item Cat="13" Index="8" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+
+<!--FIGHTER//SET Magni Piercing Groove ACC ============================-->
+<!--Magni Glove--> <Item Cat="0" Index="34" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Magni Helm--> <Item Cat="7" Index="61" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Magni Armor--> <Item Cat="8" Index="61" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Magni Boots--> <Item Cat="11" Index="61" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Wind--> <Item Cat="13" Index="23" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--LANCER//SET DOROV GRU HILL ACC ================================-->
+<!--Dorov Helm--> <Item Cat="7" Index="92" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Dorov Armor--> <Item Cat="8" Index="92" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Dorov Pants--> <Item Cat="9" Index="92" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--Ring of Wind--> <Item Cat="13" Index="23" ItemMinLevel="0" ItemMaxLevel="0" Skill="1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--//Slayer//SET VESPER Nightwing //-->
+<!--VESPER  Armor-->			<Item Cat="8" Index="177" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--VESPER  Pants-->			<Item Cat="9" Index="177" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--VESPER  Gloves-->		<Item Cat="10" Index="177" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--VESPER  Boots-->			<Item Cat="11" Index="177" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--//Slayer//SET MOLOSOS Nightwing //-->
+<!--VESPER  Armor-->			<Item Cat="8" Index="177" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--VESPER  Pants-->			<Item Cat="9" Index="177" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--VESPER  Gloves-->		<Item Cat="10" Index="177" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<!--VESPER  Helm-->			<Item Cat="7" Index="177" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--//Gun Crusher// SET Frere Falcon & Burning //-->
+		<Item Cat="8" Index="209" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		<Item Cat="9" Index="209" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		<Item Cat="7" Index="209" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		<Item Cat="11" Index="209" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+		<Item Cat="8" Index="209" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		<Item Cat="9" Index="209" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		<Item Cat="7" Index="209" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		<Item Cat="10" Index="209" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--//Kundun Memphis// SET Magic Flare Magus //-->
+<Item Cat="8" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="9" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="10" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="11" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+            
+<!--//Kundun Memphis// SET Magic Flare Baldur //-->
+<Item Cat="7" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="8" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="9" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="10" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--//Lemuria Mage// SET Noble Pixie Freya //-->
+<Item Cat="8" Index="256" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="9" Index="256" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="10" Index="256" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="11" Index="256" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!--//Lemuria Mage// SET Noble Pixie Maat //-->
+<Item Cat="7" Index="256" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="8" Index="256" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="9" Index="256" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="10" Index="256" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="0" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- //Illusion Knight// SET Slayer Black Origin -->
+<Item Cat="7" Index="303" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="8" Index="303" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="9" Index="303" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="10" Index="303" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+            
+<!-- //Illusion Knight// SET Mortal Black Origin -->
+<Item Cat="8" Index="303" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="9" Index="303" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="10" Index="303" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="11" Index="303" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- Circe Radiant -->
+<Item Cat="7" Index="338" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="8" Index="338" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="9" Index="338" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="10" Index="338" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- Henir Radiant -->
+<Item Cat="8" Index="338" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="9" Index="338" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="10" Index="338" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="11" Index="338" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- Cair Solid -->
+<Item Cat="7" Index="392" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="8" Index="392" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="9" Index="392" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="10" Index="392" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+
+<!-- Drey Solid -->
+<Item Cat="8" Index="392" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="9" Index="392" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="10" Index="392" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+<Item Cat="11" Index="392" ItemMinLevel="0" ItemMaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+	</Drop>
+</DropAllow> </DropSection>
+</ItemBag>

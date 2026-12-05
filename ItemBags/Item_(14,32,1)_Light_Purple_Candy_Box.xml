@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010 - 2018 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// STRICTLY NO COMMENTS INSIDE TAGS 
+-->
+<ItemBag>
+	<BagConfig Name="Item_Light_Purple_Candy_Box" ItemRate="10000" SetItemRate="0" MoneyDrop="0" BagUseRate="10000"  PartyDropRate="0" PartyOneDropOnly="0" PartyShareType="0" BagUseEffect="0" IsPentagramForBeginnersDrop="0" />
+	<AddCoin PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  Enable="0" CoinType="0" CoinValue="0" />
+	<Ruud PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  GainRate="0" MinValue="1" MaxValue="10" />
+	<SummonBook Enable="0" DropRate="0" ItemCat="14" ItemIndex="217" />
+	<DropSection UseMode="-1" DisplayName="Section 1"> <DropAllow DW="1" DK="1" ELF="1" MG="1" DL="1" SU="1" RF="1" GL="1" RW="1" SLA="1" GC="1" LW="1" LM="1" IK="1" AC="1" CR="1" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1" DisplayName="DropAllow">
+		<Drop Rate="10000" Type="0" Count="1">
+			<!--Pad Helm-->
+			<Item Cat="7" Index="2" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Pad Armor-->
+			<Item Cat="8" Index="2" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Pad Pants-->
+			<Item Cat="9" Index="2" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Pad Gloves-->
+			<Item Cat="10" Index="2" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Pad Boots-->
+			<Item Cat="11" Index="2" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bone Helm-->
+			<Item Cat="7" Index="4" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bone Armor-->
+			<Item Cat="8" Index="4" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bone Pants-->
+			<Item Cat="9" Index="4" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bone Gloves-->
+			<Item Cat="10" Index="4" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bone Boots-->
+			<Item Cat="11" Index="4" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Skull Shield-->
+			<Item Cat="6" Index="6" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Skull Staff-->
+			<Item Cat="5" Index="0" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Angelic Staff-->
+			<Item Cat="5" Index="1" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+			<!--Leather Helm-->
+			<Item Cat="7" Index="5" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Leather Armor-->
+			<Item Cat="8" Index="5" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Leather Pants-->
+			<Item Cat="9" Index="5" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Leather Gloves-->
+			<Item Cat="10" Index="5" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Leather Boots-->
+			<Item Cat="11" Index="5" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bronze Helm-->
+			<Item Cat="7" Index="0" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bronze Armor-->
+			<Item Cat="8" Index="0" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bronze Pants-->
+			<Item Cat="9" Index="0" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bronze Gloves-->
+			<Item Cat="10" Index="0" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bronze Boots-->
+			<Item Cat="11" Index="0" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Kris-->
+			<Item Cat="0" Index="0" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Katana-->
+			<Item Cat="0" Index="3" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Blade-->
+			<Item Cat="0" Index="5" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Double Blade-->
+			<Item Cat="0" Index="13" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Sword of Salamander-->
+			<Item Cat="0" Index="9" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Heliacal Sword-->
+			<Item Cat="0" Index="12" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Tomahawk-->
+			<Item Cat="1" Index="3" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Buckler-->
+			<Item Cat="6" Index="4" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Spiked Shield-->
+			<Item Cat="6" Index="7" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            
+			<!--Vine Helm-->
+			<Item Cat="7" Index="10" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Vine Armor-->
+			<Item Cat="8" Index="10" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Vine Pants-->
+			<Item Cat="9" Index="10" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Vine Gloves-->
+			<Item Cat="10" Index="10" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Vine Boots-->
+			<Item Cat="11" Index="10" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Silk Helm-->
+			<Item Cat="7" Index="11" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Silk Armor-->
+			<Item Cat="8" Index="11" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Silk Pants-->
+			<Item Cat="9" Index="11" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Silk Gloves-->
+			<Item Cat="10" Index="11" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Silk Boots-->
+			<Item Cat="11" Index="11" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Elven Bow-->
+			<Item Cat="4" Index="2" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Tiger Bow-->
+			<Item Cat="4" Index="4" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Arquebus-->
+			<Item Cat="4" Index="10" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bluewing Crossbow-->
+			<Item Cat="4" Index="13" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Elven Axe-->
+			<Item Cat="1" Index="4" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Mace-->
+			<Item Cat="2" Index="0" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Rapier-->
+			<Item Cat="0" Index="2" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Small Shield-->
+			<Item Cat="6" Index="0" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            
+			<!--Battle Scepter-->
+			<Item Cat="2" Index="8" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Master Scepter-->
+			<Item Cat="2" Index="9" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            
+			<!--Violent Wind Helm-->
+			<Item Cat="7" Index="39" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Violent Wind Armor-->
+			<Item Cat="8" Index="39" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Violent Wind Pants-->
+			<Item Cat="9" Index="39" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Violent Wind Gloves-->
+			<Item Cat="10" Index="39" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Violent Wind Boots-->
+			<Item Cat="11" Index="39" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Violent Wind Stick-->
+			<Item Cat="5" Index="15" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Mystery Stick-->
+			<Item Cat="5" Index="14" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Book of Shamut-->
+			<Item Cat="5" Index="21" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+			<!--Sacred Glove-->
+			<Item Cat="0" Index="32" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+			<!--Robust Boots-->
+			<Item Cat="11" Index="91" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Robust Gloves-->
+			<Item Cat="10" Index="91" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Robust Pants-->
+			<Item Cat="9" Index="91" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Robust Armor-->
+			<Item Cat="8" Index="91" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Robust Helmet-->
+			<Item Cat="7" Index="91" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Prickle Lance-->
+			<Item Cat="3" Index="17" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Lapid Lance-->
+			<Item Cat="3" Index="13" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Lapid Shield-->
+			<Item Cat="6" Index="29" ItemMinLevel="7" ItemMaxLevel="9" Skill="1" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+			<!--Rune Pad Helm-->
+			<Item Cat="7" Index="116" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Rune Pad Armor-->
+			<Item Cat="8" Index="116" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Rune Pad Pants-->
+			<Item Cat="9" Index="116" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Rune Pads Gloves-->
+			<Item Cat="10" Index="116" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Rune Pad Boots-->
+			<Item Cat="11" Index="116" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+			<!--Flat Short Sword-->
+			<Item Cat="0" Index="66" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Slayer Red Wing Helm-->
+			<Item Cat="7" Index="174" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Slayer Red Wing Armor-->
+			<Item Cat="8" Index="174" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Slayer Red Wing Pants-->
+			<Item Cat="9" Index="174" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Slayer Red Wing Gloves-->
+			<Item Cat="10" Index="174" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Slayer Red Wing Boots-->
+			<Item Cat="11" Index="174" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+			<!--Leather Gunner Helmet-->
+			<Item Cat="7" Index="206" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Leather Gunner Armor-->
+			<Item Cat="8" Index="206" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Leather Gunner Pants-->
+			<Item Cat="9" Index="206" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Leather Gunner Gloves-->
+			<Item Cat="10" Index="206" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Leather Gunner Boots-->
+			<Item Cat="11" Index="206" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Entropy Gun-->
+			<Item Cat="4" Index="42" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!--Glimmer Helmet-->
+			<Item Cat="7" Index="235" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Glimmer Armor-->
+			<Item Cat="8" Index="235" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Glimmer Pants-->
+			<Item Cat="9" Index="235" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Glimmer Gloves-->
+			<Item Cat="10" Index="235" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Glimmer Boots-->
+			<Item Cat="11" Index="235" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Basic Magic Book-->
+			<Item Cat="5" Index="68" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!--Mage Pad Helmet-->
+			<Item Cat="7" Index="252" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Mage Pad Armor-->
+			<Item Cat="8" Index="252" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Mage Pad Pants-->
+			<Item Cat="9" Index="252" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Mage Pad Gloves-->
+			<Item Cat="10" Index="252" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Mage Pad Boots-->
+			<Item Cat="11" Index="252" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Royal Orb-->
+			<Item Cat="5" Index="81" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!--Illusion Knight Helmet-->
+			<Item Cat="7" Index="300" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Illusion Knight Armor-->
+			<Item Cat="8" Index="300" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Illusion Knight Pants-->
+			<Item Cat="9" Index="300" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Illusion Knight Gloves-->
+			<Item Cat="10" Index="300" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Illusion Knight Boots-->
+			<Item Cat="11" Index="300" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Silver Blade-->
+			<Item Cat="0" Index="101" ItemMinLevel="7" ItemMaxLevel="9" Skill="0" Luck="1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+	</DropAllow> </DropSection>
+</ItemBag>

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2025 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### SkillAdjuster::Skill ###
+//	ID: Skill index, see SkillList.xml
+//	PercentPvP: Percentage value to manipulate PvP damage of specific skill
+//	PercentPvM: Percentage value to manipulate PvM damage of specific skill
+//
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ System affects only skill that are defined in the file. Value of 100 will keep damage unchanged.
+//~~ Value lower or higher than 100 will successively decrease or increase the damage.
+//~~ Only skill damage is subject to adjustment, further skill bonuses are applied after the calc.
+//~~ Formula: Damage = Damage * Percent / 100.
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+<SkillAdjuster>
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ SM ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+	<Skill ID="725" PercentPvP="85" PercentPvM="100" /> <!-- Meteor Storm -->
+	<Skill ID="1076" PercentPvP="75" PercentPvM="70" /> <!-- Meteor Storm Enhancement -->
+	<Skill ID="2037" PercentPvP="75" PercentPvM="78" /> <!-- Meteor Storm of Gale -->
+	
+	<Skill ID="724" PercentPvP="100" PercentPvM="80" /> <!-- Meteor Strike -->
+	<Skill ID="1075" PercentPvP="94" PercentPvM="80" /> <!-- Meteor Strike Enhancement -->
+
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ BM ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->	
+
+	<Skill ID="723" PercentPvP="100" PercentPvM="100" /> <!-- Fire Blow Enhancement -->		
+	<Skill ID="1072" PercentPvP="91" PercentPvM="40" /> <!-- Fire Blow Enhancement -->	
+
+	<Skill ID="1203" PercentPvP="100" PercentPvM="90" /> <!-- Sword Blow Enhancement -->
+	<Skill ID="2040" PercentPvP="100" PercentPvM="94" /> <!-- Sword Blow of Saturation -->
+	
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ ELF ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	
+	<Skill ID="235" PercentPvP="100" PercentPvM="210" /> <!-- (5) Multi-Shot -->
+	<Skill ID="411" PercentPvP="100" PercentPvM="400" /> <!-- (8)Multi-Shot Strengthener -->
+	<Skill ID="1083" PercentPvP="100" PercentPvM="140" /> <!-- (13)Multi-Shot Enhancement -->
+
+	<Skill ID="24" PercentPvP="100" PercentPvM="350" /> <!-- (3)Triple Shot -->
+	<Skill ID="414" PercentPvP="100" PercentPvM="330" /> <!-- (5)Triple Shot Strengthener -->
+	<Skill ID="418" PercentPvP="100" PercentPvM="430" /> <!-- (8)Triple Shot Mastery -->
+	<Skill ID="1081" PercentPvP="100" PercentPvM="137" /> <!-- (11)Triple Shot Enhancement -->
+
+	<Skill ID="2023" PercentPvP="100" PercentPvM="600" /> <!-- (16)Raining Arrow -->
+	<Skill ID="1222" PercentPvP="100" PercentPvM="400" /> <!-- (18)Raining Arrow Enhancement -->
+	<Skill ID="2044" PercentPvP="75" PercentPvM="280" /> <!-- (26)Raining Arrow of Saturation -->
+	
+	<Skill ID="727" PercentPvP="40" PercentPvM="178" /> <!-- (18)Focus Shot -->
+	<Skill ID="1085" PercentPvP="105" PercentPvM="172" /> <!-- (34)Focus Shot Enhancement -->
+
+    <Skill ID="2025" PercentPvP="100" PercentPvM="300" /> <!-- Holy Bolt -->
+    <Skill ID="876" PercentPvP="100" PercentPvM="350" /> <!-- Holy Bolt Strengthener -->	
+    <Skill ID="1223" PercentPvP="100" PercentPvM="260" /> <!--Holy Bolt Enhancement Skill -->
+    <Skill ID="2047" PercentPvP="100" PercentPvM="260" /> <!-- Holy Bolt of Gale -->
+	
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ MG ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+	<Skill ID="733" PercentPvP="90" PercentPvM="100" /> <!-- Dark Blast -->	
+	<Skill ID="1089" PercentPvP="100" PercentPvM="95" /> <!-- Dark Blast Enhancement -->
+
+	<Skill ID="1215" PercentPvP="100" PercentPvM="84" /> <!-- Havok Spear Enhancement -->
+	<Skill ID="2051" PercentPvP="120" PercentPvM="105" /> <!-- Havok Spear of Wrath -->
+
+	<Skill ID="1214" PercentPvP="85" PercentPvM="66" /> <!-- Chaos Blade Enhancement Skill -->	
+	<Skill ID="2049" PercentPvP="90" PercentPvM="50" /> <!-- Chaos Blade of Saturation -->	
+	
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ DL ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	
+	<Skill ID="2054" PercentPvP="107" PercentPvM="105" /> <!-- Wind Soul of Saturation -->
+
+	<Skill ID="238" PercentPvP="80" PercentPvM="100" /> <!-- Chaotic Diseier -->
+	<Skill ID="523" PercentPvP="80" PercentPvM="100" /> <!-- Chaotic Diseier Strengthener -->
+	<Skill ID="1098" PercentPvP="80" PercentPvM="100" /> <!-- Chaotic Diseier Enhancement Skill -->	
+
+	<Skill ID="2095" PercentPvP="75" PercentPvM="125" /> <!-- Spirit Blast -->	
+	<Skill ID="911" PercentPvP="75" PercentPvM="125" /> <!-- Spirit Blast Strengthener -->
+	<Skill ID="1240" PercentPvP="75" PercentPvM="125" /> <!-- Spirit Blast Enhancement -->
+	<Skill ID="2096" PercentPvP="85" PercentPvM="285" /> <!-- Spirit Blast of Anger -->
+	
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ SUM ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	
+	<Skill ID="288" PercentPvP="70" PercentPvM="100" /> <!-- Death Scythe -->
+	<Skill ID="1155" PercentPvP="70" PercentPvM="100" /> <!-- Death Scythe Enhancement Skill -->
+	<Skill ID="2060" PercentPvP="70" PercentPvM="67" /> <!-- Death Scythe of Fury -->	
+	
+	<Skill ID="1102" PercentPvP="80" PercentPvM="66" /> <!-- Fire Beast Enhancement -->
+	<Skill ID="1105" PercentPvP="80" PercentPvM="67" /> <!-- Aqua Beast Enhancement -->
+	<Skill ID="2058" PercentPvP="90" PercentPvM="65" /> <!-- Fire Beast of Saturation -->	
+	
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ RF ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+	<Skill ID="2061" PercentPvP="100" PercentPvM="114" /> <!-- Dark Side of Saturation -->
+	
+	<Skill ID="2063" PercentPvP="110" PercentPvM="68" /> <!-- Spirit Hook of Saturation -->
+	
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ GL ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	
+	<Skill ID="2036" PercentPvP="100" PercentPvM="90" /> <!-- Oversting -->
+	<Skill ID="894" PercentPvP="100" PercentPvM="90" /> <!-- Oversting Strengthener -->
+	<Skill ID="1235" PercentPvP="100" PercentPvM="90" /> <!-- Oversting Enhancement -->
+	<Skill ID="2065" PercentPvP="112" PercentPvM="120" /> <!-- Oversting of Saturation -->
+	
+	<Skill ID="2085" PercentPvP="100" PercentPvM="115" /> <!-- Wild Breath -->
+	<Skill ID="896" PercentPvP="100" PercentPvM="115" /> <!-- Wild Breath Strengthener -->
+	<Skill ID="1236" PercentPvP="100" PercentPvM="115" /> <!-- Wild Breath Enhancement -->
+	<Skill ID="2089" PercentPvP="100" PercentPvM="130" /> <!-- Wild Breath of Gale -->	
+	
+	<Skill ID="1117" PercentPvP="230" PercentPvM="100" /> <!-- Magic Pin Enhancement -->	
+	
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ RW ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+	<Skill ID="2103" PercentPvP="115" PercentPvM="70" /> <!-- Rune Phrase of Saturation -->
+	<Skill ID="1505" PercentPvP="95" PercentPvM="62" /> <!-- Rune Phrase Enhancement -->
+	<Skill ID="1504" PercentPvP="105" PercentPvM="80" /> <!-- Runic Spear Enhancement -->	
+	
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ SL ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	
+    <Skill ID="780" PercentPvP="90" PercentPvM="100" /> <!-- Sword Inertia Mastery -->		
+	<Skill ID="1158" PercentPvP="90" PercentPvM="69" /> <!-- Sword Inertia Enhancement -->
+	
+	<Skill ID="1159" PercentPvP="65" PercentPvM="103" /> <!-- Bat Flock Enhancement -->
+	
+	<Skill ID="1160" PercentPvP="70" PercentPvM="120" /> <!-- Pierce Attack Enhancement -->
+    <Skill ID="2071" PercentPvP="110" PercentPvM="120" /> <!-- Pierce Attack of Saturation -->	
+
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ GC ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+	<Skill ID="2003" PercentPvP="100" PercentPvM="175" /> <!-- Ice Blast -->		
+	<Skill ID="1212" PercentPvP="100" PercentPvM="175" /> <!-- Ice Blast Enhancement -->
+
+	<Skill ID="1213" PercentPvP="90" PercentPvM="63" /> <!-- Busting Flare Enhancement -->
+	<Skill ID="2073" PercentPvP="103" PercentPvM="68" /> <!-- Bursting Flare of Gale -->
+
+	
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ LW ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+	<Skill ID="1221" PercentPvP="100" PercentPvM="72" /> <!-- Dragon Violent enhancement -->
+	
+	<Skill ID="1216" PercentPvP="80" PercentPvM="60" /> <!-- Spear Storm Enhancement -->
+	<Skill ID="2080" PercentPvP="90" PercentPvM="69" /> <!-- Spear Storm of Saturation -->
+	
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ ML ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+	<Skill ID="2076" PercentPvP="105" PercentPvM="110" /> <!-- Ultimate Storm of Saturation -->	
+	
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ IK ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+	<Skill ID="881" PercentPvP="60" PercentPvM="200" /> <!-- Blade Storm Strengthener -->	
+	<Skill ID="882" PercentPvP="60" PercentPvM="200" /> <!-- Blade Storm Mastery -->	
+	<Skill ID="1233" PercentPvP="60" PercentPvM="200" /> <!-- Blade Storm Enhancement Skill -->	
+	<Skill ID="2082" PercentPvP="60" PercentPvM="170" /> <!-- Blade Storm of Saturation -->	
+	
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ AC ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	
+	<Skill ID="2094" PercentPvP="90" PercentPvM="50" /> <!-- Fiery Countless Weapon -->	
+	<Skill ID="1239" PercentPvP="100" PercentPvM="63" /> <!-- Countless Weapon Enhancement Skill -->	
+
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~ CR ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+	<Skill ID="2106" PercentPvP="74" PercentPvM="30" /> <!-- Holly Sweep -->
+	<Skill ID="921" PercentPvP="74" PercentPvM="65" /> <!-- Holly Sweep Strengthener -->
+	<Skill ID="1507" PercentPvP="74" PercentPvM="47" /> <!-- Holly Sweep Enhancement Skill -->
+
+	<Skill ID="923" PercentPvP="70" PercentPvM="33" /> <!-- Secred Impact Strengthener -->
+	<Skill ID="1508" PercentPvP="70" PercentPvM="27" /> <!-- Secred Impact Enhancement Skill -->
+	<Skill ID="2109" PercentPvP="70" PercentPvM="25" /> <!-- Sacred Impact of Gale -->	
+
+</SkillAdjuster>

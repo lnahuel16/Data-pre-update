@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2022 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+//~~ For detailed explanation of the bags system refer to ### Item Bags System Description ###.txt included in \Data\ItemBags\
+-->
+
+<ItemBag>
+<BagConfig Name="Item_(14,369,0)_Roomy_Card_Box_(Higher)" ItemRate="10000" SetItemRate="0" SetItemCount="1" MasterySetItemInclude="0"  MoneyDrop="0" IsPentagramForBeginnersDrop="0" PartyDropRate="0" PartyOneDropOnly="0" PartyShareType="0" BagUseEffect="-1" BagUseRate="10000" />
+<SummonBook Enable="0" DropRate="0" ItemCat="0" ItemIndex="0" />
+<AddCoin Enable="0" CoinType="0" CoinValue="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX" />
+<Ruud GainRate="0" MinValue="1" MaxValue="10" PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX" />
+
+<DropSection UseMode="-1" DisplayName="Section 1"> 
+    <DropAllow DW="1" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="285" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="285" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="285" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="285" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="285" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="5" Index="104" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Staff -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="1" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="284" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="284" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="284" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="284" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="284" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="0" Index="116" ItemMinLevel="15" ItemMaxLevel="15" Skill="1" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Sword -->
+			<Item Cat="0" Index="116" ItemMinLevel="15" ItemMaxLevel="15" Skill="1" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Sword -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow>     
+     
+    <DropAllow DW="0" DK="0" ELF="1" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="286" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="286" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="286" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="286" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="286" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="4" Index="64" ItemMinLevel="15" ItemMaxLevel="15" Skill="1" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Bow -->
+			<Item Cat="4" Index="65" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Quiver -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="1" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1"> <!-- FALTA EL MG -->
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="1" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="289" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="289" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="289" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="289" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="289" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+            <Item Cat="2" Index="48" ItemMinLevel="15" ItemMaxLevel="15" Skill="1" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Scepter -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="1" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="287" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="287" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="287" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="287" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="287" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="5" Index="105" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Stick-->
+			<Item Cat="5" Index="106" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Book -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="1" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="290" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="290" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="290" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="290" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+            <Item Cat="0" Index="118" ItemMinLevel="15" ItemMaxLevel="15" Skill="1" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Claws -->
+            <Item Cat="0" Index="118" ItemMinLevel="15" ItemMaxLevel="15" Skill="1" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Claws -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="1" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="291" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="291" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="291" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="291" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="291" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+            <Item Cat="3" Index="33" ItemMinLevel="15" ItemMaxLevel="15" Skill="1" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Lance -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="1" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="294" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="294" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="294" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="294" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="294" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="2" Index="49" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Rune Mace -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="1" GC="0" LW="0" LM="0" IK="0" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="295" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="295" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="295" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="295" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="295" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="0" Index="119" ItemMinLevel="15" ItemMaxLevel="15" Skill="1" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Short Sword -->
+			<Item Cat="0" Index="119" ItemMinLevel="15" ItemMaxLevel="15" Skill="1" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Short Sword -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="1" LW="0" LM="0" IK="0" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="297" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="297" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="297" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="297" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="297" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="4" Index="63" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Magic Gun -->
+			<Item Cat="4" Index="63" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Magic Gun -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="1" LM="0" IK="0" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="298" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="298" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="298" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="298" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="298" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="5" Index="104" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Staff -->
+			<Item Cat="5" Index="107" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Magic Book -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop> 
+    </DropAllow>
+         
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="1" IK="0" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="299" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="299" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="299" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="299" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="299" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="5" Index="108" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Orb -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+         
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="1" AC="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="314" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="314" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="314" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="314" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="314" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="0" Index="121" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Blade -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+         
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="1"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="349" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="349" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="349" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="349" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="349" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="5" Index="122" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Wand -->
+			<Item Cat="5" Index="141" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" /> <!-- Apocalypse Elixir -->
+			<Item Cat="14" Index="371" ItemMinLevel="0" ItemMaxLevel="0" Durability="150" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<Item Cat="20" Index="238" ItemMinLevel="0" ItemMaxLevel="0" Durability="255" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+</DropSection>
+</ItemBag>

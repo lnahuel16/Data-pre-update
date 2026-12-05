@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2019 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// For detailed explanation of the shops system refer to ### Shops System Description ###.txt included in \Data\Shops\
+-->
+
+<Shop>
+	<Tab Id="1">
+        <!--  Spin Step Scroll -->
+		<Item Cat="12" Index="271" Level="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="0" />
+        
+        <!--  Harsh Strike Scroll -->
+		<Item Cat="12" Index="274" Level="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="0" />
+        
+        <!--  Magic Pin Scroll -->
+		<Item Cat="12" Index="273" Level="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="0" />
+        
+        <!--  Breche Scroll -->
+		<Item Cat="12" Index="277" Level="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="0" />
+        
+        <!--  Shining Peak Scroll -->
+		<Item Cat="12" Index="275" Level="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="0" />
+        
+        <!--  Obsidian Scroll -->
+		<Item Cat="12" Index="272" Level="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="0" />
+        
+        <!--  Wrath Scroll -->
+		<Item Cat="12" Index="276" Level="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="0" />
+        
+        <!-- Lapid Lance -->
+        <Item Cat="3" Index="13" Level="0" Skill="1" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        <!-- Prickle Lance -->
+        <Item Cat="3" Index="17" Level="0" Skill="1" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        <!-- Conmocion Lance -->
+        <Item Cat="3" Index="14" Level="0" Skill="1" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        <!-- Alacran Lance -->
+        <Item Cat="3" Index="18" Level="0" Skill="1" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        <!-- Pluma Lance -->
+        <Item Cat="3" Index="15" Level="0" Skill="1" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        <!-- Vis Lance -->
+        <Item Cat="3" Index="16" Level="0" Skill="1" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        <!-- Alacran Shield -->
+        <Item Cat="6" Index="31" Level="3" Skill="1" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        <!-- Lapid Shield -->
+        <Item Cat="6" Index="29" Level="3" Skill="1" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+	</Tab>
+	<Tab Id="2">
+		<!---------------------->
+        <!-- [ Robust Set] -->		
+        <!---------------------->
+
+        <!-- Helmet -->
+        <Item Cat="7" Index="91" Level="0" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Armor -->
+        <Item Cat="8" Index="91" Level="0" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Pants -->
+        <Item Cat="9" Index="91" Level="0" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Gloves -->
+        <Item Cat="10" Index="91" Level="0" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Boots -->
+        <Item Cat="11" Index="91" Level="0" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        
+        <!---------------------->
+        <!-- [ Gru Hill Set] -->		
+        <!---------------------->
+
+        <!-- Helmet -->
+        <Item Cat="7" Index="92" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Armor -->
+        <Item Cat="8" Index="92" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Pants -->
+        <Item Cat="9" Index="92" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Gloves -->
+        <Item Cat="10" Index="92" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Boots -->
+        <Item Cat="11" Index="92" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        
+        <!---------------------->
+        <!-- [ Princie Set] -->		
+        <!---------------------->
+
+        <!-- Helmet -->
+        <Item Cat="7" Index="93" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Armor -->
+        <Item Cat="8" Index="93" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Pants -->
+        <Item Cat="9" Index="93" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Gloves -->
+        <Item Cat="10" Index="93" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Boots -->
+        <Item Cat="11" Index="93" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        
+        <!---------------------->
+        <!-- Hirat Set] -->		
+        <!---------------------->
+
+        <!-- Helmet -->
+        <Item Cat="7" Index="94" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Armor -->
+        <Item Cat="8" Index="94" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Pants -->
+        <Item Cat="9" Index="94" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Gloves -->
+        <Item Cat="10" Index="94" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Boots -->
+        <Item Cat="11" Index="94" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        
+        <!---------------------->
+        <!-- Sate Set] -->		
+        <!---------------------->
+
+        <!-- Helmet -->
+        <Item Cat="7" Index="95" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Armor -->
+        <Item Cat="8" Index="95" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Pants -->
+        <Item Cat="9" Index="95" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Gloves -->
+        <Item Cat="10" Index="95" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Boots -->
+        <Item Cat="11" Index="95" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        
+       
+	</Tab>
+	<Tab Id="3">
+        
+        <!-- Orb of Twisting Slash -->
+        <Item Cat="12" Index="7" Level="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="0" />
+        
+        <!-- Orb of Anger Blow -->
+        <Item Cat="12" Index="12" Level="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="0" />
+        
+        <!-- Sword Inertia Bead -->
+		<Item Cat="12" Index="476" Level="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="0" />
+        
+        <!-- Bat Flock Bead -->
+		<Item Cat="12" Index="477" Level="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="0" />
+        
+        <!-- Detection Bead-->
+		<Item Cat="12" Index="478" Level="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="0" />
+        
+        <!-- Flat Short Sword -->
+        <Item Cat="0" Index="66" Level="0" Skill="1" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        <!-- Dacia Short Sword  -->
+        <Item Cat="0" Index="67" Level="3" Skill="1" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        <!-- Cookery Short Sword  -->
+        <Item Cat="0" Index="68" Level="3" Skill="1" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+    </Tab>
+	<Tab Id="4">
+
+        <!---------------------->
+        <!-- [Slayer Red Wing Set] -->		
+        <!---------------------->
+
+        <!-- Helmet -->
+        <Item Cat="7" Index="174" Level="0" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Armor -->
+        <Item Cat="8" Index="174" Level="0" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Pants -->
+        <Item Cat="9" Index="174" Level="0" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Gloves -->
+        <Item Cat="10" Index="174" Level="0" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Boots -->
+        <Item Cat="11" Index="174" Level="0" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+        
+        <!---------------------->
+        <!-- Slayer (A) Set] -->		
+        <!---------------------->
+
+        <!-- Helmet -->
+        <Item Cat="7" Index="175" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Armor -->
+        <Item Cat="8" Index="175" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Pants -->
+        <Item Cat="9" Index="175" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Gloves -->
+        <Item Cat="10" Index="175" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Boots -->
+        <Item Cat="11" Index="175" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" /> 
+        
+        
+        <!---------------------->
+        <!-- Slayer Demonic (A) Set] -->		
+        <!---------------------->
+
+        <!-- Helmet -->
+        <Item Cat="7" Index="176" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Armor -->
+        <Item Cat="8" Index="176" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Pants -->
+        <Item Cat="9" Index="176" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Gloves -->
+        <Item Cat="10" Index="176" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Boots -->
+        <Item Cat="11" Index="176" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" /> 
+        
+        
+        <!---------------------->
+        <!-- Nightwing Set] -->		
+        <!---------------------->
+
+        <!-- Helmet -->
+        <Item Cat="7" Index="177" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Armor -->
+        <Item Cat="8" Index="177" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Pants -->
+        <Item Cat="9" Index="177" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Gloves -->
+        <Item Cat="10" Index="177" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" />
+
+        <!-- Boots -->
+        <Item Cat="11" Index="177" Level="3" Skill="0" Luck="1" Option="3" Exc="-1" SetItem="0" SocketCount="0" Elemental="0" Serial="1" /> 
+	</Tab>
+	<Tab Id="5">
+		<!-- Insert shop data here -->
+	</Tab>
+</Shop>

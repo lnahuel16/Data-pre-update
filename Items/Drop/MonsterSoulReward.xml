@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2024 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### MonsterSoulReward::Converter ###
+//	Level: Level of converter, 1-5
+//
+// ### MonsterSoulReward::Converter::Category ###
+//	Number: Number of section to reward items from, 1-3
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Each converter level can have up to three reward categories. Category to reward item from is selected by player
+//~~ upon reward compensation procedure after collecting required number of souls.
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// ### MonsterSoulReward::Converter::Category::RewardKind ###
+//	Number: Section of items to reward items from, 1-2
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Each Category can have up to two RewardKind sections. If defined, every RewardKind section will issue one reward
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// ### MonsterSoulReward::Converter::Category::RewardKind::Reward ###
+//	ItemCat: Category of item to reward, see ItemList.xml
+//	ItemIndex: Index of item to reward, see ItemList.xml
+//	ItemMinLevel: Minimum level of reward item, 0-15
+//	ItemMaxLevel: Maximum level of reward item, 0-15
+//	Durability: Durability of item to reward, if set to 0 system will use default durability from ItemList.xml
+//	Durability="0" Skill:
+//		~ -1: Random, 50/50% chance to get Durability="0" Skill option
+//		~ 0: No Durability="0" Skill
+//		~ 1: Durability="0" Skill
+//
+//	Luck:
+//		~ -1: Random, 50/50% chance to get luck option
+//		~ 0: No Luck
+//		~ 1: Luck
+//	Option: 
+//		~ -1: Random, from +4 to +16/+28 depending on general server setting of max option
+//		~ 0: No Option
+//		~ 1-7: +4 to + 28
+//
+//	Exc:
+//		Excellent Options:
+//			-1: No exc option
+//			-2: Random count of random options (based on rates from ExcellentOptions.xml)
+//			-3;X: Specified count of random options, the 'X' defines count of excellent options, max 9 (options selection based on rates from ExcellentOptions.xml)
+//			-10: A draw of bonus and excellent options set from MasteryExcOptions.xml. If used, the Durability="0" Skill and luck attributes from this file are ignored, see referred file for further details.
+//			X;X;X;X;X;X;X;X;X: Defined excellent options, the 'X' is excellent option ID based on ExcellentOptions.xml, maximum 9 options can be defined
+//		Grade Options (4th and 5th Wings - 5th Wings can support up to two grade options of level 0 only):
+//			-1: No grade option
+//			-2: Random count of random options (based on rates from ItemGradeOption.xml)
+//			-3;X: Specified count of random options, the 'X' defines count of grade options, max 4 (options selection based on rates from ItemGradeOption.xml)
+//			ID1;LV1;ID2;LV2;ID3;LV3;ID4;LV4: Defines grade option index and option level, the 'IDX' is grade option index and LVX is grade option level based on Index and GradeXVal (0-9) from ItemGradeOption.xml, maximum 4 options can be defined
+//		Guardian Items:
+//			-1: No option
+//			-2;X: Random count of random options (based on rates from GuardianItemOption.xml), the 'X' takes value 0 or 1, determining whether to generate random elite option or not
+//			-3;X;Y: Specified count of random options, the 'X' defines count of options, max 4, the 'Y' takes value 0 or 1, determining whether to generate random elite option or not
+//			X;X;X;X;Y: Defines specific options, the 'X' is guardian regular option index from GuardianItemOption.xml::OptionList section, maximum 4 options can be defined, -1 if not applies, the Y is elite option index from GuardianItemOption.xml::EliteOptionList, must be defined as 5th argument, -1 if not applies
+//		Artifact Items:
+//			-1: No Option
+//			-2: Random options set (based on rates from ArtifactSystem.xml)
+//			X1;Y1;X2;Y2;X3;Y3: X is OptionType value from ArtifactOption.xml, -1 if not applies, Y is value index, 1~10, referring to ValueX of selected option, -1 if not applies
+//		WingCore:
+//			-1: No Option
+//			-2: Random count of random options (based on rates from WingCoreOption.xml)
+//
+//	SetItem:
+//		~ 0: no ancient,
+//		~ 1: ancient (random Tier of specified item) - must be added as ancient, otherwise option will be ignored
+//
+//	SocketCount:
+//		~ 0: no Socket slots
+//		~ 1: up to one slot
+//		~ 2: up to two slots
+//		~ 3: up to three slots
+//		~ 4: up to four slots
+//		~ 5: up to five slots
+//	    ~ -2: random count of socket slots (Pentagrams and Socket Items)
+//
+//	ElementalItem:
+//		~ -1: Random attribute
+//		~ 0: no element
+//		~ 1: Fire
+//		~ 2: Water
+//		~ 3: Earth
+//		~ 4: Wind
+//		~ 5: Darkness
+//
+//	Rate: Rate of getting specific reward, n/1000000
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Sum of all items per RewardKind should be equal to 1000000, otherwise there is chance item will not be rewarded
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+<MonsterSoulReward>
+	<Converter Level="1">
+		<Category Number="1">
+			<RewardKind Number="0">
+				<Reward ItemCat="14" ItemIndex="489" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="1000000" /> <!-- Ruud Box (400) -->
+			</RewardKind>
+			<RewardKind Number="1">
+				<Reward ItemCat="14" ItemIndex="480" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="1000000" /> <!-- [Lvl 1] Soul Converter Box 1000-1500 Ruud -->
+			</RewardKind>
+		</Category>
+		<Category Number="2">
+			<RewardKind Number="0">
+				<Reward ItemCat="12" ItemIndex="221" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="1000000" /> <!-- Errtel of Anger -->
+			</RewardKind>
+			<RewardKind Number="1">
+				<Reward ItemCat="12" ItemIndex="217" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="70000" /> <!--Thoughtful Sage's Jewel-->
+				<Reward ItemCat="12" ItemIndex="202" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="70000" /> <!--Lorencia Knights' Iron Shield-->
+				<Reward ItemCat="12" ItemIndex="203" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="70000" /> <!--Iron Shield of the Magic-->
+				<Reward ItemCat="12" ItemIndex="204" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="70000" /> <!--Hero Elixir-->
+				<Reward ItemCat="12" ItemIndex="205" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="70000" /> <!--Brave Hero Elixir-->
+				<Reward ItemCat="12" ItemIndex="206" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="70000" /> <!--Gladiator's Dagger-->
+				<Reward ItemCat="12" ItemIndex="207" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="70000" /> <!--Merciless Gladiator's Dagger-->
+				<Reward ItemCat="12" ItemIndex="208" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="70000" /> <!--Kundun's Madness Blade-->
+				<Reward ItemCat="12" ItemIndex="209" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="70000" /> <!--Kundun's Magic Spell Scroll-->
+				<Reward ItemCat="12" ItemIndex="210" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="70000" /> <!--Empire Guardians' Stronghold-->
+				<Reward ItemCat="12" ItemIndex="211" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="70000" /> <!--Ancient Icarus Scroll-->
+				<Reward ItemCat="12" ItemIndex="221" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="57500" /> <!--Errtel of Anger -->
+				<Reward ItemCat="12" ItemIndex="231" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="57500" /> <!--Errtel of Blessing -->
+				<Reward ItemCat="12" ItemIndex="241" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="57500" /> <!--Errtel of Integrity -->
+				<Reward ItemCat="12" ItemIndex="251" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="57500" /> <!--Errtel of Divinity -->
+			</RewardKind>
+		</Category>
+	</Converter>
+	<Converter Level="2">
+		<Category Number="1">
+			<RewardKind Number="0">
+				<Reward ItemCat="14" ItemIndex="489" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="1000000" /> <!-- Ruud Box (400) -->
+			</RewardKind>
+			<RewardKind Number="1">
+				<Reward ItemCat="14" ItemIndex="481" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="1000000" /> <!-- [Lvl 2] Soul Converter Box -->
+			</RewardKind>
+		</Category>
+		<Category Number="2">
+			<RewardKind Number="0">
+				<Reward ItemCat="12" ItemIndex="231" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="1000000" /> <!--Errtel of Blessing -->
+			</RewardKind>
+			<RewardKind Number="1">
+				<Reward ItemCat="12" ItemIndex="217" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="60000" /> <!--Thoughtful Sage's Jewel-->
+				<Reward ItemCat="12" ItemIndex="202" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="60000" /> <!--Lorencia Knights' Iron Shield-->
+				<Reward ItemCat="12" ItemIndex="203" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="60000" /> <!--Iron Shield of the Magic-->
+				<Reward ItemCat="12" ItemIndex="204" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="60000" /> <!--Hero Elixir-->
+				<Reward ItemCat="12" ItemIndex="205" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="60000" /> <!--Brave Hero Elixir-->
+				<Reward ItemCat="12" ItemIndex="206" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="60000" /> <!--Gladiator's Dagger-->
+				<Reward ItemCat="12" ItemIndex="207" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="60000" /> <!--Merciless Gladiator's Dagger-->
+				<Reward ItemCat="12" ItemIndex="208" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="60000" /> <!--Kundun's Madness Blade-->
+				<Reward ItemCat="12" ItemIndex="209" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="60000" /> <!--Kundun's Magic Spell Scroll-->
+				<Reward ItemCat="12" ItemIndex="210" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="60000" /> <!--Empire Guardians' Stronghold-->
+				<Reward ItemCat="12" ItemIndex="211" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="60000" /> <!--Ancient Icarus Scroll-->
+                <Reward ItemCat="12" ItemIndex="212" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="99" ElementalItem="-1" Rate="40000" /> <!--Arca's Prophecy-->
+				<Reward ItemCat="12" ItemIndex="213" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="99" ElementalItem="-1" Rate="40000" /> <!--Antonia's Sword-->
+				<Reward ItemCat="12" ItemIndex="214" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="99" ElementalItem="-1" Rate="40000" /> <!--Kundun's Seal Scroll-->
+				<Reward ItemCat="12" ItemIndex="221" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="47500" /> <!--Errtel of Anger -->
+				<Reward ItemCat="12" ItemIndex="231" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="57500" /> <!--Errtel of Blessing -->
+				<Reward ItemCat="12" ItemIndex="241" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="57500" /> <!--Errtel of Integrity -->
+				<Reward ItemCat="12" ItemIndex="251" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="57500" /> <!--Errtel of Divinity -->
+			</RewardKind>
+		</Category>
+	</Converter>
+	<Converter Level="3">
+		<Category Number="1">
+			<RewardKind Number="0">
+				<Reward ItemCat="14" ItemIndex="489" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="1000000" /> <!-- Ruud Box (400) -->
+			</RewardKind>
+			<RewardKind Number="1">
+				<Reward ItemCat="14" ItemIndex="482" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="1000000" /> <!-- [Lvl 3] Soul Converter Box -->
+			</RewardKind>
+		</Category>
+		<Category Number="2">
+			<RewardKind Number="0">
+				<Reward ItemCat="12" ItemIndex="241" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="1000000" /> <!--Errtel of Integrity -->
+			</RewardKind>
+			<RewardKind Number="1">
+				<Reward ItemCat="12" ItemIndex="217" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="60000" /> <!--Thoughtful Sage's Jewel-->
+				<Reward ItemCat="12" ItemIndex="202" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="60000" /> <!--Lorencia Knights' Iron Shield-->
+				<Reward ItemCat="12" ItemIndex="203" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="60000" /> <!--Iron Shield of the Magic-->
+				<Reward ItemCat="12" ItemIndex="204" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="60000" /> <!--Hero Elixir-->
+				<Reward ItemCat="12" ItemIndex="205" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="60000" /> <!--Brave Hero Elixir-->
+				<Reward ItemCat="12" ItemIndex="206" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="60000" /> <!--Gladiator's Dagger-->
+				<Reward ItemCat="12" ItemIndex="207" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="60000" /> <!--Merciless Gladiator's Dagger-->
+				<Reward ItemCat="12" ItemIndex="208" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="60000" /> <!--Kundun's Madness Blade-->
+				<Reward ItemCat="12" ItemIndex="209" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="60000" /> <!--Kundun's Magic Spell Scroll-->
+				<Reward ItemCat="12" ItemIndex="210" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="60000" /> <!--Empire Guardians' Stronghold-->
+				<Reward ItemCat="12" ItemIndex="211" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="60000" /> <!--Ancient Icarus Scroll-->
+                <Reward ItemCat="12" ItemIndex="212" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="99" ElementalItem="-1" Rate="40000" /> <!--Arca's Prophecy-->
+				<Reward ItemCat="12" ItemIndex="213" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="99" ElementalItem="-1" Rate="40000" /> <!--Antonia's Sword-->
+				<Reward ItemCat="12" ItemIndex="214" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="99" ElementalItem="-1" Rate="40000" /> <!--Kundun's Seal Scroll-->
+				<Reward ItemCat="12" ItemIndex="221" ItemMinLevel="3" ItemMaxLevel="3" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="47500" /> <!--Errtel of Anger -->
+				<Reward ItemCat="12" ItemIndex="231" ItemMinLevel="3" ItemMaxLevel="3" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="57500" /> <!--Errtel of Blessing -->
+				<Reward ItemCat="12" ItemIndex="241" ItemMinLevel="3" ItemMaxLevel="3" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="57500" /> <!--Errtel of Integrity -->
+				<Reward ItemCat="12" ItemIndex="251" ItemMinLevel="3" ItemMaxLevel="3" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="57500" /> <!--Errtel of Divinity -->
+			</RewardKind>
+		</Category>
+	</Converter>
+	<Converter Level="4">
+		<Category Number="1">
+			<RewardKind Number="0">
+				<Reward ItemCat="14" ItemIndex="489" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="1000000" /> <!-- Ruud Box (400) -->
+			</RewardKind>
+			<RewardKind Number="1">
+				<Reward ItemCat="14" ItemIndex="483" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="1000000" /> <!-- [Lvl 4] Soul Converter Box -->
+			</RewardKind>
+		</Category>
+		<Category Number="2">
+			<RewardKind Number="0">
+				<Reward ItemCat="12" ItemIndex="251" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="1000000" /> <!--Errtel of Divinity -->
+			</RewardKind>
+			<RewardKind Number="1">
+				<Reward ItemCat="12" ItemIndex="217" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="50000" /> <!--Thoughtful Sage's Jewel-->
+				<Reward ItemCat="12" ItemIndex="202" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="50000" /> <!--Lorencia Knights' Iron Shield-->
+				<Reward ItemCat="12" ItemIndex="203" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="50000" /> <!--Iron Shield of the Magic-->
+				<Reward ItemCat="12" ItemIndex="204" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="50000" /> <!--Hero Elixir-->
+				<Reward ItemCat="12" ItemIndex="205" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="50000" /> <!--Brave Hero Elixir-->
+				<Reward ItemCat="12" ItemIndex="206" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="50000" /> <!--Gladiator's Dagger-->
+				<Reward ItemCat="12" ItemIndex="207" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="-2" ElementalItem="-1" Rate="50000" /> <!--Merciless Gladiator's Dagger-->
+				<Reward ItemCat="12" ItemIndex="208" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="50000" /> <!--Kundun's Madness Blade-->
+				<Reward ItemCat="12" ItemIndex="209" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="50000" /> <!--Kundun's Magic Spell Scroll-->
+				<Reward ItemCat="12" ItemIndex="210" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="50000" /> <!--Empire Guardians' Stronghold-->
+				<Reward ItemCat="12" ItemIndex="211" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="60000" /> <!--Ancient Icarus Scroll-->
+                <Reward ItemCat="12" ItemIndex="212" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="99" ElementalItem="-1" Rate="40000" /> <!--Arca's Prophecy-->
+				<Reward ItemCat="12" ItemIndex="213" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="99" ElementalItem="-1" Rate="40000" /> <!--Antonia's Sword-->
+				<Reward ItemCat="12" ItemIndex="214" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="99" ElementalItem="-1" Rate="40000" /> <!--Kundun's Seal Scroll-->
+                <Reward ItemCat="12" ItemIndex="306" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="40000" /> <!--Rundeil's Goldentune Harp-->
+				<Reward ItemCat="12" ItemIndex="307" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="40000" /> <!--Lemuria's Orb-->
+				<Reward ItemCat="12" ItemIndex="308" ItemMinLevel="0" ItemMaxLevel="0" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="98" ElementalItem="-1" Rate="40000" /> <!--Norrwen's Bloodstring Lyra-->
+				<Reward ItemCat="12" ItemIndex="221" ItemMinLevel="6" ItemMaxLevel="6" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="42500" /> <!--Errtel of Anger -->
+				<Reward ItemCat="12" ItemIndex="231" ItemMinLevel="6" ItemMaxLevel="6" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="42500" /> <!--Errtel of Blessing -->
+				<Reward ItemCat="12" ItemIndex="241" ItemMinLevel="6" ItemMaxLevel="6" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="42500" /> <!--Errtel of Integrity -->
+				<Reward ItemCat="12" ItemIndex="251" ItemMinLevel="6" ItemMaxLevel="6" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="42500" /> <!--Errtel of Divinity -->
+			</RewardKind>
+		</Category>
+	</Converter>
+	<Converter Level="5">
+		<Category Number="1">
+			<RewardKind Number="0">
+				<Reward ItemCat="14" ItemIndex="489" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="1000000" /> <!-- Ruud Box (400) -->
+			</RewardKind>
+			<RewardKind Number="1">
+				<Reward ItemCat="14" ItemIndex="484" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="1000000" /> <!-- [Lvl 5] Soul Converter Box -->
+			</RewardKind>
+		</Category>
+		<Category Number="2">
+			<RewardKind Number="0">
+				<Reward ItemCat="12" ItemIndex="261" ItemMinLevel="6" ItemMaxLevel="6" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="1000000" /> <!--Errtel of Radiance -->
+			</RewardKind>
+			<RewardKind Number="1">
+				<Reward ItemCat="12" ItemIndex="221" ItemMinLevel="6" ItemMaxLevel="6" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="42500" /> <!--Errtel of Anger -->
+				<Reward ItemCat="12" ItemIndex="231" ItemMinLevel="6" ItemMaxLevel="6" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="42500" /> <!--Errtel of Blessing -->
+				<Reward ItemCat="12" ItemIndex="241" ItemMinLevel="6" ItemMaxLevel="6" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="42500" /> <!--Errtel of Integrity -->
+				<Reward ItemCat="12" ItemIndex="251" ItemMinLevel="6" ItemMaxLevel="6" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="42500" /> <!--Errtel of Divinity -->
+                <Reward ItemCat="12" ItemIndex="261" ItemMinLevel="6" ItemMaxLevel="6" Durability="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" Rate="30000" /> <!--Errtel of Radiance -->
+			</RewardKind>
+		</Category>
+		<Category Number="3">
+			<RewardKind Number="0">
+                <Reward ItemCat="12" ItemIndex="457" ItemMinLevel="0" ItemMaxLevel="10" Durability="0" Skill="0" Luck="0" Option="0" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="500000" /> <!--Rage Earring R-->
+                <Reward ItemCat="12" ItemIndex="449" ItemMinLevel="0" ItemMaxLevel="10" Durability="0" Skill="0" Luck="0" Option="0" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="500000" /> <!--Rage Earring L-->
+			</RewardKind>
+			<RewardKind Number="1">
+                <Reward ItemCat="12" ItemIndex="457" ItemMinLevel="0" ItemMaxLevel="10" Durability="0" Skill="0" Luck="0" Option="0" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="250000" /> <!--Rage Earring R-->
+                <Reward ItemCat="12" ItemIndex="449" ItemMinLevel="0" ItemMaxLevel="10" Durability="0" Skill="0" Luck="0" Option="0" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="250000" /> <!--Rage Earring L-->
+                <Reward ItemCat="13" ItemIndex="174" ItemMinLevel="0" ItemMaxLevel="15" Durability="0" Skill="0" Luck="0" Option="0" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="150000" /> <!--Ring of Block-->
+                <Reward ItemCat="13" ItemIndex="171" ItemMinLevel="0" ItemMaxLevel="15" Durability="0" Skill="0" Luck="0" Option="0" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="150000" /> <!--Necklace of Agony-->
+                <Reward ItemCat="12" ItemIndex="458" ItemMinLevel="0" ItemMaxLevel="10" Durability="0" Skill="0" Luck="0" Option="0" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="100000" /> <!--Ancestral Earring R-->
+                <Reward ItemCat="12" ItemIndex="450" ItemMinLevel="0" ItemMaxLevel="10" Durability="0" Skill="0" Luck="0" Option="0" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="100000" /> <!--Ancestral Earring L-->				
+			</RewardKind>
+		</Category>
+	</Converter>
+</MonsterSoulReward>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010 - 2018 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+// Chaos Castle survival event bag
+// STRICTLY NO COMMENTS INSIDE TAGS 
+-->
+<ItemBag>
+<BagConfig Name="Item_Box_Muun_Legendary" ItemRate="10000" SetItemRate="0"  MoneyDrop="2000" IsPentagramForBeginnersDrop="0"  PartyDropRate="0" PartyOneDropOnly="0" PartyShareType="0" BagUseEffect="-1" BagUseRate="10000" />
+<SummonBook Enable="0" DropRate="0" ItemCat="0" ItemIndex="0" />
+<AddCoin PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  Enable="1" CoinType="1" CoinValue="20" />
+<Ruud PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  GainRate="0" MinValue="1" MaxValue="10" />
+
+<DropSection UseMode="-1" DisplayName="Section 1"> <DropAllow DW="1" DK="1" ELF="1" MG="1" DL="1" SU="1" RF="1" GL="1" RW="1" SLA="1" GC="1" LW="1" LM="1" IK="1" AC="1" CR="1" CR="1"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+	<Drop Rate="10000" Type="0" Count="1">
+			<!-- Dragon Articles -->
+			<Item Cat="16" Index="31" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Legendary Warlock -->
+			<Item Cat="16" Index="134" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Elemental Elf -->
+			<Item Cat="16" Index="166" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Dark Lord -->
+			<Item Cat="16" Index="170" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Magic Swordsman Muren Rexmillon -->
+			<Item Cat="16" Index="151" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Fairy Queen Runedil -->
+			<Item Cat="16" Index="138" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- The Fairy Guardian -->
+			<Item Cat="16" Index="135" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Magician Gaion Karein -->
+			<Item Cat="16" Index="139" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Lemuria and Kundun -->
+			<Item Cat="16" Index="164" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Bell -->
+			<Item Cat="16" Index="109" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Rage Fighter -->
+			<Item Cat="16" Index="168" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Grow Lancer -->
+			<Item Cat="16" Index="169" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Illusion Knight Jacquard -->
+			<Item Cat="16" Index="167" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Alchemist -->
+			<Item Cat="16" Index="171" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Crusader -->
+			<Item Cat="16" Index="173" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+			<!-- Rune Wizard -->
+			<Item Cat="16" Index="172" ItemMinLevel="1" ItemMaxLevel="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Duration="0" />
+		</Drop>
+	</DropAllow> </DropSection>
+</ItemBag>

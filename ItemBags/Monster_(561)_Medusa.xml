@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010 - 2018 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// STRICTLY NO COMMENTS INSIDE TAGS 
+-->
+<ItemBag>
+	<BagConfig Name="Monster_Medusa" ItemRate="10000" SetItemRate="0" MoneyDrop="100000" BagUseRate="10000"  PartyDropRate="0" PartyOneDropOnly="0" PartyShareType="0" BagUseType="0" GCStorageType="0" GCRewardType="0" BagUseType="0" GCStorageType="0" GCRewardType="0" BagUseEffect="0" IsPentagramForBeginnersDrop="0" />
+	<AddCoin PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  Enable="1" CoinType="1" CoinValue="150" />
+	<Ruud PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  GainRate="0" MinValue="1" MaxValue="10" />
+	<SummonBook Enable="0" DropRate="0" ItemCat="14" ItemIndex="217" />
+	<DropSection UseMode="-1" DisplayName="Section 1"> <DropAllow DW="1" DK="1" ELF="1" MG="1" DL="1" SU="1" RF="1" GL="1" RW="1" SLA="1" GC="1" LW="1" LM="1" IK="1" AC="1" CR="1" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1" DisplayName="DropAllow">
+        
+		<Drop Rate="10000" Type="0" Count="7">			
+			<!-- Mysterious Stone x50 -->
+			<Item Cat="14" Index="345" ItemMinLevel="0" ItemMaxLevel="0" Durability="50" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+			<!-- Jewel of Luck x3 -->
+			<Item Cat="20" Index="504" ItemMinLevel="0" ItemMaxLevel="0" Durability="3" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />	
+			
+			<!-- Jewel of Kundun x1 -->
+			<Item Cat="20" Index="506" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />	
+
+			<!-- Jewel of Kundun x1 -->
+			<Item Cat="20" Index="506" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />	
+			
+			<!-- Jewel of Bless x30 -->
+			<Item Cat="14" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Durability="30" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />	
+			
+			<!-- Jewel of Bless x30 -->
+			<Item Cat="14" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Durability="30" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />	
+			
+			<!-- Jewel of Soul x30 -->
+			<Item Cat="14" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Durability="30" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />	
+			
+			<!-- Jewel of Soul x30 -->
+			<Item Cat="14" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Durability="30" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />	
+			
+			<!-- Jewel of Life x30 -->
+			<Item Cat="14" Index="16" ItemMinLevel="0" ItemMaxLevel="0" Durability="30" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />	
+			
+			<!-- Jewel of Life x30 -->
+			<Item Cat="14" Index="16" ItemMinLevel="0" ItemMaxLevel="0" Durability="30" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />	
+			
+			<!-- Jewel of Creation x30 -->
+			<Item Cat="14" Index="22" ItemMinLevel="0" ItemMaxLevel="0" Durability="30" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+			<!-- Jewel of Creation x30 -->
+			<Item Cat="14" Index="22" ItemMinLevel="0" ItemMaxLevel="0" Durability="30" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+			<!-- Jewel of Harmony x30 -->
+			<Item Cat="14" Index="42" ItemMinLevel="0" ItemMaxLevel="0" Durability="30" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lapidary Stone x50 -->
+            <Item Cat="13" Index="510" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+            
+            <!-- Lapidary Stone x50 -->
+            <Item Cat="13" Index="510" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+			<!-- Mastery Reward Chest(2000)-->
+			<Item Cat="14" Index="287" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+			<!-- Mastery Reward Chest(2000)-->
+			<Item Cat="14" Index="287" ItemMinLevel="0" ItemMaxLevel="0" Durability="1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Ability Crystal x20 -->
+            <Item Cat="20" Index="164" Durability="20" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- [BOUND] Ability Crystal x50 -->
+            <Item Cat="20" Index="238" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- Shining Temple Guard Reinforcement Stone x20 -->
+            <Item Cat="20" Index="278" Durability="20" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+			
+            <!-- [BOUND] Temple Guard Reinforcement Stone x50 -->
+            <Item Cat="20" Index="277" Durability="50" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+ 
+            <!--Seed Sphere (Water) lvl 4-->
+			<Item Cat="12" Index="119" ItemMinLevel="0" ItemMaxLevel="4" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+
+            <!--Seed Sphere (Wind) lvl 4-->
+			<Item Cat="12" Index="121" ItemMinLevel="0" ItemMaxLevel="5" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" />
+
+            <!--Seed Sphere (Earth) lvl 4-->
+			<Item Cat="12" Index="123" ItemMinLevel="0" ItemMaxLevel="3" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" /> 
+			
+            <!--Sealed Armor Sculpture x50-->
+            <Item Cat="14" Index="471" ItemMinLevel="0" ItemMaxLevel="0" Durability="50" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="-1" />
+			
+		</Drop>	     
+	</DropAllow> </DropSection>
+</ItemBag>

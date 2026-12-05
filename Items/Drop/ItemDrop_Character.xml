@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2024 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == Modify if you know what you do only!
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### CharacterItemDrop ###
+//	Enable: Deactivates or activates the system, 0/1
+//	CheckType:
+//		~ 0: drop counts to the player the item dropped for, items are not dropping if limit is reached but still can pick (loot) items dropped to other players
+//		~ 1: drop counts to player that obtains the item, items are still dropping after limit is reached but cannot be picked up
+//		~ 2: drop counts to player the item dropped for, item does not drop after limit is reached and cannot be picked up even if dropped to other player
+//		~ 3: drop counts to player that obtains the item, item does not drop after limit is reached and cannot be picked up if dropped to other player
+//
+// ### CharacterItemDrop::DropLimit::Item ###
+//	DropID: Unique ID of drop, matching DropID from CharacterItemDrop::DropItem::Item section, must be greater or equal 0
+//	MaxCount: Maximum number of items that can be dropped/obtained by character, max 2147483647
+//	Cat: Category of item, refer to ItemList.xml
+//	Index: Category of index, refer to ItemList.xml
+//	MinLevel: Minimum item level to drop, 0-15
+//	MaxLevel: Maximum item level to drop, 0-15
+//	Durability: durability of item to drop, 0 indicates automatically generated valid durability
+//	Skill:
+//		~ -1: random, based on ItemSkillRate/ExcItemSkillRate setting from ItemDropControl.ini
+//		~ 0: no skill
+//		~ 1: with skill
+//
+//	Luck:
+//		~ -1: random, based on ItemLuckRate/ExcItemLuckRate setting from ItemDropControl.ini
+//		~ 0: no luck
+//		~ 1: with luck
+//
+//	Option:
+//		~ -1: random, up to 16 or 28, depending on server setting
+//		~ -2: official and original option selection, complex to explain, depending on many aspects, max option value for this setting is +12, applies to excellent items, pendants and rings
+//		~ 0: no option
+//		~ 1,2,3,4,5,6,7: with specified option (+4,+8,+12,+16,+20,+24,+28), check ItemDropRateControl.xml::OptionDropMode for more info
+//
+//	Exc:
+//		-1: no exc option
+//		-2: random count of random options (based on rates from ExcellentOptions.xml)
+//		-3; X: Specified count of random options, the 'X' defines count of excellent options, max 9 (options selection based on rates from ExcellentOptions.xml)
+//		-10: A draw of bonus and excellent options set from MasteryExcOptions.xml. If used, the skill and luck attributes from this file are ignored, see referred file for further details.
+//		X;X;X;X;X;X;X;X;X: Defined excellent options, the 'X' is excellent option ID based on ExcellentOptions.xml, maximum 9 options can be defined
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ If exc item has been drawn a skill and luck are drawn on basis of ExcItemLuckRate and ExcItemSkillRate from ItemDropRateControl.ini, otherwise ItemLuckRate and ItemSkillRate are used.
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+//	Element:
+//		~ 0: No Elemental
+//		~ 1: Fire
+//		~ 2: Water
+//		~ 3: Earth
+//		~ 4: Wind
+//		~ 5: Darkness
+//		~ -1: Random (1-5)
+//		~ -2: Use PentagramItemDropRate.xml
+//
+//	SocketCount: Minimum and maximum socket count of item to drop, 1-5, usage: min;max, 0 to use SocketSystem.xml rates, for pentagram a rate of sockets from PentagramItemDropRate.xml are used
+//
+// ### CharacterItemDrop::DropItem::Item ###
+//	Cat: Category of item, refer to ItemList.xml
+//	Index: Category of index, refer to ItemList.xml
+//	Level: Level of item, 0-15
+//
+// ### CharacterItemDrop::DropItem::Item ###
+//	DropID: ID of drop referencing to DropID attribute from CharacterItemDrop::DropLimit::Item section
+//
+// ### CharacterItemDrop::DropItem::Item::Monster ###
+//	Index: Index of monster to apply drop to
+//	Rate: Chance rate of getting specific item drop, n/1000000
+//
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Limit resets every day at 12 PM and/or upon login if day passed since last reset time
+//~~ If item configured in 'DropItem' will not exist in 'DropLimit' the item will drop as limit would not exist
+//~~ Items are dropped on 'Rate' basis. System keeps drawing the items in order as defined in file.
+//~~ The 'Rate' attribute should be configured from lowest to highest. The limited items can drop as addition to general drop
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// STRICTLY NO COMMENTS INSIDE TAGS 
+-->
+
+<CharacterItemDrop Enable="1" CheckType="3">
+	<DropLimit>
+		<Item DropID="1" MaxCount="40" Cat="20" Index="164" MinLevel="0" MaxLevel="0" Durability="1" Skill="-1" Luck="-1" Option="0" Exc="-1" Element="0" SocketCount="0;0" /> <!-- Ability Crystal -->
+		<Item DropID="2" MaxCount="999" Cat="20" Index="238" MinLevel="0" MaxLevel="0" Durability="1" Skill="-1" Luck="-1" Option="0" Exc="-1" Element="0" SocketCount="0;0" /> <!-- [Bound] Ability Crystal -->
+		<Item DropID="3" MaxCount="9999" Cat="20" Index="277" MinLevel="0" MaxLevel="0" Durability="1" Skill="-1" Luck="-1" Option="0" Exc="-1" Element="0" SocketCount="0;0" /> <!-- [Bound] Temple Guard Reinforcement Stone -->
+		<Item DropID="4" MaxCount="9999" Cat="20" Index="308" MinLevel="0" MaxLevel="0" Durability="1" Skill="-1" Luck="-1" Option="0" Exc="-1" Element="0" SocketCount="0;0" /> <!-- [Bound] Imperial Upgrade Stone -->
+		<Item DropID="5" MaxCount="100" Cat="14" Index="247" MinLevel="0" MaxLevel="0" Durability="1" Skill="-1" Luck="-1" Option="0" Exc="-1" Element="0" SocketCount="0;0" /> <!-- Halloween Coin 2026 -->
+		<!-- <Item DropID="6" MaxCount="30" Cat="14" Index="120" MinLevel="0" MaxLevel="0" Durability="1" Skill="-1" Luck="-1" Option="0" Exc="-1" Element="0" SocketCount="0;0" /> <!-- Faraona's Coin -->
+	</DropLimit>
+	<DropItem>
+		<Item DropID="1">
+			<Monster Index="895" Rate="750" />
+			<Monster Index="896" Rate="750" />
+			<Monster Index="897" Rate="750" />
+			<Monster Index="905" Rate="800" />
+			<Monster Index="906" Rate="800" />
+			<Monster Index="907" Rate="800" />
+			<Monster Index="911" Rate="950" />
+			<Monster Index="912" Rate="950" />
+			<Monster Index="913" Rate="950" />
+			<Monster Index="926" Rate="900" />
+			<Monster Index="927" Rate="900" />
+			<Monster Index="928" Rate="900" />
+			<Monster Index="929" Rate="900" />
+			<Monster Index="942" Rate="950" />
+			<Monster Index="943" Rate="950" />
+			<Monster Index="944" Rate="950" />
+			<Monster Index="955" Rate="1000" />
+			<Monster Index="956" Rate="1000" />
+			<Monster Index="957" Rate="1000" />
+			<Monster Index="963" Rate="1050" />
+			<Monster Index="964" Rate="1050" />
+			<Monster Index="965" Rate="1050" />
+			<Monster Index="969" Rate="1100" />
+			<Monster Index="970" Rate="1100" />
+			<Monster Index="971" Rate="1100" />
+			<Monster Index="975" Rate="1200" />
+			<Monster Index="976" Rate="1200" />
+			<Monster Index="977" Rate="1200" />
+		</Item>
+		<Item DropID="2">
+			<Monster Index="895" Rate="950" />
+			<Monster Index="896" Rate="950" />
+			<Monster Index="897" Rate="950" />
+			<Monster Index="905" Rate="1000" />
+			<Monster Index="906" Rate="1000" />
+			<Monster Index="907" Rate="1000" />
+			<Monster Index="908" Rate="1050" />
+			<Monster Index="909" Rate="1050" />
+			<Monster Index="910" Rate="1050" />
+			<Monster Index="911" Rate="1100" />
+			<Monster Index="912" Rate="1100" />
+			<Monster Index="913" Rate="1100" />
+			<Monster Index="914" Rate="1150" />
+			<Monster Index="915" Rate="1150" />
+			<Monster Index="916" Rate="1150" />
+			<Monster Index="926" Rate="1200" />
+			<Monster Index="927" Rate="1200" />
+			<Monster Index="928" Rate="1200" />
+			<Monster Index="929" Rate="1200" />
+			<Monster Index="930" Rate="1250" />
+			<Monster Index="931" Rate="1250" />
+			<Monster Index="932" Rate="1250" />
+			<Monster Index="942" Rate="1300" />
+			<Monster Index="943" Rate="1300" />
+			<Monster Index="944" Rate="1300" />
+			<Monster Index="945" Rate="1350" />
+			<Monster Index="946" Rate="1350" />
+			<Monster Index="947" Rate="1350" />
+			<Monster Index="955" Rate="1400" />
+			<Monster Index="956" Rate="1400" />
+			<Monster Index="957" Rate="1400" />
+			<Monster Index="958" Rate="1400" />
+			<Monster Index="959" Rate="1400" />
+			<Monster Index="960" Rate="1400" />
+			<Monster Index="963" Rate="1450" />
+			<Monster Index="964" Rate="1450" />
+			<Monster Index="965" Rate="1450" />
+			<Monster Index="969" Rate="1500" />
+			<Monster Index="970" Rate="1500" />
+			<Monster Index="971" Rate="1500" />
+			<Monster Index="975" Rate="1550" />
+			<Monster Index="976" Rate="1550" />
+			<Monster Index="977" Rate="1550" />
+		</Item>
+		<Item DropID="3"> <!-- Rate 3500 -->
+			<Monster Index="955" Rate="3000" />
+			<Monster Index="956" Rate="3000" />
+			<Monster Index="957" Rate="3000" />
+			<Monster Index="963" Rate="3500" />
+			<Monster Index="964" Rate="3500" />
+			<Monster Index="965" Rate="3500" />
+		</Item>
+		<Item DropID="4"> 
+			<Monster Index="969" Rate="2500" />
+			<Monster Index="970" Rate="2500" />
+			<Monster Index="971" Rate="2500" />
+			<Monster Index="975" Rate="2750" />
+			<Monster Index="976" Rate="2750" />
+			<Monster Index="977" Rate="2750" />
+		</Item>
+        <Item DropID="5"> <!-- Rate 2000 -->
+			<Monster Index="0" Rate="2000" />
+			<Monster Index="1" Rate="2000" />
+			<Monster Index="2" Rate="2000" />
+			<Monster Index="3" Rate="2000" />
+			<Monster Index="4" Rate="2000" />
+			<Monster Index="5" Rate="2000" />
+			<Monster Index="6" Rate="2000" />
+			<Monster Index="7" Rate="2000" />
+			<Monster Index="8" Rate="2000" />
+			<Monster Index="9" Rate="2000" />
+			<Monster Index="10" Rate="2000" />
+			<Monster Index="11" Rate="2000" />
+			<Monster Index="12" Rate="2000" />
+			<Monster Index="13" Rate="2000" />
+			<Monster Index="14" Rate="2000" />
+			<Monster Index="15" Rate="2000" />
+			<Monster Index="16" Rate="2000" />
+			<Monster Index="17" Rate="2000" />
+			<Monster Index="18" Rate="2000" />
+			<Monster Index="19" Rate="2000" />
+			<Monster Index="20" Rate="2000" />
+			<Monster Index="21" Rate="2000" />
+			<Monster Index="22" Rate="2000" />
+			<Monster Index="23" Rate="2000" />
+			<Monster Index="24" Rate="2000" />
+			<Monster Index="25" Rate="2000" />
+			<Monster Index="26" Rate="2000" />
+			<Monster Index="27" Rate="2000" />
+			<Monster Index="28" Rate="2000" />
+			<Monster Index="29" Rate="2000" />
+			<Monster Index="30" Rate="2000" />
+			<Monster Index="31" Rate="2000" />
+			<Monster Index="32" Rate="2000" />
+			<Monster Index="33" Rate="2000" />
+			<Monster Index="34" Rate="2000" />
+			<Monster Index="35" Rate="2000" />
+			<Monster Index="36" Rate="2000" />
+			<Monster Index="37" Rate="2000" />
+			<Monster Index="38" Rate="2000" />
+			<Monster Index="39" Rate="2000" />
+			<Monster Index="40" Rate="2000" />
+			<Monster Index="41" Rate="2000" />
+			<Monster Index="45" Rate="2000" />
+			<Monster Index="46" Rate="2000" />
+			<Monster Index="47" Rate="2000" />
+			<Monster Index="48" Rate="2000" />
+			<Monster Index="49" Rate="2000" />
+			<Monster Index="51" Rate="2000" />
+			<Monster Index="52" Rate="2000" />
+			<Monster Index="57" Rate="2000" />
+			<Monster Index="58" Rate="2000" />
+			<Monster Index="59" Rate="2000" />
+			<Monster Index="60" Rate="2000" />
+			<Monster Index="61" Rate="2000" />
+			<Monster Index="62" Rate="2000" />
+			<Monster Index="63" Rate="2000" />
+			<Monster Index="69" Rate="2000" />
+			<Monster Index="70" Rate="2000" />
+			<Monster Index="71" Rate="2000" />
+			<Monster Index="72" Rate="2000" />
+			<Monster Index="73" Rate="2000" />
+			<Monster Index="74" Rate="2000" />
+			<Monster Index="75" Rate="2000" />
+			<Monster Index="105" Rate="2000" />
+			<Monster Index="106" Rate="2000" />
+			<Monster Index="125" Rate="2000" />
+			<Monster Index="126" Rate="2000" />
+			<Monster Index="127" Rate="2000" />
+			<Monster Index="128" Rate="2000" />
+			<Monster Index="129" Rate="2000" />
+			<Monster Index="130" Rate="2000" />
+			<Monster Index="138" Rate="2000" />
+			<Monster Index="139" Rate="2000" />
+			<Monster Index="140" Rate="2000" />
+			<Monster Index="141" Rate="2000" />
+			<Monster Index="142" Rate="2000" />
+			<Monster Index="143" Rate="2000" />
+			<Monster Index="144" Rate="2000" />
+			<Monster Index="145" Rate="2000" />
+			<Monster Index="146" Rate="2000" />
+			<Monster Index="147" Rate="2000" />
+			<Monster Index="148" Rate="2000" />
+			<Monster Index="149" Rate="2000" />
+			<Monster Index="150" Rate="2000" />
+			<Monster Index="160" Rate="2000" />
+			<Monster Index="161" Rate="2000" />
+			<Monster Index="174" Rate="2000" />
+			<Monster Index="175" Rate="2000" />
+			<Monster Index="176" Rate="2000" />
+			<Monster Index="177" Rate="2000" />
+			<Monster Index="178" Rate="2000" />
+			<Monster Index="179" Rate="2000" />
+			<Monster Index="180" Rate="2000" />
+			<Monster Index="181" Rate="2000" />
+			<Monster Index="182" Rate="2000" />
+			<Monster Index="183" Rate="2000" />
+			<Monster Index="184" Rate="2000" />
+			<Monster Index="185" Rate="2000" />
+			<Monster Index="186" Rate="2000" />
+			<Monster Index="187" Rate="2000" />
+			<Monster Index="188" Rate="2000" />
+			<Monster Index="189" Rate="2000" />
+			<Monster Index="190" Rate="2000" />
+			<Monster Index="191" Rate="2000" />
+			<Monster Index="192" Rate="2000" />
+			<Monster Index="193" Rate="2000" />
+			<Monster Index="194" Rate="2000" />
+			<Monster Index="195" Rate="2000" />
+			<Monster Index="196" Rate="2000" />
+			<Monster Index="197" Rate="2000" />
+			<Monster Index="250" Rate="2000" />
+			<Monster Index="260" Rate="2000" />
+			<Monster Index="261" Rate="2000" />
+			<Monster Index="262" Rate="2000" />
+			<Monster Index="263" Rate="2000" />
+			<Monster Index="264" Rate="2000" />
+			<Monster Index="265" Rate="2000" />
+			<Monster Index="266" Rate="2000" />
+			<Monster Index="267" Rate="2000" />
+			<Monster Index="268" Rate="2000" />
+			<Monster Index="269" Rate="2000" />
+			<Monster Index="270" Rate="2000" />
+			<Monster Index="271" Rate="2000" />
+			<Monster Index="272" Rate="2000" />
+			<Monster Index="273" Rate="2000" />
+			<Monster Index="274" Rate="2000" />
+			<Monster Index="290" Rate="2000" />
+			<Monster Index="291" Rate="2000" />
+			<Monster Index="292" Rate="2000" />
+			<Monster Index="293" Rate="2000" />
+			<Monster Index="294" Rate="2000" />
+			<Monster Index="304" Rate="2000" />
+			<Monster Index="305" Rate="2000" />
+			<Monster Index="306" Rate="2000" />
+			<Monster Index="307" Rate="2000" />
+			<Monster Index="308" Rate="2000" />
+			<Monster Index="309" Rate="2000" />
+			<Monster Index="310" Rate="2000" />
+			<Monster Index="311" Rate="2000" />
+			<Monster Index="312" Rate="2000" />
+			<Monster Index="313" Rate="2000" />
+			<Monster Index="314" Rate="2000" />
+			<Monster Index="315" Rate="2000" />
+			<Monster Index="316" Rate="2000" />
+			<Monster Index="317" Rate="2000" />
+			<Monster Index="331" Rate="2000" />
+			<Monster Index="332" Rate="2000" />
+			<Monster Index="333" Rate="2000" />
+			<Monster Index="334" Rate="2000" />
+			<Monster Index="335" Rate="2000" />
+			<Monster Index="336" Rate="2000" />
+			<Monster Index="337" Rate="2000" />
+			<Monster Index="338" Rate="2000" />
+			<Monster Index="350" Rate="2000" />
+			<Monster Index="351" Rate="2000" />
+			<Monster Index="352" Rate="2000" />
+			<Monster Index="353" Rate="2000" />
+			<Monster Index="354" Rate="2000" />
+			<Monster Index="355" Rate="2000" />
+			<Monster Index="356" Rate="2000" />
+			<Monster Index="357" Rate="2000" />
+			<Monster Index="358" Rate="2000" />
+			<Monster Index="359" Rate="2000" />
+			<Monster Index="360" Rate="2000" />
+			<Monster Index="376" Rate="2000" />
+			<Monster Index="377" Rate="2000" />
+			<Monster Index="409" Rate="2000" />
+			<Monster Index="410" Rate="2000" />
+			<Monster Index="411" Rate="2000" />
+			<Monster Index="412" Rate="2000" />
+			<Monster Index="418" Rate="2000" />
+			<Monster Index="419" Rate="2000" />
+			<Monster Index="420" Rate="2000" />
+			<Monster Index="421" Rate="2000" />
+			<Monster Index="422" Rate="2000" />
+			<Monster Index="423" Rate="2000" />
+			<Monster Index="424" Rate="2000" />
+			<Monster Index="425" Rate="2000" />
+			<Monster Index="441" Rate="2000" />
+			<Monster Index="442" Rate="2000" />
+			<Monster Index="443" Rate="2000" />
+			<Monster Index="444" Rate="2000" />
+			<Monster Index="445" Rate="2000" />
+			<Monster Index="446" Rate="2000" />
+			<Monster Index="447" Rate="2000" />
+			<Monster Index="448" Rate="2000" />
+			<Monster Index="449" Rate="2000" />
+			<Monster Index="454" Rate="2000" />
+			<Monster Index="455" Rate="2000" />
+			<Monster Index="456" Rate="2000" />
+			<Monster Index="457" Rate="2000" />
+			<Monster Index="458" Rate="2000" />
+			<Monster Index="480" Rate="2000" />
+			<Monster Index="481" Rate="3000" />
+			<Monster Index="482" Rate="2000" />
+			<Monster Index="484" Rate="2000" />
+			<Monster Index="486" Rate="2000" />
+			<Monster Index="487" Rate="2000" />
+			<Monster Index="489" Rate="2000" />
+			<Monster Index="490" Rate="2000" />
+			<Monster Index="549" Rate="2000" />
+			<Monster Index="550" Rate="2000" />
+			<Monster Index="551" Rate="2000" />
+			<Monster Index="552" Rate="2000" />
+			<Monster Index="553" Rate="2000" />
+			<Monster Index="554" Rate="2000" />
+			<Monster Index="555" Rate="2000" />
+			<Monster Index="556" Rate="2000" />
+			<Monster Index="557" Rate="2000" />
+			<Monster Index="558" Rate="2000" />
+			<Monster Index="559" Rate="2000" />
+			<Monster Index="562" Rate="2000" />
+			<Monster Index="563" Rate="2000" />
+			<Monster Index="564" Rate="2000" />
+			<Monster Index="565" Rate="2000" />
+			<Monster Index="567" Rate="2000" />
+			<Monster Index="569" Rate="2000" />
+			<Monster Index="570" Rate="2000" />
+			<Monster Index="571" Rate="2000" />
+			<Monster Index="572" Rate="2000" />
+			<Monster Index="573" Rate="2000" />
+			<Monster Index="574" Rate="2000" />
+			<Monster Index="575" Rate="2000" />
+			<Monster Index="576" Rate="2000" />
+			<Monster Index="586" Rate="2000" />
+			<Monster Index="587" Rate="2000" />
+			<Monster Index="588" Rate="2000" />
+			<Monster Index="589" Rate="2000" />
+			<Monster Index="590" Rate="2000" />
+			<Monster Index="591" Rate="2000" />
+			<Monster Index="608" Rate="2000" />
+			<Monster Index="609" Rate="2000" />
+			<Monster Index="610" Rate="2000" />
+			<Monster Index="611" Rate="2000" />
+			<Monster Index="612" Rate="2000" />
+			<Monster Index="613" Rate="2000" />
+			<Monster Index="614" Rate="2000" />
+			<Monster Index="615" Rate="2000" />
+			<Monster Index="670" Rate="2000" />
+			<Monster Index="671" Rate="2000" />
+			<Monster Index="672" Rate="2000" />
+			<Monster Index="673" Rate="2000" />
+			<Monster Index="689" Rate="2000" />
+			<Monster Index="713" Rate="2000" />
+			<Monster Index="714" Rate="2000" />
+			<Monster Index="715" Rate="2000" />
+			<Monster Index="716" Rate="2000" />
+			<Monster Index="730" Rate="2000" />
+			<Monster Index="731" Rate="2000" />
+			<Monster Index="732" Rate="2000" />
+			<Monster Index="736" Rate="2000" />
+			<Monster Index="737" Rate="2000" />
+			<Monster Index="738" Rate="2000" />
+			<Monster Index="743" Rate="2000" />
+			<Monster Index="744" Rate="2000" />
+			<Monster Index="745" Rate="2000" />
+			<Monster Index="767" Rate="2000" />
+			<Monster Index="768" Rate="2000" />
+			<Monster Index="769" Rate="2000" />
+			<Monster Index="770" Rate="2000" />
+			<Monster Index="771" Rate="2000" />
+			<Monster Index="772" Rate="2000" />
+			<Monster Index="773" Rate="2000" />
+			<Monster Index="774" Rate="2000" />
+			<Monster Index="775" Rate="2000" />
+			<Monster Index="776" Rate="2000" />
+			<Monster Index="777" Rate="2000" />
+			<Monster Index="778" Rate="2000" />
+			<Monster Index="786" Rate="2000" />
+			<Monster Index="787" Rate="2000" />
+			<Monster Index="788" Rate="2000" />
+			<Monster Index="789" Rate="2000" />
+			<Monster Index="810" Rate="2000" />
+			<Monster Index="811" Rate="2000" />
+			<Monster Index="812" Rate="2000" />
+			<Monster Index="813" Rate="2000" />
+			<Monster Index="814" Rate="2000" />
+			<Monster Index="815" Rate="2000" />
+			<Monster Index="816" Rate="2000" />
+			<Monster Index="832" Rate="2000" />
+			<Monster Index="833" Rate="2000" />
+			<Monster Index="834" Rate="2000" />
+			<Monster Index="835" Rate="2000" />
+			<Monster Index="836" Rate="2000" />
+			<Monster Index="837" Rate="2000" />
+			<Monster Index="839" Rate="2000" />
+			<Monster Index="840" Rate="2000" />
+			<Monster Index="845" Rate="2000" />
+			<Monster Index="846" Rate="2000" />
+			<Monster Index="847" Rate="2000" />
+			<Monster Index="848" Rate="2000" />
+			<Monster Index="849" Rate="2000" />
+			<Monster Index="850" Rate="2000" />
+			<Monster Index="859" Rate="2000" />
+			<Monster Index="860" Rate="2000" />
+			<Monster Index="861" Rate="2000" />
+			<Monster Index="862" Rate="2000" />
+			<Monster Index="863" Rate="2000" />
+			<Monster Index="864" Rate="2000" />
+			<Monster Index="865" Rate="2000" />
+			<Monster Index="866" Rate="2000" />
+			<Monster Index="867" Rate="2000" />
+			<Monster Index="868" Rate="2000" />
+			<Monster Index="869" Rate="2000" />
+			<Monster Index="870" Rate="2000" />
+			<Monster Index="871" Rate="2000" />
+			<Monster Index="872" Rate="2000" />
+			<Monster Index="875" Rate="2000" />
+			<Monster Index="876" Rate="2000" />
+			<Monster Index="877" Rate="2000" />
+			<Monster Index="878" Rate="2000" />
+			<Monster Index="879" Rate="2000" />
+			<Monster Index="880" Rate="2000" />
+			<Monster Index="892" Rate="2000" />
+			<Monster Index="893" Rate="2000" />
+			<Monster Index="894" Rate="2000" />
+			<Monster Index="895" Rate="2000" />
+			<Monster Index="896" Rate="2000" />
+			<Monster Index="897" Rate="2000" />
+			<Monster Index="898" Rate="2000" />
+			<Monster Index="899" Rate="2000" />
+			<Monster Index="900" Rate="2000" />
+			<Monster Index="905" Rate="2000" />
+			<Monster Index="906" Rate="2000" />
+			<Monster Index="907" Rate="2000" />
+			<Monster Index="911" Rate="2000" />
+			<Monster Index="912" Rate="2000" />
+			<Monster Index="913" Rate="2000" />
+			<Monster Index="926" Rate="2000" />
+			<Monster Index="927" Rate="2000" />
+			<Monster Index="928" Rate="2000" />
+			<Monster Index="929" Rate="2000" />
+			<Monster Index="942" Rate="2000" />
+			<Monster Index="943" Rate="2000" />
+			<Monster Index="944" Rate="2000" />
+			<Monster Index="955" Rate="2000" />
+			<Monster Index="956" Rate="2000" />
+			<Monster Index="957" Rate="2000" />
+			<Monster Index="963" Rate="2000" />
+			<Monster Index="964" Rate="2000" />
+			<Monster Index="965" Rate="2000" />
+			<Monster Index="969" Rate="2000" />
+			<Monster Index="970" Rate="2000" />
+			<Monster Index="971" Rate="2000" />
+			<Monster Index="975" Rate="2000" />
+			<Monster Index="976" Rate="2000" />
+			<Monster Index="977" Rate="2000" />
+			<Monster Index="983" Rate="2000" />
+			<Monster Index="984" Rate="2000" />
+			<Monster Index="985" Rate="2000" />
+		</Item>
+	</DropItem>
+</CharacterItemDrop>

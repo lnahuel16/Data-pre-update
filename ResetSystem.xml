@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2026 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### ResetSystem ###
+//	Enable: Activates or deactivates the system, 0/1
+//	MaxDailyResets: maximum number of resets player may achieve daily, 0 for no limit
+//
+// ### ResetSystem::AutoReset ###
+//	Enable: Whether or not, auto-reset is enabled, 0/1
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Refer to Commands.ini for auto-reset usage/activation
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//	MaxReset: Maximum reset to use auto-reset, use specific value or if "MAXINGAMERESETS" is used a valie of MaxInGameResets attribute will be used
+//	MaxGrandReset: maximum grand reset to use auto-reset, -1 if not applies
+//	MinVipType: Minimum VIP level to activate auto-reset, -1 if not applies
+//	MaxTime: Maximum number the auto-reset can be used for, -1 if not applies, minutes
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Player is being disconnected after MaxTime has been reached
+//~~ Certain options of manual reset do not apply to auto-reset, follow file description for details
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//	BlockManualReset: Whether or not, block possibility to perform manual reset when auto-reset is enabled, 0/1
+//
+// ### ResetSystem::Requirements ###
+//	MinLevelMode: Minimum level check mode:
+//		~ 0: Regular level only
+//		~ 1: Master level only
+//		~ 2: Total level (regular + master)
+//		~ 3: Regular and master level, checked separately
+//
+//	MinLevel: Minimum normal level to perform reset
+//	MinMasterLevel: Minimum master level to perform reset
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ If "MAX" is used then value of Common.ini::MaxMasterLevel is used
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+//	MinMasterLevel: Minimum master level to perform reset
+//	AllowInOffLevel: Whether or not, allow auto reset while in Offline Leveling mode, 0/1
+//	MinVipType: Minimum VIP Level to use Resets System
+//	MaxInGameResets: Maximum number of resets that can be achieved by using in-game /reset command
+//	MaxWebResets: Maximum number of resets that can be achieved by character, not necessarily in-game but web module, must be equal or larger than MaxInGameResets
+//
+// ### ResetSystem::Settings ###
+//	RemoveEquipment: Determines whether equipment removal is required before performing reset, does not apply to auto-reset, 0/1
+//	RemoveFromParty: Determines whether to remove from party after reset, 0/1
+//	EnableMuHelper: Determines whether enable the MuHelper back after reset, 0/1
+//	ClearBuffs: Determines whether to clear existing buffs after reset, 0/1
+//	ResetStats: Determines whether to reset character stats after reset, does not apply to auto-reset, 0/1
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Stat points for all passed milestones will be calculated and returned as free Level Up Points
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+//	SaveOldStatPoint: Determines whether to preserve pre-reset free stat points, applies only if ResetStats is enabled, 0/1
+//	MoveToCharSelectWindow: Determines whether to force move to character selection screen after reset, does not apply to auto-reset, 0/1
+//	StayOnPosition: Determines whether character should keep the same position after reset, for auto-reset player always stays on position,  0/1
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ For VIP players options from VipSettings.xml apply: ResetMoveToCharSelectWindow, ResetStayOnPosition
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+//	MaxResetPoints: Maximum number of free level up points after reset
+//	LevelAfterReset: Regular level to set after reset, minimum value is 1, free stat points are calculated and added automatically
+//	ResetMasterLevel: Determines whether to reset master level, 0/1
+//	MasterLevelAfterReset: Master level to set after reset, applies if set to greater than 0
+//	ResetMasterSkillTree: Resets 3rd and 4th skill tree if enabled, character will be enforced to go to character select, does not apply to auto-reset, 0/1
+//	SkillTreePointsReturnMode: Method of returning points after skill tree reset, applies only if ResetMasterSkillTree is set to 1
+//		~ -1: Do not return any invested points and resets all undistributed skill tree points
+//		~ 0: Returns all invested in skill tree points, including any points that players achieved from undefined sources and adds them to undistributed free points
+//		~ 1: Returns points according to Mastery/Majestic levels before reset multiplied by points per class configuration, any undistributed points will be reset
+//
+//	SkillTreePointsReturnReductionPercent: Reduces number of returned point to specified percent, 0-100, Formula: ReturnSkillPoints * Percent / 100, 1000 * 70 / 100 = 700, applies when SkillTreePointsReturnMode is set to 0 or 1		
+//
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ The MasterLevelAfterReset, ResetMasterSkillTree, SkillTreePointsReturnMode work only if ResetMasterLevel is enabled
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// ### ResetSystem::DynamicResetRangeList::Range ###
+//	MinReset: Minimum number of resets for actual range
+//	MaxReset: Maximum number of resets for actual range, if MAX is used then it is set to value of MaxReset
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ It is important to keep MaxReset higher than MinReset and make sure all ranges are unique and ordered increasing way
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+//	CoinType: Type of coin to charge per manual reset
+//		~ 0: Zen
+//		~ 1: WCoin
+//		~ 2: Goblin Point
+//		~ 3: Ruud
+//
+//	CoinType: Type of coin to charge per auto reset
+//		~ 0: Zen
+//		~ 1: WCoin
+//		~ 2: Goblin Point
+//		~ 3: Ruud
+//
+//	Cost: Cost of manual single reset, max value: 200000000
+//	CostAuto: Cost of auto single reset, max value: 200000000
+//	MultiplyCostPerResets: Multiply cost by number of resets, 0/1
+//	MaxCost: Maximum cost of reset, if MAX is used as value then attribute is set to 200000000
+//	MaxFruitPointReset:
+//		~ -1: Do not reset
+//		~ 0: Reset always
+//		~ Greater than 0, number of "create" fruit points to reset the fruits
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ If fruits are set to reset along with reset stats enabled, the create fruit points are deducted upon reset to avoid incremental accumulation
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+//	MilestoneID: A milestone reset rule ID to execute upon reset, -1 if milestone applies to specific range, see MilestonesRewardList section
+//	RewardSetID: A regular reset rule ID to execute upon reset, -1 if milestone applies to specific range, see RegResetsRewardList section
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ MilestoneID and RewardSetID should be configured increasing way without any gaps, -1 if rule does not apply to specific range
+//~~ Each milestone rule ID should be assigned once only within all ranges
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// ### ResetSystem::RegResetsRewardList::Reward ###
+//	Id: Unique ID of the reward rule
+//	WCoin: Number of WCoins to award with, 0 to disable
+//	GP: Number of GP to award with, 0 to disable
+//	Zen: Number of Zen to award with, 0 to disable
+//	Ruud: Number of Ruud to award with, 0 to disable
+//	LevelUpPoints: Number of Level Up points to award with, 0 to disable
+//	MultiplyPointByReset: If enabled the LevelUpPoints are multiplied by number of resets, 0/1
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ For VIP players the value of PointPerResetBonus from VIPSettings.xml is added before being multiplied
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//	ContributePoints: Gens contribute points to award, applies only for gens family members
+//	ItemBagID: ID of event item bag type defined in ItemBagScript.lua, -1 if not applies
+//
+// ### ResetSystem::MilestonesRewardList::Reward ###
+//	Id: Unique ID of the milestone reward rule
+//	WCoin: Number of WCoins to award with, 0 to disable
+//	GP: Number of GP to award with, 0 to disable
+//	Zen: Number of Zen to award with, 0 to disable
+//	Ruud: Number of Ruud to award with, 0 to disable
+//	LevelUpPoints: Number of Level Up points to award with, 0 to disable
+//
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ For milestone resets the LevelUpPoints are awarded as one time points and are not multiplied by resets
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//	ContributePoints: Gens contribute points to award, applies only for gens family members
+//	ItemBagID: ID of event item bag type defined in ItemBagsScript.lua, -1 if not applies
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+//
+-->
+
+<ResetSystem Enable="1" MaxDailyResets="25">
+<AutoReset Enable="0" MaxReset="MAXINGAMERESETS" MaxGrandReset="-1" AllowInOffLevel="0" MinVipType="-1" MaxTime="-1" BlockManualReset="1" />
+<Requirements MinLevelMode="0" MinLevel="400" MinMasterLevel="0" MaxInGameResets="5000" MaxWebResets="5000" MinVipType="-1" />
+<Settings RemoveEquipment="0" RemoveFromParty="0" EnableMuHelper="0" ClearBuffs="0" ResetStats="0" SaveOldStatPoint="1" MoveToCharSelectWindow="0" StayOnPosition="0" MaxResetPoints="0" LevelAfterReset="1" ResetMasterLevel="0" MasterLevelAfterReset="0" ResetMasterSkillTree="0" SkillTreePointsReturnMode="1" SkillTreePointsReturnReductionPercent="100" />
+
+	<DynamicResetRangeList> <!-- First rule that matches player requirements will be applied, therefore order of entries matters -->
+		<Range MinReset="0" MaxReset="10" CoinType="0" CoinTypeAuto="0" Cost="100000" CostAuto="5000000" MultiplyCostPerResets="1" MaxCost="MAX" MaxFruitPointReset="0" MilestoneID="0" RewardSetID="0" />
+		<Range MinReset="11" MaxReset="20" CoinType="0" CoinTypeAuto="0" Cost="100000" CostAuto="5000000" MultiplyCostPerResets="1" MaxCost="MAX" MaxFruitPointReset="0" MilestoneID="0" RewardSetID="1" />
+		<Range MinReset="21" MaxReset="30" CoinType="0" CoinTypeAuto="0" Cost="100000" CostAuto="5000000" MultiplyCostPerResets="1" MaxCost="MAX" MaxFruitPointReset="0" MilestoneID="1" RewardSetID="2" />
+		<Range MinReset="31" MaxReset="40" CoinType="0" CoinTypeAuto="0" Cost="100000" CostAuto="5000000" MultiplyCostPerResets="1" MaxCost="MAX" MaxFruitPointReset="0" MilestoneID="1" RewardSetID="3" />
+		<Range MinReset="41" MaxReset="50" CoinType="0" CoinTypeAuto="0" Cost="100000" CostAuto="5000000" MultiplyCostPerResets="1" MaxCost="MAX" MaxFruitPointReset="0" MilestoneID="2" RewardSetID="4" />
+		<Range MinReset="51" MaxReset="99" CoinType="0" CoinTypeAuto="0" Cost="100000" CostAuto="5000000" MultiplyCostPerResets="1" MaxCost="MAX" MaxFruitPointReset="0" MilestoneID="2" RewardSetID="5" />
+		<Range MinReset="100" MaxReset="MAX" CoinType="0" CoinTypeAuto="0" Cost="100000" CostAuto="5000000" MultiplyCostPerResets="1" MaxCost="MAX" MaxFruitPointReset="0" MilestoneID="2" RewardSetID="5" />
+	</DynamicResetRangeList>
+	
+	<RegResetsRewardList> <!-- Item issued to Gremory Case -->
+		<Reward Id="0" WCoin="0" GP="10" Zen="0" Ruud="0" LevelUpPoints="0" ContributePoints="0" ItemBagID="300" />
+		<Reward Id="1" WCoin="0" GP="15" Zen="0" Ruud="0" LevelUpPoints="0" ContributePoints="0" ItemBagID="300" />
+		<Reward Id="2" WCoin="0" GP="20" Zen="0" Ruud="0" LevelUpPoints="0" ContributePoints="0" ItemBagID="300" />
+		<Reward Id="3" WCoin="0" GP="25" Zen="0" Ruud="0" LevelUpPoints="0" ContributePoints="0" ItemBagID="300" />
+		<Reward Id="4" WCoin="0" GP="30" Zen="0" Ruud="0" LevelUpPoints="0" ContributePoints="0" ItemBagID="300" />
+		<Reward Id="5" WCoin="0" GP="50" Zen="0" Ruud="0" LevelUpPoints="0" ContributePoints="0" ItemBagID="300" />
+	</RegResetsRewardList>
+	
+	<MilestonesRewardList> <!-- Item issued to Gremory Case -->
+		<Reward Id="0" WCoin="0" GP="0" Zen="0" Ruud="0" LevelUpPoints="0" ContributePoints="0" ItemBagID="301" />
+		<Reward Id="1" WCoin="0" GP="0" Zen="0" Ruud="0" LevelUpPoints="0" ContributePoints="0" ItemBagID="302" />
+		<Reward Id="2" WCoin="0" GP="0" Zen="0" Ruud="0" LevelUpPoints="0" ContributePoints="0" ItemBagID="303" />
+		<Reward Id="3" WCoin="0" GP="0" Zen="0" Ruud="0" LevelUpPoints="0" ContributePoints="0" ItemBagID="304" />
+		<Reward Id="4" WCoin="0" GP="0" Zen="0" Ruud="0" LevelUpPoints="0" ContributePoints="0" ItemBagID="305" />
+		<Reward Id="5" WCoin="0" GP="0" Zen="0" Ruud="0" LevelUpPoints="0" ContributePoints="0" ItemBagID="305" />
+	</MilestonesRewardList>
+</ResetSystem>

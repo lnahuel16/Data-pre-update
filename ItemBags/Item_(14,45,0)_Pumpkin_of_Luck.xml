@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2018 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+//~~ For detailed explanation of the bags system refer to ### Item Bags System Description ###.txt included in \Data\ItemBags\
+-->
+
+<ItemBag>
+<BagConfig Name="Item_Pumpkin_of_Luck" ItemRate="10000" SetItemRate="0" MoneyDrop="10" IsPentagramForBeginnersDrop="0"  PartyDropRate="0" PartyOneDropOnly="0" PartyShareType="0" BagUseEffect="-1" BagUseRate="10000" />
+<SummonBook Enable="0" DropRate="0" ItemCat="0" ItemIndex="0" />
+<AddCoin PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  Enable="0" CoinType="0" CoinValue="0" />
+<Ruud PlayerMinLevel="1" PlayerMaxLevel="MAX" PlayerMinReset="0" PlayerMaxReset="MAX"  GainRate="0" MinValue="1" MaxValue="10" />
+
+<DropSection UseMode="-1" DisplayName="Section 1"> 
+    <DropAllow DW="1" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0" CR="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="285" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="285" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="285" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="285" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="5" Index="104" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="1" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0" CR="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="284" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="284" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="284" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="284" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow>     
+     
+    <DropAllow DW="0" DK="0" ELF="1" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0" CR="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="286" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="286" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="286" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="286" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="1" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0" CR="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1"> <!-- FALTA EL MG -->
+			<Item Cat="8" Index="285" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="285" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="285" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="285" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="1" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0" CR="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="289" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="289" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="289" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="289" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="1" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0" CR="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="287" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="287" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="287" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="287" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="1" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0" CR="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="290" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="290" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="290" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="290" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="1" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0" CR="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="291" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="291" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="291" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="291" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="1" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="0" CR="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="294" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="294" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="294" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="294" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="2" Index="49" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-3;6" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="1" GC="0" LW="0" LM="0" IK="0" AC="0" CR="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="295" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="295" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="295" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="295" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="1" LW="0" LM="0" IK="0" AC="0" CR="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="297" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="297" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="297" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="11" Index="297" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+     
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="1" LM="0" IK="0" AC="0" CR="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="298" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="298" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="298" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="298" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		</Drop>
+         
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="1" IK="0" AC="0" CR="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="299" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="299" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="299" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="299" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+         
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="1" AC="0" CR="0" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="314" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="314" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="314" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="314" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+         
+    <DropAllow DW="0" DK="0" ELF="0" MG="0" DL="0" SU="0" RF="0" GL="0" RW="0" SLA="0" GC="0" LW="0" LM="0" IK="0" AC="1" CR="0"  PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="10000" Type="1" Count="1">
+			<Item Cat="7" Index="349" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="8" Index="349" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="9" Index="349" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+			<Item Cat="10" Index="349" ItemMinLevel="15" ItemMaxLevel="15" Skill="0" Luck="1" Option="7" Exc="-1" SetItem="1" SocketCount="0" ElementalItem="0" />
+		</Drop>
+    </DropAllow> 
+    </DropAllow> 
+</DropSection>
+</ItemBag>

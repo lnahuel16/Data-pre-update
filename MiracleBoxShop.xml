@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2020 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == Modify if you know what you do only!
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### MiracleBoxShop ###
+//	Enable: Allows to disable or enable the system, 0/1
+//
+// ### MiracleBoxShop::RewardSettings::Section ###
+//	ID: Section identification number, starts from 0, max 25 sections
+//	SkillRate: Skill chance rate for the section, n/1000000
+//	LuckRate: Luck chance rate for the section, n/1000000
+//	OptionRate: Option chance rate for the section, n/1000000
+//	ExcRate: Excellent option chance rate for the section, n/1000000
+//
+// ### MiracleBoxShop::RewardSettings::ItemRewardList::Section ###
+//	ID: Section identification number, refers to sections ID set in RewardSettings::Section part of the file
+//	Active: Allows to enable or disable section, 0/1
+//	Name: Name of section, may be used for logging purpose
+//
+// ### MiracleBoxShop::RewardSettings::ItemRewardList::Section::Input::Item ###
+//	ItemCat: Category of item required to apply for the draw, see ItemList.xml
+//	ItemIndex: Index of item required to apply for the draw, see ItemList.xml
+//	Cost: Cost of the draw, expresses in Zen or number of required items
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// List of input items accept must 3 entries. If Zen requirement is a price for a section then it should
+// be the only requirement. Zen and items requirements cannot be mixed together.
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// ### MiracleBoxShop::RewardSettings::ItemRewardList::Section::Reward::Item ###
+//	Cat: Reward item category, see ItemList.xml
+//	Index: Reward item index, see ItemList.xml
+//	Durability: Defines item durability, 0-255, optional
+//	MinLevel: Minimum level of reward item, 0-15
+//	MaxLevel: Maximum level of reward item, 0-15
+//	Skill: If set then reward item may come with skill on basis of SkillRate value, 0/1
+//	Luck: If set then reward item may come with luck on basis of LuckRate value, 0/1
+//	Option: If set then reward item may come with option (random up to 16 or 28 depending on server settings) on basis of SkillRate value, 0/1
+//	Exc:
+//		Excellent Options:
+//			-1: No exc option
+//			-2: Random count of random options (based on rates from ExcellentOptions.xml)
+//			-3;X: Specified count of random options, the 'X' defines count of excellent options, max 9 (options selection based on rates from ExcellentOptions.xml)
+//			X;X;X;X;X;X;X;X;X: Defines excellent options, the 'X' is excellent option ID based on ExcellentOptions.xml, maximum 9 options can be defined
+//		Grade Options (4th Wings):
+//			-1: No grade option
+//			-2: Random count of random options (based on rates from ItemGradeOption.xml)
+//			-3;X: Specified count of random options, the 'X' defines count of grade options, max 4 (options selection based on rates from ItemGradeOption.xml)
+//			ID1;LV1;ID2;LV2;ID3;LV3;ID4;LV4: Defines grade option index and option level, the 'IDX' is grade option index and LVX is grade option level based on Index and GradeXVal (0-9) from ItemGradeOption.xml, maximum 4 options can be defined
+//		Guardian Items:
+//			-1: No option
+//			-2;X: Random count of random options (based on rates from GuardianItemOption.xml), the 'X' takes value 0 or 1, determining whether to generate random elite option or not
+//			-3;X;Y: Specified count of random options, the 'X' defines count of options, max 4, the 'Y' takes value 0 or 1, determining whether to generate random elite option or not
+//			X;X;X;X;Y: Defines specific options, the 'X' is guardian regular option index from GuardianItemOption.xml::OptionList section, maximum 4 options can be defined, -1 if not applies, the Y is elite option index from GuardianItemOption.xml::EliteOptionList, must be defined as 5th argument, -1 if not applies
+//		Artifact Items:
+//			-1: No Option
+//			-2: Random options set (based on rates from ArtifactSystem.xml)
+//			X1;Y1;X2;Y2;X3;Y3: X is OptionType value from ArtifactOption.xml, -1 if not applies, Y is value index, 1~10, referring to ValueX of selected option, -1 if not applies
+//		WingCore:
+//			-1: No Option
+//			-2: Random count of random options (based on rates from WingCoreOption.xml)
+//			-3;X: Specified count of random options, the 'X' defines count of wing core options, max 2 (options selection based on rates from WingCoreOption.xml)
+//
+//	SetItem: Determines whether reward item should be a set item (random, basing on base item type), 0/1
+//	SocketCount:
+//		~ 0: no socket
+//		~ 1: up to one slot
+//		~ 2: up to two slots
+//		~ 3: up to three slots
+//		~ 4: up to four slots
+//		~ 5: up to five slots
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Socket count for pentagrams is drawn on SocketProbabilityRate basis from PentagramOption.xml
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//	ElementalItem:
+//		~ 0: no elemental
+//		~ 1: Fire
+//		~ 2: Water
+//		~ 3: Earth
+//		~ 4: Wind
+//		~ 5: Darkness
+//		~ -1: random attribute
+//
+//	Rate: Chance rate of getting specified item from section, max rate is sum of all rates per section
+//
+// ### MiracleBoxShop::RewardSettings::RewardNotificationItems::Item ###
+//	Cat: Rewarded item category, should be an item that exist in reward list
+//	Index: Rewarded item index, should be an item that exist in reward list
+/	Name: Name of rewarded item, used to display in game
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+<MiracleBoxShop Enable="1">
+	<RewardSettings>
+		<Section ID="0" SkillRate="500000" LuckRate="500000" OptionRate="250000" ExcRate="1000000" /> <!-- n/1000000 -->
+		<Section ID="1" SkillRate="500000" LuckRate="500000" OptionRate="250000" ExcRate="1000000" /> <!-- n/1000000 -->
+		<Section ID="2" SkillRate="500000" LuckRate="500000" OptionRate="250000" ExcRate="1000000" /> <!-- n/1000000 -->
+		<Section ID="3" SkillRate="500000" LuckRate="500000" OptionRate="250000" ExcRate="1000000" /> <!-- n/1000000 -->
+		<Section ID="4" SkillRate="500000" LuckRate="500000" OptionRate="250000" ExcRate="1000000" /> <!-- n/1000000 -->
+		<Section ID="5" SkillRate="500000" LuckRate="500000" OptionRate="250000" ExcRate="1000000" /> <!-- n/1000000 -->
+		<Section ID="6" SkillRate="500000" LuckRate="500000" OptionRate="250000" ExcRate="1000000" /> <!-- n/1000000 -->
+		<Section ID="7" SkillRate="500000" LuckRate="500000" OptionRate="250000" ExcRate="1000000" /> <!-- n/1000000 -->
+		<Section ID="8" SkillRate="500000" LuckRate="500000" OptionRate="250000" ExcRate="1000000" /> <!-- n/1000000 -->
+		<Section ID="9" SkillRate="500000" LuckRate="500000" OptionRate="250000" ExcRate="1000000" /> <!-- n/1000000 -->
+		<Section ID="10" SkillRate="500000" LuckRate="500000" OptionRate="250000" ExcRate="1000000" /> <!-- n/1000000 -->
+	</RewardSettings>
+	<ItemRewardList>
+		<Section ID="0" Active="1"  Name="Moss Sword Box">
+			<Input>
+				<Item ItemCat="-1" ItemIndex="-1" Cost="4000000" />
+			</Input>
+			<Reward>
+				<Item Cat="14" Index="189" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="25000" /> <!-- Elemental Talisman of Luck --> 
+                <Item Cat="3" Index="11" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="8000" /> <!-- Brova -->
+                <Item Cat="0" Index="19" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="6500" /> <!-- Divine Sword of Arhcangel -->
+				<Item Cat="14" Index="53" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Talisman of Luck -->
+                <Item Cat="14" Index="190" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Elemental Talisman of Chaos -->
+                <Item Cat="14" Index="96" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="25000" /> <!-- Talisman of Chaos Assembly -->
+				<Item Cat="0" Index="21" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Dark Reign Blade -->
+                <Item Cat="0" Index="21" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="80000" /> <!-- Dark Reign Blade -->
+                <Item Cat="0" Index="18" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Thunder Blade -->
+                <Item Cat="0" Index="18" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="80000" /> <!-- Thunder Blade -->
+                <Item Cat="2" Index="5" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="80000" /> <!-- Crystal Sword -->
+                <Item Cat="0" Index="32" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="80000" /> <!-- Sacred Fire Glove --> 
+                <Item Cat="0" Index="32" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Sacred Fire Glove --> 
+                <Item Cat="0" Index="34" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="80000" /> <!-- Piercing Groove Blade --> 
+                <Item Cat="0" Index="34" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="12500" /> <!-- Piercing Groove Blade --> 
+                <Item Cat="0" Index="60" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Archangel Absolute Claw --> 
+                <Item Cat="0" Index="67" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="85000" /> <!-- Dacia Short Sword --> 
+                <Item Cat="0" Index="67" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Dacia Short Sword --> 
+                <Item Cat="0" Index="68" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="85000" /> <!-- Cookery Short Sword --> 
+                <Item Cat="0" Index="68" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="18000" /> <!-- Cookery Short Sword --> 
+                <Item Cat="0" Index="76" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Divine Short Sword of Archangel --> 
+                <Item Cat="0" Index="113" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Archangel's Absolute Blade IK --> 
+                <Item Cat="0" Index="101" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="85000" /> <!-- Silver Blade --> 
+                <Item Cat="0" Index="102" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="85000" /> <!-- Xeno Blade IK --> 
+                <Item Cat="0" Index="101" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="23000" /> <!-- Silver Blade --> 
+                <Item Cat="0" Index="102" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Xeno Blade IK -->                 
+			</Reward>
+		</Section>
+		<Section ID="1" Active="1" Name="Moss Staff Box">
+			<Input>
+				<Item ItemCat="-1" ItemIndex="-1" Cost="4000000" />
+			</Input>
+			<Reward>
+				<Item Cat="5" Index="11" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Staff of Kundun -->   
+                <Item Cat="5" Index="33" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Chrome Staff -->
+                <Item Cat="5" Index="10" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="5000" /> <!-- Divine Staff of Archangel -->    
+                <Item Cat="5" Index="11" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="55000" /> <!-- Staff of Kundun -->
+				<Item Cat="5" Index="4" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Gorgon Staff -->
+                <Item Cat="5" Index="4" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="65000" /> <!-- Gorgon Staff -->
+				<Item Cat="14" Index="53" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="30000" /> <!-- Talisman of Luck -->
+                <Item Cat="14" Index="190" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Elemental Talisman of Chaos -->
+				<Item Cat="14" Index="96" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Talisman of Chaos Assembly -->
+				<Item Cat="14" Index="189" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Elemental Talisman of Luck -->
+                <Item Cat="5" Index="0" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="80000" /> <!-- Skull Staff -->
+                <Item Cat="5" Index="5" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="55000" /> <!-- Legendary Staff -->
+                <Item Cat="5" Index="5" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="5000" /> <!-- Legendary Staff -->
+				<Item Cat="5" Index="3" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Thunder Staff -->
+                <Item Cat="5" Index="3" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="60000" /> <!-- Thunder Staff -->
+				<Item Cat="5" Index="8" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Staff of Destruction -->
+                <Item Cat="5" Index="8" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="55000" /> <!-- Staff of Destruction -->
+                <Item Cat="5" Index="69" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="55000" /> <!-- Elemental Magic Book -->
+                <Item Cat="5" Index="69" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Elemental Magic Book -->
+                <Item Cat="5" Index="98" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="50000" /> <!-- Shining Feather Magic Book -->
+                <Item Cat="5" Index="98" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Shining Feather Magic Book -->
+                <Item Cat="5" Index="82" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="55000" /> <!-- Myotis Orb -->
+                <Item Cat="5" Index="82" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Myotis Orb -->
+                <Item Cat="5" Index="83" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="45000" /> <!-- Blue Moon Orb -->
+                <Item Cat="5" Index="83" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Blue Moon Orb -->
+                <Item Cat="5" Index="93" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="5000" /> <!-- Archangel's Absolute Orb -->
+                <Item Cat="5" Index="124" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="5000" /> <!-- Archangel's Absolute Wand -->
+                <Item Cat="5" Index="109" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="45000" /> <!-- Red Eye Wand -->
+                <Item Cat="5" Index="109" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Red Eye Wand -->
+                <Item Cat="5" Index="111" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="50000" /> <!-- Iolite Wand -->
+                <Item Cat="5" Index="111" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Iolite Wand -->
+                <Item Cat="5" Index="130" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="55000" /> <!-- Atomic Elixir -->
+                <Item Cat="5" Index="130" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Aomic Elixir -->
+			</Reward>
+		</Section>	
+		<Section ID="2" Active="1" Name="Moss Bow Box">
+			<Input>
+				<Item ItemCat="-1" ItemIndex="-1" Cost="4000000" />
+			</Input>
+			<Reward>
+                <Item Cat="4" Index="24" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Aileen Bow -->     
+                <Item Cat="4" Index="18" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="5000" /> <!-- Divine Crossbow of Archangel-->
+				<Item Cat="4" Index="22" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Albatross Bow -->
+                <Item Cat="4" Index="22" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="100000" /> <!-- Albatross Bow -->
+				<Item Cat="4" Index="19" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Great Reign Crossbow -->
+                <Item Cat="4" Index="19" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="110000" /> <!-- Great Reign Crossbow -->
+                <Item Cat="14" Index="190" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Elemental Talisman of Chaos -->
+				<Item Cat="14" Index="53" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="30000" /> <!-- Talisman of Luck -->
+				<Item Cat="14" Index="96" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Talisman of Chaos Assembly -->
+				<Item Cat="14" Index="189" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="25000" /> <!-- Elemental Talisman of Luck -->
+                <Item Cat="4" Index="5" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="110000" /> <!-- Silver Bow -->
+				<Item Cat="4" Index="16" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="35000" /> <!-- Saint Crossbow -->
+                <Item Cat="4" Index="16" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="110000" /> <!-- Saint Crossbow -->
+                <Item Cat="4" Index="20" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Arrow Viper Bow -->
+                <Item Cat="4" Index="20" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="110000" /> <!-- Arrow Viper Bow -->
+                <Item Cat="4" Index="42" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="110000" /> <!-- Entropy Gun -->
+                <Item Cat="4" Index="42" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="25000" /> <!-- Entropy Gun -->
+                <Item Cat="4" Index="43" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="110000" /> <!-- Frere Magic Gun -->
+                <Item Cat="4" Index="43" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="25000" /> <!-- Frere Magic Gun -->
+                <Item Cat="4" Index="46" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Archangel's Absolute Gun -->
+			</Reward>
+		</Section>			
+		<Section ID="3" Active="1" Name="Moss Scepter Box">
+			<Input>
+				<Item ItemCat="-1" ItemIndex="-1" Cost="4000000" />
+			</Input>
+			<Reward>
+                <Item Cat="2" Index="18" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!--  Strike Scepter -->
+                <Item Cat="2" Index="13" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Divine Scepter of Archangel -->	
+				<Item Cat="2" Index="11" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Lord Scepter -->
+                <Item Cat="2" Index="11" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="100000" /> <!-- Lord Scepter -->
+                <Item Cat="14" Index="190" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Elemental Talisman of Chaos -->
+				<Item Cat="2" Index="12" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Great Lord Scepter -->
+                <Item Cat="2" Index="12" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="100000" /> <!-- Great Lord Scepter -->
+				<Item Cat="14" Index="53" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="30000" /> <!-- Talisman of Luck -->
+				<Item Cat="14" Index="96" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Talisman of Chaos Assembly -->
+				<Item Cat="14" Index="189" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Elemental Talisman of Luck -->
+                <Item Cat="2" Index="10" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="100000" /> <!-- Great Scepter -->
+                <Item Cat="2" Index="28" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="100000" /> <!-- Elemental Rune Mace -->
+                <Item Cat="2" Index="28" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="35000" /> <!-- Elemental Rune Mace -->
+                <Item Cat="2" Index="29" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="110000" /> <!-- El Hazard Mace -->
+                <Item Cat="2" Index="29" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="30000" /> <!-- El Hazard Mace -->
+                <Item Cat="2" Index="34" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Archangel's Absolute Mace -->
+                <Item Cat="2" Index="54" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="100000" /> <!-- Floor Hammer -->
+                <Item Cat="2" Index="54" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="30000" /> <!-- Floor Hammer -->
+                <Item Cat="2" Index="55" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="100000" /> <!-- Considered Hammer -->
+                <Item Cat="2" Index="55" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="30000" /> <!-- Considered Hammer -->
+                <Item Cat="2" Index="58" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Archangel's Absolute Hammer -->
+			</Reward>
+		</Section>				
+		<Section ID="4" Active="1" Name="Moss Stick Box">
+			<Input>
+				<Item ItemCat="-1" ItemIndex="-1" Cost="4000000" />
+			</Input>
+			<Reward>
+                <Item Cat="5" Index="34" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Rave Stick -->
+                <Item Cat="5" Index="36" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Divine Stick of Archangel -->
+				<Item Cat="5" Index="17" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Ancient Stick -->
+                <Item Cat="5" Index="17" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="70000" /> <!-- Ancient Stick -->
+				<Item Cat="5" Index="18" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Demonic Stick -->
+                <Item Cat="14" Index="96" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Talisman of Chaos Assembly -->
+				<Item Cat="14" Index="53" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="30000" /> <!-- Talisman of Luck -->
+                <Item Cat="5" Index="18" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="70000" /> <!-- Demonic Stick -->
+                <Item Cat="14" Index="190" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="25000" /> <!-- Elemental Talisman of Chaos -->
+                <Item Cat="14" Index="189" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="35000" /> <!-- Elemental Talisman of Luck -->
+				<Item Cat="5" Index="15" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="30000" /> <!-- Violent Wind Stick -->
+                <Item Cat="5" Index="15" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="65000" /> <!-- Violent Wind Stick -->
+                <Item Cat="5" Index="16" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="60000" /> <!-- Red Wing Stick -->
+                <Item Cat="3" Index="13" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="65000" /> <!-- Lapid Lance -->
+                <Item Cat="3" Index="13" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- Lapid Lance -->
+                <Item Cat="3" Index="15" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="70000" /> <!-- Pluma Lance -->
+                <Item Cat="3" Index="15" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Pluma Lance -->
+                <Item Cat="3" Index="26" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Absolute Archangel Lance -->
+                <Item Cat="5" Index="22" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="70000" /> <!-- Book of Neil -->
+                <Item Cat="5" Index="22" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="25000" /> <!-- Book of Neil -->
+                <Item Cat="5" Index="23" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="65000" /> <!-- Book of Lagle -->
+                <Item Cat="5" Index="23" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Book of Lagle -->
+			</Reward>
+		</Section>	
+		<Section ID="5" Active="1" Name="Bless Jewelry Box">
+			<Input>
+				<Item ItemCat="14" ItemIndex="13" Cost="1" />
+			</Input>
+			<Reward>
+                <Item Cat="14" Index="96" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="42500" /> <!-- Talisman of Chaos Assembly -->
+                <Item Cat="14" Index="190" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="72000" /> <!-- Elemental Talisman of Chaos -->
+				<Item Cat="14" Index="53" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="55000" /> <!-- Talisman of Luck -->
+				<Item Cat="14" Index="189" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="40000" /> <!-- Elemental Talisman of Luck -->
+				<Item Cat="14" Index="224" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="67700" /> <!-- Bless of Light (Greater) -->
+                <Item Cat="12" Index="15" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="139000" /> <!-- Jewel of Chaos -->
+                <Item Cat="14" Index="22" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="110000" /> <!-- Jewel of Creation -->
+                <Item Cat="14" Index="16" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="100000" /> <!-- Jewel of Life -->
+                <Item Cat="14" Index="14" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="130500" /> <!-- Jewel of Soul -->
+                <Item Cat="14" Index="31" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="140000" /> <!-- Jewel of Guardian -->
+                <Item Cat="13" Index="36" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="17000" /> <!-- Broken Horn -->
+                <Item Cat="13" Index="52" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="27000" /> <!-- Condor Flame -->
+                <Item Cat="14" Index="317" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="48500" /> <!-- Talisman Element Change -->
+                <Item Cat="13" Index="276" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Conqueror's Badge -->
+                <Item Cat="13" Index="53" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10800" /> <!-- Condor Feather -->
+			</Reward>
+		</Section>				
+        <Section ID="6" Active="1" Name="Soul Jewelry Box">
+			<Input>
+				<Item ItemCat="14" ItemIndex="14" Cost="1" />
+			</Input>
+			<Reward>
+                <Item Cat="13" Index="8" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="79000" /> <!-- Ring of Ice -->
+                <Item Cat="13" Index="9" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="79000" /> <!-- Ring of Poison -->
+                <Item Cat="13" Index="21" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="79000" /> <!-- Ring of Fire -->
+                <Item Cat="13" Index="22" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="78000" /> <!-- Ring of Earth -->
+                <Item Cat="13" Index="23" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="78000" /> <!-- Ring of Wind -->
+                <Item Cat="13" Index="24" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="77000" /> <!-- Ring of Magic -->
+                <Item Cat="13" Index="12" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="69000" /> <!-- Pendant of Lightning -->
+                <Item Cat="13" Index="13" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="67000" /> <!-- Pendant of Fire -->
+                <Item Cat="13" Index="25" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="67000" /> <!-- Pendant of Ice -->
+                <Item Cat="13" Index="26" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="67000" /> <!-- Pendant of Wind -->
+                <Item Cat="13" Index="27" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="67000" /> <!-- Pendant of Water -->
+                <Item Cat="13" Index="28" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="67000" /> <!-- Pendant of Ability -->
+				<Item Cat="14" Index="53" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="66000" /> <!-- Talisman of Luck -->
+				<Item Cat="14" Index="189" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="60000" /> <!-- Elemental Talisman of Luck -->
+			</Reward>
+		</Section>				
+		<Section ID="7" Active="1" Name="Event Box">
+			<Input>
+				<Item ItemCat="14" ItemIndex="22" Cost="3" />
+			</Input>
+			<Reward>
+				<Item Cat="14" Index="471" MinLevel="0" MaxLevel="0" Durability="5" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="110890" /> <!-- Sealed Armor Sculpture -->
+				<Item Cat="20" Index="158" MinLevel="0" MaxLevel="0" Durability="10" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="51911" /> <!-- Uriel Feather -->
+				<Item Cat="13" Index="468" MinLevel="0" MaxLevel="0" Durability="5" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="91911" /> <!-- Golden Sentence -->
+				<Item Cat="12" Index="15" MinLevel="0" MaxLevel="0" Durability="5" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="91911" /> <!-- Jewel of Chaos -->
+				<Item Cat="14" Index="14" MinLevel="0" MaxLevel="0" Durability="5" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="91911" /> <!-- Jewel of Soul -->
+				<Item Cat="14" Index="42" MinLevel="0" MaxLevel="0" Durability="5" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="91911" /> <!-- Jewel of Harmony -->
+				<Item Cat="14" Index="22" MinLevel="0" MaxLevel="0" Durability="5" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="91911" /> <!-- Jewel of Creation -->
+				<Item Cat="14" Index="31" MinLevel="0" MaxLevel="0" Durability="5" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="91911" /><!-- Jewel of Guardian -->
+				<Item Cat="14" Index="41" MinLevel="0" MaxLevel="0" Durability="5" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="91911" /> <!-- Gemstone -->
+				<Item Cat="14" Index="96" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="91911" /> <!-- TCA -->
+				<Item Cat="14" Index="53" MinLevel="0" MaxLevel="0" Durability="5" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="101911" /> <!-- ToL -->
+			</Reward>
+		</Section>
+		<Section ID="8" Active="1" Name="Mastery Accessories Box">
+			<Input>
+				<Item ItemCat="14" ItemIndex="16" Cost="3" />
+			</Input>
+			<Reward>
+				<Item Cat="12" Index="457" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="35000" /> <!-- Rage Earring (R) -->
+                <Item Cat="12" Index="449" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-2" SetItem="0" SocketCount="0" ElementalItem="0" Rate="35000" /> <!-- Rage Earring (L) -->
+				<Item Cat="14" Index="14" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="120000" /> <!-- Jewel of Soul -->
+				<Item Cat="14" Index="16" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="100000" /> <!-- Jewel of Life -->
+				<Item Cat="14" Index="22" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="130000" /> <!-- Jewel of Creation -->
+				<Item Cat="14" Index="22" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="130000" /> <!-- Jewel of Creation -->
+				<Item Cat="12" Index="15" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="175000" /> <!-- Jewel of Chaos -->
+				<Item Cat="14" Index="31" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="55000" /> <!-- Jewel of Guardian -->
+                <Item Cat="14" Index="41" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="55000" /> <!-- Gemstone -->
+                <Item Cat="14" Index="42" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="55000" /> <!-- Jewel of Harmony -->
+                <Item Cat="14" Index="42" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="55000" /> <!-- Jewel of Harmony -->
+			</Reward>
+		</Section>
+		<Section ID="9" Active="1" Name="Guardian Box">
+			<Input>
+				<Item ItemCat="14" ItemIndex="31" Cost="3" />
+			</Input>
+			<Reward>
+				<Item Cat="14" Index="14" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="215000" /> <!-- Jewel of Soul -->
+				<Item Cat="12" Index="15" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="204000" /> <!-- Jewel of Chaos -->
+				<Item Cat="14" Index="477" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="55000" /> <!-- Seal of Ghost Horses -->
+				<Item Cat="14" Index="466" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="190000" /> <!-- Sculpture -->
+				<Item Cat="14" Index="467" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="93000" /> <!-- Guardian Enhanced Stone -->
+                <Item Cat="14" Index="468" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="38000" /> <!-- Élite Guardian Enhanced Stone -->
+                <Item Cat="14" Index="469" MinLevel="0" MaxLevel="0" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="85000" /> <!-- Guardian Elite Opt Change Pcse -->
+                <Item Cat="12" Index="401" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="70000" /> <!-- Sphere Upgrade Rune -->
+                <Item Cat="14" Index="345" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="50000" /> <!-- Mysterious Stone -->                
+			</Reward>
+		</Section>
+		<Section ID="10" Active="1" Name="Beginner's Shop">
+			<Input>
+				<Item ItemCat="14" ItemIndex="14" Cost="10" />
+			</Input>
+			<Reward>
+				<Item Cat="13" Index="467" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="55000" /> <!-- Garuda's Feather -->
+				<Item Cat="14" Index="399" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="15000" /> <!-- (Hero) Bloodangel Spirit -->
+				<Item Cat="13" Index="510" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Durability="10" Rate="120000" /> <!-- Lapidary Stone -->
+				<Item Cat="13" Index="468" MinLevel="0" MaxLevel="0" Durability="5" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="90000" /><!-- Golden Sentence -->
+				<Item Cat="14" Index="342" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="170000" /> <!-- Steel of Heaven -->
+				<Item Cat="14" Index="343" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="35000" /> <!-- Archangel's Hammer -->
+				<Item Cat="14" Index="224" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="80000" /> <!-- Bless of Light (Greater) -->
+				<Item Cat="14" Index="13" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Durability="5" Rate="200000" /> <!-- Jewel of Bless -->
+				<Item Cat="14" Index="22" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Durability="5" Rate="220000" /> <!-- Jewel of Creation -->
+				<Item Cat="14" Index="466" MinLevel="0" MaxLevel="0" Durability="10" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="25000" /> <!-- Sculpture -->
+			</Reward>
+		</Section>
+		<Section ID="11" Active="0" Name="Exclusive VIP Shop">
+			<Input>
+				<Item ItemCat="20" ItemIndex="500" Cost="3" />
+				<Item ItemCat="20" ItemIndex="501" Cost="3" />
+			</Input>
+			<Reward>
+				<Item Cat="12" Index="406" MinLevel="0" MaxLevel="0" Durability="2" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="80000" /> <!-- Greater Spirit Stone x2 -->
+				<Item Cat="13" Index="467" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="130000" /> <!-- Garuda's Feather -->
+				<Item Cat="14" Index="471" MinLevel="0" MaxLevel="0" Durability="2" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="70000" /> <!-- Sealed Armor Sculpture x2 -->
+				<Item Cat="20" Index="506" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="45000" /> <!-- Jewel of Kundun -->
+				<Item Cat="20" Index="117" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="25000" /> <!-- 4th Wing Relic -->
+				<Item Cat="12" Index="99" MinLevel="0" MaxLevel="0" Durability="1" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="20000" /> <!-- Top Grade Spirit Stone x1 -->
+				<Item Cat="20" Index="164" MinLevel="0" MaxLevel="0" Durability="2" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="10000" /> <!-- Ability Crystal x2 -->
+				<Item Cat="14" Index="13" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Durability="5" Rate="210000" /> <!-- Jewel of Bless -->
+				<Item Cat="14" Index="22" MinLevel="0" MaxLevel="0" Skill="-1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Durability="5" Rate="230000" /> <!-- Jewel of Creation -->
+				<Item Cat="14" Index="189" MinLevel="0" MaxLevel="0" Durability="3" Skill="1" Luck="-1" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" Rate="180000" /> <!-- Elemental Talisman of Luck-->
+			</Reward>
+		</Section>
+	   
+	   
+	</ItemRewardList>
+	<RewardNotificationItems>							
+		<Item Cat="0" Index="19" Name="Divine Sword of Archangel" />
+		<Item Cat="2" Index="13" Name="Divine Scepter of Archangel" />
+		<Item Cat="4" Index="18" Name="Divine Crossbow of Archangel" />
+		<Item Cat="5" Index="10" Name="Divine Staff of Archangel" />
+		<Item Cat="5" Index="36" Name="Divine Stick of the Archangel" />
+        <Item Cat="0" Index="76" Name="Divine Short Sword of the Archangel" />
+        <Item Cat="0" Index="60" Name="Archangel Absolute Claw" />
+        <Item Cat="5" Index="36" Name="Archangel Absolute Orb" />
+        <Item Cat="4" Index="46" Name="Archangel Absolute Gun" />
+        <Item Cat="2" Index="34" Name="Archangel Absolute Mace" />
+        <Item Cat="5" Index="36" Name="Archangel Absolute Lance" />
+        <Item Cat="0" Index="113" Name="Archangel Absolute Blade" />
+        <Item Cat="5" Index="124" Name="Archangel's Absolute Wand" />
+        <Item Cat="2" Index="58" Name="Archangel's Absolute Hammer" />
+        <Item Cat="20" Index="158" Name="Uriel's Feather" />
+		<Item Cat="13" Index="276" Name="Conqueror's Badge" /> 
+		<Item Cat="20" Index="164" Name="Ability Crystal" /> 
+		<Item Cat="20" Index="117" Name="4th Wing Relic" /> 
+		<Item Cat="13" Index="467" Name="Garuda's Feather" /> 
+		<Item Cat="12" Index="406" Name="Greater Spirit Stone" /> 
+		<Item Cat="12" Index="99" Name="Top Grade Spirit Stone" /> 
+	</RewardNotificationItems>
+</MiracleBoxShop>	
